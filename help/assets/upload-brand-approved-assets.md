@@ -64,11 +64,16 @@ To upload approved assets to [!DNL Content Hub] from your local file system, com
 
 1. Similarly, define values for the **[!UICONTROL Keywords]**, **[!UICONTROL Channels]**, **[!UICONTROL Timeframe]**, and **[!UICONTROL Region]** fields. Tagging and grouping assets by keywords, channels, and location makes approved company content easier to discover. As a result, everyone who uses these assets can locate them quickly and keep the library organized.
 
-1. Click **[!UICONTROL Upload]** to upload assets to the [!DNL Content Hub]. [!UICONTROL Review details] confirmation box appears. Click [!UICONTROL Continue].
+1. Select the folder where you want to upload the assets. Click **[!UICONTROL Select folder]** under **[!UICONTROL Destination]** to select the folder of your choice.
+1. Click **[!UICONTROL Upload]** to upload assets to the [!DNL Content Hub]. [!UICONTROL Review details] confirmation box appears. Click **[!UICONTROL Continue]**.
 
-1. Assets begin uploading immediately. Click [!UICONTROL New Upload] to restart the upload procedure. Click [!UICONTROL Done] to complete uploading.
+1. Assets begin uploading immediately. Click **[!UICONTROL New Upload]** to restart the upload procedure. Click **[!UICONTROL Done]** to complete uploading.
 
 Administrators can also configure the mandatory and optional fields that display while uploading assets, such as Campaign name, Keywords, Channels, and so on. For more information, see [Configure the [!DNL Content Hub] user interface](configure-content-hub-ui-options.md#configure-upload-options-content-hub).
+
+>[!NOTE]
+>
+>For asset uploads in Content Hub, ensure that non-administrator users or user groups have **rep:write** permissions on the target folders where asset uploads are intended to be enabled. For more information, see [AEM users, groups and permissions](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/accessing/aem-users-groups-and-permissions).
 
 ## Manage assets uploaded using [!DNL Content Hub] {#manage-assets-uploaded-using-content-hub}
 
