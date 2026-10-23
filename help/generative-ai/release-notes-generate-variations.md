@@ -23,6 +23,12 @@ role_v2:
 
 This page documents the release notes for Generate Variations, accessible from AEM as a Cloud Service and the Sidekick of Edge Delivery Services.
 
+>[!WARNING]
+>
+>As of December 1, 2026, the Adobe software service known as Generate Variations will no longer be available and the infrastructure that supports it will be shut down.
+>
+>The functionality that Generate Variations provided is now available in the software service known as the [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview).
+
 >[!NOTE]
 >
 >See [this page](/help/release-notes/release-notes-cloud/release-notes-current.md) for the current release notes for Adobe Experience Manager as a Cloud Service.
