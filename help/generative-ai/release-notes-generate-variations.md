@@ -25,7 +25,9 @@ This page documents the release notes for Generate Variations, accessible from A
 
 >[!WARNING]
 >
->As of December 1, 2026, the Adobe software service known as Generate Variations will no longer be available and the infrastructure that supports it will be shut down.
+>The Adobe software service known as Generate Variations is now deprecated and will soon be End of Life; when the infrastructure that supports it will be shut down.
+>
+>For further information and dates, see [Deprecated and Removed Features and APIs](/help/release-notes/deprecated-removed-features.md).
 >
 >The functionality that Generate Variations provided is now available in the software service known as the [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview).
 
