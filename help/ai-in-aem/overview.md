@@ -65,18 +65,6 @@ Adobe Generative AI for Adobe Experience Manager (AEM) as a Cloud Service enable
 
 Generative AI is used throughout AEM:
 
-* [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md)
-
-  Generate Variations uses generative AI to create content variations based on your input. After creating variations, you can use the content on your website and also measure their success using the Experimentation functionality of Edge Delivery Services.
-
-  * [The previous version Generate Variations](/help/generative-ai/generate-variations.md) outside of the editor remains available.
-
-    >[!NOTE]
-    >
-    >It is recommended that you access [Generate Variations integrated into AEM editors](/help/generative-ai/generate-variations-integrated-editor.md), as the previous version will be deprecated in the future.
-    
-  * [Release Notes for Generate Variations](/help/generative-ai/release-notes-generate-variations.md)
-
 * [Content Hub Overview](/help/assets/product-overview.md)
 
   Content Hub allows you to create new content with Adobe Express (if you have Adobe Express entitlements). You can edit existing content with easy to use tools, produce on-brand variations with templates and brand elements, and create new content with the latest GenAI capabilities from Adobe Firefly.
