@@ -191,14 +191,6 @@ To rename a **Variation**:
 
 1. Either press **Return** or move to another field to auto-save the change. The title is updated in the **Variations** panel on the left.
 
-### Create variations using GenAI with Generate Variations {#generate-variations-ai}
-
-Use Generative Variations to leverage Generative AI to accelerate content creation.
-
-Open the Content Fragment Editor to find the entry point to Generate Variations.
-
-See [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) to learn more.
-
 ### Delete a variation {#delete-variation}
 
 To delete a Variation of your Content Fragment:
