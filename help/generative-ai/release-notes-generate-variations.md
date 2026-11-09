@@ -25,7 +25,7 @@ This page documents the release notes for Generate Variations, accessible from A
 
 >[!WARNING]
 >
->The Adobe software service known as Generate Variations is now deprecated and will soon be End of Life; when the infrastructure that supports it will be shut down.
+>The Adobe software service known as **Generate Variations** is now deprecated and will soon be End of Life; when the infrastructure that supports it will be shut down.
 >
 >See also [Deprecated and Removed Features and APIs](/help/release-notes/deprecated-removed-features.md).
 >
