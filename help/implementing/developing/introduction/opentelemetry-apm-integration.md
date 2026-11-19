@@ -194,6 +194,17 @@ Add a `config/otel.yaml` file to your Cloud Manager Config Pipeline repository. 
 
 See [Example configuration](#example-configuration) below for the exact file format, including examples for New Relic, Dynatrace, Grafana Cloud, Splunk, Datadog, Dash0, and generic or self-hosted endpoints.
 
+#### Endpoint value {#endpoint-value}
+
+Set `endpoint` to a plain `https://` URL, for example `https://otlp.example.com:4318`. The Configuration Pipeline fails validation if the endpoint contains any of the following characters:
+
+* `$`, `{`, or `}`
+* Spaces, tabs, and other whitespace or control characters
+
+These characters are reserved by the collector's configuration format. Provide the endpoint as a literal value, and replace any placeholder in the examples on this page, such as `{your-environment-id}`, with your own value, including the braces.
+
+If your provider requires a token or key, do not put it in the endpoint. Store it in a secret environment variable and reference it from `authHeaderValue` with `${{secrets.NAME}}`, as described in [Step 3](#configure-credential).
+
 ### Step 3: Configure your authentication credential {#configure-credential}
 
 Provide the credential that your APM provider requires by declaring a [secret environment variable](/help/operations/config-pipeline.md#secret-env-vars) named `OTEL_CUSTOMER_AUTH` in Cloud Manager. Set **Service Applied** to **All** so the credential is available to the author, publish, and preview tiers.
@@ -215,6 +226,10 @@ Set the value according to your provider's authentication method:
 >[!CAUTION]
 >
 >`OTEL_CUSTOMER_AUTH` is a credential. Always declare it as a **secret** environment variable so its value is never stored in Git or exposed in logs.
+
+>[!NOTE]
+>
+>The value of the secret must not contain the character sequence `${`, which is reserved by the collector's configuration format. The Configuration Pipeline fails validation if it does. If your credential legitimately requires this sequence, contact support.
 
 #### Provider-specific settings {#provider-specific}
 
@@ -440,6 +455,8 @@ If telemetry does not appear in your APM provider, check the following:
 | No data after the pipeline completes | Confirm the Config Pipeline completed successfully since your last change. Allow a few minutes for the first data to arrive, then recheck the endpoint URL and the `OTEL_CUSTOMER_AUTH` value. |
 | Authentication errors or rejected data | Verify that the `OTEL_CUSTOMER_AUTH` value matches your provider's required format (see [Step 3](#configure-credential) and [Provider-specific settings](#provider-specific)). Common mistakes are including or omitting a scheme word (`Basic`, `Bearer`, or `Api-Token`) and using the wrong key — for example, a New Relic User (`NRAK-`) key instead of an ingest License key. |
 | Endpoint unreachable | Confirm the endpoint URL and region are correct and that the endpoint is reachable over HTTPS. If your endpoint is private, or your provider requires traffic from a known IP address, enable [Advanced Networking with dedicated egress](#network-connectivity). |
+| Configuration Pipeline error: `[endpoint error] value must not contain '$', '{', or '}'`, or `[endpoint error] value must not contain whitespace or control characters` | The `endpoint` contains a reserved character or whitespace. Set it to a plain `https://` URL, for example `https://otlp.example.com:4318`, and replace any placeholder such as `{your-environment-id}` with your own value. Move any token to a secret and reference it from `authHeaderValue` with `${{secrets.NAME}}`. See [Endpoint value](#endpoint-value). |
+| Configuration Pipeline error: `[authHeaderValue error] the referenced secret's value must not contain '${'` | The secret referenced by `authHeaderValue` has a value that contains `${`. Use a credential value without that character sequence. If your credential legitimately requires it, contact support. See [Step 3](#configure-credential). |
 | Unsure whether Advanced Networking is needed | You need it only if your APM endpoint is not reachable from the public internet, or your provider requires you to allow-list a stable source IP address. Public SaaS endpoints, such as the provider examples above, do not require it. |
 | No log entries, but traces and metrics appear | Confirm logs is enabled in your configuration (see [What data is sent](#what-data-is-sent)). Only entries at `WARN` level and above are sent, so if your application has not logged a warning or error recently, there may be nothing to send yet. |
 | Duplicate log messages at your destination | You likely have both this integration's logs and [Log Forwarding](/help/implementing/developing/introduction/log-forwarding.md) sending to the same destination. See [Overview](#overview) — enable only one path per destination. |
