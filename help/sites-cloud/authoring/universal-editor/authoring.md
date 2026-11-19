@@ -171,7 +171,7 @@ Changes are saved to your content automatically.
 
 ## Update images with Coworker
 
-On Edge Delivery Services (EDS) sites that use AEM Assets, you can use Coworker in the Universal Editor side panel to find and replace an image in a selected component. Coworker updates the selected component with the AEM Assets delivery URL.
+On Edge Delivery Services (EDS) sites using the Crosswalk integration and AEM Assets, you can use Coworker in the Universal Editor side panel to find and replace an image in a selected component. Coworker updates the selected component with the AEM Assets delivery URL.
 
 Before using this functionality, update the site's client-side scripts as described below. These changes are required for AEM Assets delivery URLs to render as images on the EDS site.
 
@@ -248,38 +248,42 @@ ul.querySelectorAll('picture > img').forEach((img) => {
 
 Apply the same origin check to any custom block that calls `createOptimizedPicture` on authored images.
 
-### Replace an image using Coworker
+### Replace and transform an image using Coworker
 
-After the required site script changes are in place, use Coworker from the Universal Editor to replace an image.
+After the required site script changes are in place, use Coworker from the Universal Editor side panel to find and replace images or request a different rendition of an image.
 
 1. Open the EDS page in the Universal Editor.
-2. Select the image component you want to update.
-   
-   ![Screenshot of an image component selected in the Universal Editor](assets/coworker-image-update-01.png)
+1. Select the image component you want to update.
+1. Open the Coworker side panel.
+       ![Screenshot of an image component selected in the Universal Editor](/help/assets/assets/coworker-image-update-01.png)
 
-3. Open the Coworker side panel.
-   
-   ![Screenshot of the Coworker side panel in the Universal Editor](assets/coworker-image-update-02.png)
+1. Ask Coworker to find suitable images. For example:
 
-4. Ask Coworker to find suitable images. For example:
+   `get me some approved coffee images`
 
-   `Find me approved images of friends tasting coffee together`
+      ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
 
-5. Review the images returned by Coworker and ask it to replace the selected image using the chosen asset. For example:
+1. Review the images returned by Coworker and ask it to replace the selected image using the chosen asset. For example:
 
    `Replace the selected image with this approved asset using its delivery URL`
 
-   ![Screenshot of Coworker finding and selecting an AEM Assets image](assets/coworker-image-update-03.png)
+   ![Screenshot of Coworker finding and selecting an AEM Assets image](/help/assets/assets/coworker-image-update-03.png)
 
-6. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
+   Alternatively, select the folder icon to browse assets in AEM Assets and choose an image. The selected asset's URL is added to the image field.
 
-   ![Screenshot of the updateContent permission prompt](assets/coworker-image-update-04.png)
+1. To request a different rendition of the selected image, ask Coworker. For example:
 
-7. Confirm that the new image appears in the selected component in the Universal Editor.
+    `Create a square rendition of it.`
 
-   ![Screenshot of the updated image in the Universal Editor](assets/coworker-image-update-05.png)
+1. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
 
-8. Select **Save** in the Universal Editor to persist the change. Publish the page when you are ready.
+   ![Screenshot of the updateContent permission prompt](/help/assets/assets/coworker-image-update-04.png)
+
+1. Confirm that the new image appears in the selected component in the Universal Editor.
+
+   ![Screenshot of the updated image in the Universal Editor](/help/assets/assets/coworker-image-update-05.png)
+
+1. Select Publish in the Universal Editor to publish the updated page.
 
 ### Verify the image update
 
