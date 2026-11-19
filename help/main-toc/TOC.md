@@ -691,6 +691,7 @@ user-guide-title: AEM as a Cloud Service
   + Configure, administer, and extend [!DNL Assets] {#admin}
     + [Detect duplicate assets](/help/assets/detect-duplicate-assets.md)
     + [Developer docs and APIs references](/help/assets/developer-reference-material-apis.md)
+    + [Developing with Content Automation by Firefly Services](/help/assets/developing-with-content-automation-by-firefly-services.md)
     + [Folder metadata schema](/help/assets/folder-metadata-schema.md)
     + [Generate Brand Aware metadata](/help/assets/brand-aware-metadata.md)
     + [Work with image and video profiles](/help/assets/dynamic-media/about-image-video-profiles.md)
