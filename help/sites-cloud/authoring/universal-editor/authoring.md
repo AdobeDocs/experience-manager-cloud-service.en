@@ -261,7 +261,15 @@ After the required site script changes are in place, use Coworker from the Unive
 
    `get me some approved coffee images`
 
+   You can also search for unapproved assets. For example:
+
+   `get me some unapproved coffee images`
+
       ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
+
+      >[!NOTE]
+      >
+      >When Coworker replaces an image with an unapproved asset, it uses the asset's author DAM path instead of a delivery URL. The image appears in the Universal Editor, but you must approve the asset in AEM before it appears on the published page.
 
 1. Review the images returned by Coworker and ask it to replace the selected image using the chosen asset. For example:
 
@@ -290,7 +298,7 @@ After the required site script changes are in place, use Coworker from the Unive
 Confirm that:
 
 * The selected component displays the replacement image in the Universal Editor.
-* The component uses the new AEM Assets delivery URL.
+* The component uses the AEM Assets delivery URL for approved assets or the author DAM path for unapproved assets.
 * The change is saved in the Universal Editor before publishing the page.
 
 ### Editing Content Fragments {#edit-content-fragment}
