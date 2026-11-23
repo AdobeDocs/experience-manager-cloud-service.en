@@ -1,6 +1,6 @@
 ---
-title: Universal Editor 2026.11.05 Release Notes
-description: These are the release notes for the 2026.11.05 release of the Universal Editor.
+title: Universal Editor 2026.11.19 Release Notes
+description: These are the release notes for the 2026.11.19 release of the Universal Editor.
 feature: Release Information
 role: Admin
 product_v2:
@@ -17,9 +17,9 @@ role_v2:
     internal-label: Admin
 ---
 
-# Universal Editor 2026.11.05 Release Notes {#release-notes}
+# Universal Editor 2026.11.19 Release Notes {#release-notes}
 
-These are the release notes for the 5 November 2026 release of the Universal Editor.
+These are the release notes for the 19 November 2026 release of the Universal Editor.
 
 >[!TIP]
 >
@@ -31,14 +31,10 @@ These are the release notes for the 5 November 2026 release of the Universal Edi
 
 ## What's New {#what-is-new}
 
-* ID-based Content Fragment references were added reducing lookup requests.
-  * Please contact Adobe to enable this feature.
-* Support for composite Content Fragment fields was added.
-* A lightweight WebMCP tool for retrieving the current selection and its loaded content was added.
-  * Please contact Adobe to enable this feature.
-* Variation selection and variation-aware previews were added to the new Content Fragment and Experience Fragment reference pickers.
+* Native WebMCP support was added so the editor’s tools (including new undo and redo tools) are registered through `document.modelContext` when the browser provides it, alongside the existing integration.
+* A variables dropdown is now available in the rich text editor for [inserting variables into rich text fields](/help/implementing/universal-editor/configure-rte.md#variables) for Content Fragments.
 
 ## Other Improvements {#other-improvements}
 
-* Tag fields no longer render a separate picker for each tag. Multiple tags now share one picker, while single-tag fields respect their configuration.
-* Error notifications were updated to support structured service errors while retaining compatibility with older responses.
+* The editor now clears a selection whose component no longer exists after navigating to a new page and keeps selections whose components appear in a later repaint.
+* Native AEM header buttons now stay available on pages that contain nested Experience Fragments or Content Fragments.

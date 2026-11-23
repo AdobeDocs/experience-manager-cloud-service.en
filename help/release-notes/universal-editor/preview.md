@@ -20,7 +20,7 @@ role_v2:
 
 # Universal Editor Preview Release Notes {#preview}
 
-These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 5 November 2026.
+These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 26 November 2026.
 
 These **preview** release notes are provided as a convenience so you know what changes to the Universal Editor are upcoming and you can test them by [switching to your preview version.](/help/sites-cloud/authoring/universal-editor/navigation.md#user-properties)
 
@@ -32,7 +32,12 @@ These **preview** release notes are provided as a convenience so you know what c
 >
 >The content of the actual release as well as the release date are subject to change.
 
-## Upcoming Changes {#upcoming-improvements}
+## Upcoming Features {#upcoming-features}
 
-* Rich Text Editor toolbar tooltips now display the keyboard shortcuts for their actions.
-* The device emulator's custom responsive width was fixed so a typed value takes effect when committed instead of reverting to the previous width. The width field also now resets properly and is read-only when switching back to the desktop preset.
+* Authors can open a referenced page or Experience Fragment in its own editor using the reference field’s **Open** button.
+  * Experience Fragments open the selected variation otherwise the main variation is opened if no variation is selected.
+* Remote asset URLs with query parameters are now kept intact in AEM as a Cloud Service and AEM 6.5 output.
+* Certain common service errors now report a clear cause instead of a 500.
+  * Replacing an object field with a text value no longer fails.
+  * Invalid connection URIs and URNs now return 400.
+  * AEM login pages and unreachable backends give descriptive errors.
