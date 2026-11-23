@@ -1,8 +1,8 @@
 ---
-title: Content Automation for Creative Cloud integration
-description: Generate variations of assets using Creative Cloud integration
+title: Content Automation by Firfly Services for integration with Photoshop API
+description: Generate variations of assets using integration with Creative Cloud Photoshop API
 contentOwner: AG
-feature: Upload, Asset Processing, Publishing, Asset Compute Microservices
+feature: Upload, Asset Processing, Publishing, Asset Compute Microservices, Photoshop API
 role: User, Admin
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: 4cff355e-d12c-44c7-b519-4cc37f49e396
@@ -21,13 +21,13 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
 ---
-# Generate variations of assets using [!DNL Adobe Creative Cloud] integration {#content-automation}
+# Generate variations of assets using [!DNL Adobe Firefly Services] integration {#content-automation}
 
-Content automation add-on integrates [!DNL Adobe Experience Manager Assets] as a [!DNL Cloud Service] and [!DNL Adobe Creative Cloud] APIs to creatively process your assets at scale. [!DNL Experience Manager] uses cloud-based [asset microservices](/help/assets/asset-microservices-overview.md) to use the [!DNL Adobe Creative Cloud] features and automate the asset creation and media handling.
+Content Automation by Firefly Services add-on integrates [!DNL Adobe Experience Manager Assets] as a [!DNL Cloud Service] and [!DNL Adobe Creative Cloud] Photoshop API to creatively process your assets at scale. [!DNL Experience Manager] uses cloud-based [asset microservices](/help/assets/asset-microservices-overview.md) to use the [!DNL Adobe Creative Cloud] features and automate the asset creation and media handling.
 
-To edit assets in [!DNL Adobe Photoshop] and [!DNL Adobe Lightroom], you do not have to download assets from [!DNL Experience Manager Assets], edit, and upload them again. You create and configure a processing profile in [!DNL Experience Manager], apply the profile to a folder, and upload the assets to the folder. Your uploaded assets are reprocessed based on the processing profiles and you get variations of these assets. The consistent and effortless bulk processing saves manual efforts and increases content velocity, that too without the need of superb creative skills. Also, the developers and the partners can extend the asset microservices with direct access to these APIs and include custom logic.
+To process assets using [!DNL Adobe Photoshop], you do not have to download assets from [!DNL Experience Manager Assets], edit, and upload them again. You create and configure a processing profile in [!DNL Experience Manager] with supported Photoshop and Lightroom operations, apply the profile to a folder, and upload the assets to the folder. Your uploaded assets are reprocessed based on the processing profiles and you get variations of these assets. The consistent and effortless bulk processing saves manual efforts and increases content velocity, that too without the need of superb creative skills. Also, the developers and the partners can extend the asset microservices with direct access to these APIs and include custom logic.
 
-Users can create processing profiles to automate the following creative operations on their assets:
+Admins can create processing profiles to automate the following creative operations on their assets:
 
 * **Auto-tone**: Uses artificial intelligence to analyze the contents of the image and intelligently makes light and color corrections based on the unique attributes of the image.
 
@@ -59,27 +59,31 @@ Users can create processing profiles to automate the following creative operatio
 
    ![Replace objects smartly](/help/assets/assets/content-automation-objectreplace.png)
 
-## Enable Content Automation for AEM as a Cloud Service program {#enable-content-automation}
+## Enable Content Automation by Firefly Services for AEM as a Cloud Service program {#enable-content-automation}
 
-To enable the Content Automation add-on for AEM as a Cloud Service program using Cloud Manager:
+To enable the Content Automation by Firefly Services add-on for AEM as a Cloud Service program using Cloud Manager:
 
- 1. Contact your account representative to license the Content Automation add-on.
- 1. Access Cloud Manager and switch  to your organization using the organization selector.
- 1. Click **[!UICONTROL Add Program]** and specify a program name.
- 1. Click **[!UICONTROL Continue]**.
- 1. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation]**.
- 1. Click **[!UICONTROL Create]**.
- 1. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
+ 1. Contact your account representative to license the Content Automation by Firefly Services add-on.
+ 2. Access Cloud Manager and switch  to your organization using the organization selector.
+ 3. Click **[!UICONTROL Add Program]** and specify a program name.
+ 4. Click **[!UICONTROL Continue]**.
+ 5. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
+ 6. Click **[!UICONTROL Create]**.
+ 7. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
 
- If you need to add Content Automation add-on to an existing AEM as a Cloud Service program in Cloud Manager:
+ If you need to add Content Automation by Firefly Services add-on to an existing AEM as a Cloud Service program in Cloud Manager:
 
-   1. Click ... on the program card.
+   8. Click ... on the program card.
 
-   1. Select **[!UICONTROL Edit Program]** and then select **[!UICONTROL Solutions & Add-ons]** tab.
+   9. Select **[!UICONTROL Edit Program]** and then select **[!UICONTROL Solutions & Add-ons]** tab.
 
-   1. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation]**.
-   1. Click **[!UICONTROL Update]**.
-   1. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
+   10. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
+   11. Click **[!UICONTROL Update]**.
+   12. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
+
+>[!NOTE]
+>
+> Content Automation by Firefly Services is a new add-on, superseding the previous "Content Automation" add-on. It provides the equivalent functionality (the 7 creative operations supported). Customers who licensed the previous add-on can continue using it and are encouraged to update to the new add-on upon renewal. Please get in touch with your Adobe representative to learn more. 
 
 ## Use a processing profile to edit your creative assets in bulk {#process-assets}
 
@@ -87,23 +91,27 @@ To use processing profiles to automatically create variations, follow these step
 
 1. Navigate to **[!UICONTROL Tools]** > **[!UICONTROL Assets]** > **[!UICONTROL Processing Profiles]**.
 
-1. Select **[!UICONTROL Create]**, and specify a **[!UICONTROL Name]**.
+2. Select **[!UICONTROL Create]**, and specify a **[!UICONTROL Name]**.
 
-1. Select the **[!UICONTROL Creative]** tab, specify the output folder, select **[!UICONTROL Add New]** to add a creative configuration.
+3. Select the **[!UICONTROL Creative]** tab, specify the output folder, select **[!UICONTROL Add New]** to add a creative configuration.
 
-1. Provide **[!UICONTROL Rendition Name]** (or output name), **[!UICONTROL Extension]** (or file type), select **[!UICONTROL Quality]** (or output parameters), select **[!UICONTROL Includes]** and **[!UICONTROL Excludes]** MIME type lists (or input asset filter), and select the required creative operation.
+4. Provide **[!UICONTROL Rendition Name]** (or output name), **[!UICONTROL Extension]** (or file type), select **[!UICONTROL Quality]** (or output parameters), select **[!UICONTROL Includes]** and **[!UICONTROL Excludes]** MIME type lists (or input asset filter), and select the required creative operation.
 
    ![[!UICONTROL Creative] tab in [!UICONTROL Processing Profile]](assets/creative-processing-profile.png)
 
-1. Some operations require extra parameters (asset). Provide values for these extra parameters, if necessary.
+5. Some operations require extra parameters (asset). Provide values for these extra parameters, if necessary.
 
-1. Add more creative operations as a part of the same processing profile or Save the profile.
+6. Add more creative operations as a part of the same processing profile or Save the profile.
 
-1. Apply the processing profile to a folder. On a folder's **[!UICONTROL Properties]** page, select **[!UICONTROL Asset Processing]**, and select the processing profile to apply.
+7. Apply the processing profile to a folder. On a folder's **[!UICONTROL Properties]** page, select **[!UICONTROL Asset Processing]**, and select the processing profile to apply.
 
 After you apply the processing profile to a DAM folder, all the assets uploaded or updated in this folder execute the defined operations in addition to the standard processing. The subfolders inherit the same profiles as applied on the parent folders. Users can override this inheritance.
 
-To process the existing assets, select the assets, select **[!UICONTROL Reprocess]** option, and then select the required processing profile.
+To reprocess existing assets, select **[!UICONTROL Reprocess]** option, and then select the required processing profile. This will execute creative operations defined in the profile on the assets you selected. 
+
+![Reprocess assets with a processing profile](assets/reprocess-content-automation.png)
+
+*Figure: Reprocess existing assets with creative processing profiles*
 
 ## Tips and limitations {#limitations-best-practices}
 
@@ -135,4 +143,3 @@ To process the existing assets, select the assets, select **[!UICONTROL Reproces
 >* [Configure and use asset microservices via processing profiles](/help/assets/asset-microservices-configure-and-use.md).
 >* [Integrate [!DNL Experience Manager] with [!DNL Creative Cloud]](/help/assets/aem-cc-integration-best-practices.md).
 >* [Asset ingestion and processing with asset microservices: An overview](/help/assets/asset-microservices-overview.md).
-
