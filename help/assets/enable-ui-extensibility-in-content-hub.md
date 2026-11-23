@@ -90,6 +90,16 @@ You can get started with UI extensibility in [!DNL Content Hub] in either of the
 * **Through Adobe Support:** Contact [Adobe Support](https://helpx.adobe.com/business/enterprise.html) for assistance with UI extensibility in [!DNL Content Hub].
 * **Using App Builder skills:** Use an AI coding assistant to guide you through building, testing, and deploying UI extensions. For details, see [Build the extension with App Builder skills](#build-with-app-builder-skills).
 
+See [AEM Assets Content Hub Extensibility](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/) for an overview of UI extensibility and the Adobe App Builder framework.
+
+See [Extension Point](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/) to understand the unified `aem/assets/contenthub/1` extension point and how to add custom UI components to Asset Cards, Collection Cards, Asset Details, and the Selection Bar.
+
+Start developing your extension using the [AEM Assets Content Hub sample application](https://github.com/adobe/aem-uix-examples/tree/main/aem-assets-contenthub-sample). Follow the [Step-by-Step Extension Development](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/extension-development/) guide for more details.
+
+See [Code Generation](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/code-generation/) for information about generating the extension code.
+
+For guidance on resolving development and testing issues, see [Troubleshooting](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/debug/).
+
 ### Build the extension with App Builder skills {#build-with-app-builder-skills}
 
 [!DNL Content Hub] UI extensions are supported by the App Builder skills. The skills guide your AI coding assistant through creating, testing, and deploying an extension that uses the `aem/assets/contenthub/1` extension point. This single extension point covers the Asset Card, Collection Card, Asset Details, and Bulk Action Bar extension points.
