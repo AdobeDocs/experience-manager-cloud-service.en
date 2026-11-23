@@ -124,7 +124,9 @@ After [enabling Dynamic Media with OpenAPI](#activate-dynamic-media-with-openapi
 
  You can either use [Server-to-Server authentication](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/aem-apis/openapis/invoke-api-using-oauth-s2s) or User Authentication using [Web App credentials](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/aem-apis/openapis/invoke-api-using-oauth-web-app) or [SPA credentials](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/aem-apis/openapis/invoke-api-using-oauth-single-page-app).
 
- Before accessing the API, you must be added to the `AEM Assets DM OpenAPI Users - delivery  - Program xxxx - Environment yyyy` product profile.
+>[!NOTE]
+>
+>As part of provisioning, add customer users to the `AEM Assets DM OpenAPI Users - delivery - Program xxxx - Environment yyyy` product profile in Adobe Admin Console for the appropriate program and environment. This membership is required to access delivery-specific APIs, including through first-party applications such as Assets view and Content Advisor. These applications use discovery to check user entitlement based on delivery product profile membership. Without this membership, users cannot view delivery-specific results in these applications.
 
  Once the access token is fetched using any of the authentication methods, you can [define client ID as the API key in the cURL request](/help/assets/search-assets-api.md) and start using [Dynamic Media with OpenAPIs](https://developer.adobe.com/experience-cloud/experience-manager-apis/).
 
