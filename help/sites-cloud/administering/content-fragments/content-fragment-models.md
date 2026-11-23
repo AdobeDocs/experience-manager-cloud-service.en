@@ -293,6 +293,29 @@ Many properties are self-explanatory, for certain properties additional details 
   * Ensure the field's property name is added to the translation configuration, context `/content/dam/<sites-configuration>`, if not already present. 
   * For GraphQL: set a `<translatable>` property on the Content Fragment field to `yes`, to allow GraphQL query filter for JSON output with only translatable content.
 
+## Validation {#validation}
+
+Various data types now include the possibility to define validation requirements for when content is entered in the resulting fragment:
+
+* **Single line text**
+  * Compare against a predefined regex.
+* **Number**
+  * Check for specific values.
+* **Content Reference**
+  * Test for specific types of content.
+  * Only assets of specified file size or smaller can be referenced. 
+  * Only images within a predefined range of width and/or height (in pixels) can be referenced. 
+* **Fragment Reference**
+  * Test for a specific Content Fragment model.
+* **Min Number of Items** / **Max Number of Items**
+
+  Fields that have been defined as a **Multiple Field** (set with **Render As**) have the options:
+
+  * **Min Number of Items**
+  * **Max Number of Items**
+
+  These are validated in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md).
+
 ## UI Schema {#ui-schema}
 
 A UI schema defines how a model's fields are presented in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md#content-fragment-editor). It provides layout and conditional behavior separately from the model's field data types.
@@ -458,29 +481,6 @@ Conditional validation uses a `constraints` array alongside `uiSchema`, not insi
   ]
 }
 ```
-
-## Validation {#validation}
-
-Various data types now include the possibility to define validation requirements for when content is entered in the resulting fragment:
-
-* **Single line text**
-  * Compare against a predefined regex.
-* **Number**
-  * Check for specific values.
-* **Content Reference**
-  * Test for specific types of content.
-  * Only assets of specified file size or smaller can be referenced. 
-  * Only images within a predefined range of width and/or height (in pixels) can be referenced. 
-* **Fragment Reference**
-  * Test for a specific Content Fragment model.
-* **Min Number of Items** / **Max Number of Items**
-
-  Fields that have been defined as a **Multiple Field** (set with **Render As**) have the options:
-
-  * **Min Number of Items**
-  * **Max Number of Items**
-
-  These are validated in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md).
 
 ## Nested Content {#nested-content}
 
