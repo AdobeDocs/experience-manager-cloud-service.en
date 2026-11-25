@@ -282,8 +282,6 @@ For the patterns that need it, start the Cloud SDK (by default on `http://localh
 3. **Diagnoses** - Reads bundle and component state from the AEM Quickstart MCP. Offline patterns (`lui`, `cdw`) skip this step.
 4. **Verifies** - Writes a validation report to `.validate-migration/` in your project.
 
-If your project is linked to a Cloud Acceleration Manager project (for example, through the migration runbook), the agent also records the validation outcome in CAM through the AEM MCP Server's Cloud Migration capabilities.
-
 Start a session with:
 
 ```
