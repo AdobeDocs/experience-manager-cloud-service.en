@@ -1142,6 +1142,7 @@ user-guide-title: AEM as a Cloud Service
      + [Use the Rule Editor](/help/forms/interactive-communication/use-the-rule-editor.md)
      + [Import and Export the Interactive Communication](/help/forms/interactive-communication/import-and-export-the-interactive-communication.md)
      + [Add Custom Fonts](/help/forms/interactive-communication/add-custom-fonts.md)
+     + [Format field captions with rich text](/help/forms/interactive-communication/format-field-captions-with-rich-text.md)
      + [Generate PDF Preview](/help/forms/interactive-communication/generate-pdf-preview.md)
      + [Enable Template Lock](/help/forms/interactive-communication/enable-template-lock.md)
      + [Implement Dynamic Page Numbering](/help/forms/interactive-communication/implement-dynamic-page-numbering.md)
