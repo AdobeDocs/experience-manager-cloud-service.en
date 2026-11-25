@@ -309,6 +309,8 @@ If the MCP connection returns an error (including project-not-found or authentic
 * Supply a BPA CSV path as an alternative
 * Provide specific Java file paths for a manual migration
 
+If the error starts with *"The MCP Server is restricted and isn't able to"*, the Cloud Migration capabilities of the AEM MCP Server are not enabled for your organization or for the requested operation. The agent shows the message unchanged and does not retry or switch sources until you have addressed it.
+
 ## Managing Sessions Across Large Reports {#large-reports}
 
 For BPA reports with many findings, the batch-by-batch approach lets you validate incrementally:
