@@ -15,7 +15,7 @@ Export asset metadata at the folder level in Assets View as a CSV file. The expo
 
 1. In the action bar, select **[!UICONTROL More actions]** (...) > **[!UICONTROL Export Metadata]**.
 
-   ![Select a single folder in Assets View](assets/select-folder-assets-vieW.png)
+   ![Select a single folder in Assets View](assets/select-folder-assets-view.png)
 
 1. In the **[!UICONTROL Export Metadata]** dialog, enter a name in **[!UICONTROL CSV File Name]**.
 
