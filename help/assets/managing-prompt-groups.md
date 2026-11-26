@@ -29,6 +29,7 @@ Ensure you have:
 * Access Control Entries (ACEs) and the appropriate AEM repository permissions to perform prompt-related operations.
 
 ## Prompt groups and default permissions {#prompt-groups-default-access}
+
 A prompt group is a logical collection of prompts within Adobe Experience Manager (AEM). Prompt groups provide a way to organize related prompts and define access permissions for the same. For example, you can create separate prompt groups for different use cases and purposes.
 
 The default prompt group is automatically available in AEM. Administrators can use it without creating additional groups or configuring additional prompt-group ACEs. Creating additional prompt groups is optional and is necessary when administrators want to organize prompts into logical collections or manage them separately. By default, administrators have full access to all prompts and prompt groups, including read, write, delete, and other prompt management operations.
@@ -88,7 +89,7 @@ Depending on the operations you need to perform, administrators must grant the f
 
 To edit prompts, you must have the appropriate permissions to access metadata schemas in AEM. Administrators must ensure that you have the required access to the metadata schema resource path. Without these permissions, you may be unable to read or modify prompts, even if you have been granted access through a prompt group ACE. The ACE path is `/conf/global/settings/dam/adminui-extension/metadataschema` and the required permissions are `jcr:read` and `jcr:readAccessControl`. 
 
-### Permissions for processing profiles {#permissions-for-processing profiles}
+### Permissions for processing profiles {#permissions-for-processing-profiles}
 
 To assign prompts to a processing profile or remove prompts from an existing processing profile, you must have additional permissions to access and manage processing profiles in AEM. These permissions are required in addition to the metadata schema permissions and the ACEs configured for prompt groups. The ACE path is `/conf/global/settings/dam/processing` and the required permissions are `jcr:read` and `rep:write`.
 
