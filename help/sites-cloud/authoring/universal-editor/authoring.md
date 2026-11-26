@@ -265,6 +265,8 @@ After the required site script changes are in place, use Coworker from the Unive
 
    `get me some unapproved coffee images`
 
+   For more information, see [Content Discovery Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases).
+
       ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
 
       >[!NOTE]
@@ -279,9 +281,11 @@ After the required site script changes are in place, use Coworker from the Unive
 
    Alternatively, select the folder icon to browse assets in AEM Assets and choose an image. The selected asset's URL is added to the image field.
 
-1. To request a different rendition of the selected image, ask Coworker. For example:
+1. Request a different rendition of the selected image from Coworker. For example:
 
     `Create a square rendition of it.`
+
+   For more information, see [Content Optimization Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases).
 
 1. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
 
