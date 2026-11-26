@@ -1,5 +1,5 @@
 ---
-title: How to manage prompt groups and access permissions in AEM?
+title: How to manage prompt groups and access permissions in AEM.
 description: Learn how to manage prompt groups and access permissions in AEM.
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: 7c5e1212-054f-46ca-9982-30e40b0482e1
@@ -18,9 +18,9 @@ role_v2:
 ---
 # Manage prompt groups and access permissions for BAM {#manage-bam-prompt-access}
 
-Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. Prompt groups organize related prompts, while ACEs control which users or user groups can access and manage them. For more details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
+Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. Prompt groups organize related prompts, while ACEs control which users or user groups can access and manage them. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
 
-Access Control Entries (ACEs) associate users or supported user groups with prompt-group privileges. Supporting AEM repository permissions are also required for operations that use metadata schemas or processing profiles. Granting prompt-group access alone does not provide all the permissions required for those workflows. For more information on how to configure BAM and generate metadata, see [Brand-Aware Metadata best practices](brand-aware-metadata-best-practices.md).
+Access Control Entries (ACEs) associate users or supported user groups with prompt-group privileges. In addition to prompt-group access, users need Adobe Experience Manager (AEM) repository permissions to access metadata schemas and assign or remove prompts from processing profiles. For details on how to configure BAM and generate metadata, see [Brand-Aware Metadata best practices](brand-aware-metadata-best-practices.md).
 
 ## Before you begin {#before-you-begin}
 
@@ -30,7 +30,7 @@ Ensure you have:
 
 ## Prompt groups and default permissions {#prompt-groups-default-access}
 
-A prompt group is a logical collection of prompts within Adobe Experience Manager (AEM). Prompt groups provide a way to organize related prompts and define access permissions for the same. For example, you can create separate prompt groups for different use cases and purposes.
+A prompt group is a logical collection of prompts within AEM. Prompt groups provide a way to organize related prompts and define access permissions for the same. For example, you can create separate prompt groups for different use cases and purposes.
 
 The default prompt group is automatically available in AEM. Administrators can use it without creating additional groups or configuring additional prompt-group ACEs. Creating additional prompt groups is optional and is necessary when administrators want to organize prompts into logical collections or manage them separately. By default, administrators have full access to all prompts and prompt groups, including read, write, delete, and other prompt management operations.
 
@@ -61,7 +61,7 @@ The following privileges are mapped to prompt group permissions.
 
 ## Grant access to a prompt group {#grant-prompt-group-access}
 
-You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/brand-aware-metadata`. A single Access Control Entry (ACE) can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. Administrators can configure a single ACE and specify multiple prompt groups using the `autogen:promptGroup` restriction.
+You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/brand-aware-metadata`. A single ACE can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. Administrators can configure a single ACE and specify multiple prompt groups using the `autogen:promptGroup` restriction.
 
 1. In AEM, navigate to **[!UICONTROL Tools]** > **[!UICONTROL Security]** > **[!UICONTROL Permissions]**.
 ![Prompt-group](assets/prompt.png)
@@ -73,7 +73,7 @@ You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/br
 
 Once the ACE is added, AEM automatically creates a prompt group with the specified name. This eliminates the need to create prompt groups separately, as their creation is driven by the access control configuration.
 
-Access Control Entries (ACEs) can be assigned to either user or user groups to manage access to prompt groups. However, when assigning an ACE to a user group, the group must be created and managed through the Adobe Admin console.
+ACEs can be assigned to either user or user groups to manage access to prompt groups. However, when assigning an ACE to a user group, the group must be created and managed through the Adobe Admin console.
 
 >[!NOTE]
 >
@@ -81,7 +81,7 @@ Access Control Entries (ACEs) can be assigned to either user or user groups to m
 
 ## Additional repository permissions for managing prompts {#additional-repository-permissions}
 
-In addition to the Access Control Entries (ACEs) configured for prompt groups, you must have the appropriate AEM repository permissions to perform certain prompt-related operations. These permissions control access to supporting the AEM resources, such as metadata schemas and processing profiles.
+In addition to the ACEs configured for prompt groups, you must have the appropriate AEM repository permissions to perform certain prompt-related operations. These permissions control access to supporting the AEM resources, such as metadata schemas and processing profiles.
 
 Depending on the operations you need to perform, administrators must grant the following permissions for metadata schemas and processing profiles.
 
@@ -95,7 +95,7 @@ To assign prompts to a processing profile or remove prompts from an existing pro
 
 ## Limitations of nested user groups {#limitations-of-nested-user-groups}
 
-Nested user groups are not supported for prompt group access control. Permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from the Adobe Admin console. To ensure that permissions are evaluated correctly, administrators must assign ACEs directly to individual users or Adobe Admin Console user groups, without relying on nested group memberships.
+Nested user groups are not supported for prompt group access control. Permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from the Adobe Admin Console. To ensure that permissions are evaluated correctly, administrators must assign ACEs directly to individual users or Adobe Admin Console user groups, without relying on nested group memberships.
 
 
 **See also**
