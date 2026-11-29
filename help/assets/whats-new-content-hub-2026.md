@@ -136,7 +136,6 @@ Co-innovation features are built and validated in partnership with customers. Pa
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f0b3fcd-2f7f-4c31-a221-453fb911296f/play?isletterboxed=true">
    <img alt="Watch the Enhanced Collection Collaboration video" src="./assets/whats-new-ch-collection-collaboration.jpg" />
    </a>
-   <p><em>Co-innovation</em></p>
    <p><strong>Enhanced Collection Collaboration</strong></p>
    <ul>
       <li>Invite users and groups to collaborate and contribute assets to public or private collections.</li>
@@ -148,7 +147,6 @@ Co-innovation features are built and validated in partnership with customers. Pa
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2d27de5-78a7-43c7-8135-a7cc5f6ad97a/play?isletterboxed=true">
    <img alt="Watch the Folder Style Navigation video" src="./assets/whats-new-ch-folder-navigation.jpg" />
    </a>
-   <p><em>Co-innovation</em></p>
    <p><strong>Folder Style Navigation</strong></p>
    <ul>
       <li>Browse content through a familiar folder hierarchy.</li>
@@ -160,7 +158,6 @@ Co-innovation features are built and validated in partnership with customers. Pa
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45234582-e9ee-473e-b556-3fa310372609/play?isletterboxed=true">
    <img alt="Watch the Multi-Portal Content Hub video" src="./assets/whats-new-ch-multi-portal.jpg" />
    </a>
-   <p><em>Co-innovation</em></p>
    <p><strong>Multi-Portal Content Hub</strong></p>
    <ul>
       <li>Create tailored content experiences for different brands, regions, teams, or partners, while keeping all assets in the same repository.</li>
@@ -188,7 +185,6 @@ Co-innovation features are built and validated in partnership with customers. Pa
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
    <img alt="Watch the Upload assets to specific Folder in DAM video" src="./assets/whats-new-ch-upload-to-folder.jpg" />
    </a>
-   <p><em>Co-innovation</em></p>
    <p><strong>Upload assets to specific Folder in DAM</strong></p>
    <ul>
       <li>Upload assets directly to the right folder, keeping content organized from the start.</li>
@@ -200,7 +196,6 @@ Co-innovation features are built and validated in partnership with customers. Pa
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:83ceed1a-9c1d-4cb9-8604-1d5dc1c13654/play?isletterboxed=true">
    <img alt="Watch the Granular Actions Control video" src="./assets/whats-new-ch-granular-actions.jpg" />
    </a>
-   <p><em>Co-innovation</em></p>
    <p><strong>Granular Actions Control</strong></p>
    <ul>
       <li>Define metadata-driven governance policies for asset actions, such as download and public link sharing.</li>
