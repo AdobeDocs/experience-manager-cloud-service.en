@@ -36,12 +36,12 @@ The following features are generally available in Content Hub. Select a feature 
 <table>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
-   <img alt="Watch the Download and link sharing insights video" src="./assets/whats-new-ch-insights.jpg" />
+   <img alt="Watch the Download &amp; Link Sharing Insights video" src="./assets/whats-new-ch-insights.jpg" />
    </a>
    <p><em>GA: November 2026</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
-      <strong>Download and link sharing insights</strong>
+      <strong>Download &amp; Link Sharing Insights</strong>
       </a>
    </div>
    <ul>
@@ -52,12 +52,12 @@ The following features are generally available in Content Hub. Select a feature 
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
-   <img alt="Watch the Enhanced public link sharing and governance video" src="./assets/whats-new-ch-link-sharing.jpg" />
+   <img alt="Watch the Enhanced Public Link Sharing &amp; Governance video" src="./assets/whats-new-ch-link-sharing.jpg" />
    </a>
    <p><em>GA: November 2026</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
-      <strong>Enhanced public link sharing and governance</strong>
+      <strong>Enhanced Public Link Sharing &amp; Governance</strong>
       </a>
    </div>
    <ul>
@@ -89,12 +89,12 @@ The following features are generally available in Content Hub. Select a feature 
 <table>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
-   <img alt="Watch the AI Search and sorting video" src="./assets/whats-new-ch-ai-search.jpg" />
+   <img alt="Watch the AI Search &amp; Sorting video" src="./assets/whats-new-ch-ai-search.jpg" />
    </a>
    <p><em>GA: October 2026</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
-      <strong>AI Search and sorting</strong>
+      <strong>AI Search &amp; Sorting</strong>
       </a>
    </div>
    <ul>
@@ -106,12 +106,12 @@ The following features are generally available in Content Hub. Select a feature 
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
-   <img alt="Watch the Generate Dynamic Media renditions on the fly video" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
+   <img alt="Watch the Generate Dynamic Renditions on the Fly with Search video" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
    </a>
    <p><em>GA: August 2026</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
-      <strong>Generate Dynamic Media renditions on the fly</strong>
+      <strong>Generate Dynamic Renditions on the Fly with Search</strong>
       </a>
    </div>
    <ul>
@@ -123,12 +123,12 @@ The following features are generally available in Content Hub. Select a feature 
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
-   <img alt="Watch the Self-serve governance (ABAC) using the AEM Governance Agent video" src="./assets/whats-new-ch-abac-coworker.jpg" />
+   <img alt="Watch the Self-serve Governance (ABAC) using CX Co-Worker video" src="./assets/whats-new-ch-abac-coworker.jpg" />
    </a>
    <p><em>GA: April 2026</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
-      <strong>Self-serve governance (ABAC) using the AEM Governance Agent</strong>
+      <strong>Self-serve Governance (ABAC) using CX Co-Worker</strong>
       </a>
    </div>
    <ul>
@@ -151,12 +151,12 @@ Co-innovation features are built and validated in partnership with customers. Pa
 <table>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f0b3fcd-2f7f-4c31-a221-453fb911296f/play?isletterboxed=true">
-   <img alt="Watch the Enhanced collection collaboration video" src="./assets/whats-new-ch-collection-collaboration.jpg" />
+   <img alt="Watch the Enhanced Collection Collaboration video" src="./assets/whats-new-ch-collection-collaboration.jpg" />
    </a>
    <p><em>Co-innovation</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f0b3fcd-2f7f-4c31-a221-453fb911296f/play?isletterboxed=true">
-      <strong>Enhanced collection collaboration</strong>
+      <strong>Enhanced Collection Collaboration</strong>
       </a>
    </div>
    <ul>
@@ -167,12 +167,12 @@ Co-innovation features are built and validated in partnership with customers. Pa
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2d27de5-78a7-43c7-8135-a7cc5f6ad97a/play?isletterboxed=true">
-   <img alt="Watch the Folder-style navigation video" src="./assets/whats-new-ch-folder-navigation.jpg" />
+   <img alt="Watch the Folder Style Navigation video" src="./assets/whats-new-ch-folder-navigation.jpg" />
    </a>
    <p><em>Co-innovation</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2d27de5-78a7-43c7-8135-a7cc5f6ad97a/play?isletterboxed=true">
-      <strong>Folder-style navigation</strong>
+      <strong>Folder Style Navigation</strong>
       </a>
    </div>
    <ul>
@@ -183,12 +183,12 @@ Co-innovation features are built and validated in partnership with customers. Pa
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45234582-e9ee-473e-b556-3fa310372609/play?isletterboxed=true">
-   <img alt="Watch the Multi-portal Content Hub video" src="./assets/whats-new-ch-multi-portal.jpg" />
+   <img alt="Watch the Multi-Portal Content Hub video" src="./assets/whats-new-ch-multi-portal.jpg" />
    </a>
    <p><em>Co-innovation</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45234582-e9ee-473e-b556-3fa310372609/play?isletterboxed=true">
-      <strong>Multi-portal Content Hub</strong>
+      <strong>Multi-Portal Content Hub</strong>
       </a>
    </div>
    <ul>
@@ -202,12 +202,12 @@ Co-innovation features are built and validated in partnership with customers. Pa
 <table>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
-   <img alt="Watch the Upload assets to a specific folder video" src="./assets/whats-new-ch-upload-to-folder.jpg" />
+   <img alt="Watch the Upload assets to specific Folder in DAM video" src="./assets/whats-new-ch-upload-to-folder.jpg" />
    </a>
    <p><em>Co-innovation</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
-      <strong>Upload assets to a specific folder</strong>
+      <strong>Upload assets to specific Folder in DAM</strong>
       </a>
    </div>
    <ul>
@@ -218,12 +218,12 @@ Co-innovation features are built and validated in partnership with customers. Pa
 </td>
 <td>
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:83ceed1a-9c1d-4cb9-8604-1d5dc1c13654/play?isletterboxed=true">
-   <img alt="Watch the Granular actions control video" src="./assets/whats-new-ch-granular-actions.jpg" />
+   <img alt="Watch the Granular Actions Control video" src="./assets/whats-new-ch-granular-actions.jpg" />
    </a>
    <p><em>Co-innovation</em></p>
    <div>
       <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:83ceed1a-9c1d-4cb9-8604-1d5dc1c13654/play?isletterboxed=true">
-      <strong>Granular actions control</strong>
+      <strong>Granular Actions Control</strong>
       </a>
    </div>
    <ul>
