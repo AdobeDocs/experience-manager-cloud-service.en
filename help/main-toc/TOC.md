@@ -853,7 +853,9 @@ user-guide-title: AEM as a Cloud Service
     + [Cascading Metadata Assets View](/help/assets/cascading-metadata-assets-view.md)
   + Content Hub {#content-hub}
     + [Overview](/help/assets/product-overview.md)
-    + [What's new in Content Hub](/help/assets/whats-new.md)
+    + What's new in Content Hub {#whats-new-content-hub}
+      + [Current release features](/help/assets/whats-new.md)
+      + [2025](/help/assets/whats-new-2025.md)
     + [Deploy Content Hub](/help/assets/deploy-content-hub.md)
     + [Upload or Import brand-approved assets to Content Hub](/help/assets/upload-brand-approved-assets.md)
     + [Configure Content Hub user interface](/help/assets/configure-content-hub-ui-options.md)
