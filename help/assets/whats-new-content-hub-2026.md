@@ -13,21 +13,7 @@ role_v2:
 ---
 # What's new in Content Hub {#whats-new-content-hub}
 
-Content Hub is available as part of Experience Manager Assets as a Cloud Service for democratizing access to on-brand content for organizations and their business partners. It focuses on distributing assets for activation at scale and creation of on-brand content variants for improved marketing agility.
-
-The following video demonstrates Content Hub key capabilities:
-
->[!VIDEO](https://video.tv.adobe.com/v/3463712)
-
->[!IMPORTANT]
->
->[Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50 Content Hub Limited users.
-
-This article lists the Content Hub features released in 2026. For features released in 2025, see [What's new in Content Hub in 2025](/help/assets/whats-new-content-hub-2025.md).
-
-## Release date {#release-date}
-
-The release date of Content Hub feature release (2026.11.0) is November 19, 2026 (same as that of AEM as a Cloud Service release). The next feature release (2026.12.0) is planned for December 10, 2026.
+Content Hub is available as part of Experience Manager Assets as a Cloud Service for democratizing access to on-brand content for organizations and their business partners. It focuses on distributing assets for activation at scale and creation of on-brand content variants for improved marketing agility. This article lists the Content Hub features released in 2026. For features released in 2025, see [What's new in Content Hub in 2025](/help/assets/whats-new-content-hub-2025.md).
 
 ## Generally available features {#generally-available-features}
 
