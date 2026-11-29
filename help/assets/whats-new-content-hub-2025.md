@@ -2,6 +2,7 @@
 title: What's new in Content Hub in 2025
 description: Learn about the Content Hub capabilities released in 2025.
 role: User
+hide: true
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
@@ -12,7 +13,7 @@ role_v2:
 ---
 # What's new in Content Hub in 2025 {#whats-new-content-hub-2025}
 
-This article lists the Content Hub features released in 2025. For the latest features, see [What's new in Content Hub](/help/assets/whats-new.md).
+This article lists the Content Hub features released in 2025. For the latest features, see [What's new in Content Hub](/help/assets/whats-new-content-hub-2026.md).
 
 ## October 2025 release features {#october-2025-release-features}
 

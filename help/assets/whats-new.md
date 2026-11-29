@@ -1,6 +1,6 @@
 ---
 title: What's new in Content Hub
-description: Learn about the Content Hub capabilities released in 2026, with videos and links to documentation for each feature.
+description: Learn more on some of the recenly launched Content Hub capabilities
 role: User
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: 77a5c54c-bbc5-4dfb-9c3a-aa0620e836d0
@@ -23,216 +23,230 @@ The following video demonstrates Content Hub key capabilities:
 >
 >[Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50 Content Hub Limited users.
 
-This article lists the Content Hub features released in 2026. For features released in 2025, see [What's new in Content Hub in 2025](/help/assets/whats-new-2025.md).
-
-## Release date {#release-date}
+## Release Date {#release-date}
 
 The release date of Content Hub feature release (2026.11.0) is November 19, 2026 (same as that of AEM as a Cloud Service release). The next feature release (2026.12.0) is planned for December 10, 2026.
 
-## Generally available features {#generally-available-features}
+## November 2026 release features {#november-2026-release-features}
 
-The following features are generally available in Content Hub. Select a feature image or title to watch its video, and select **Read documentation** to learn how to use the feature.
+### Download & Link Sharing Insights {#download-and-link-sharing-insights}
 
-<table>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
-   <img alt="Watch the Download and link sharing insights video" src="./assets/whats-new-ch-insights.jpg" />
-   </a>
-   <p><em>GA: November 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
-      <strong>Download and link sharing insights</strong>
-      </a>
-   </div>
-   <ul>
-      <li><strong>Download insights</strong>: Track total downloads, unique downloaders, download trends over time, top-performing assets, and detailed download logs.</li>
-      <li><strong>Link sharing insights</strong>: Monitor the number of links created and viewed, broken down by public and private links, with trends over time.</li>
-   </ul>
-   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation</strong></a></p>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
-   <img alt="Watch the Enhanced public link sharing and governance video" src="./assets/whats-new-ch-link-sharing.jpg" />
-   </a>
-   <p><em>GA: November 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
-      <strong>Enhanced public link sharing and governance</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Share multiple assets and collections through public links.</li>
-      <li>Keep shared links current by adding or removing assets and collections at any time.</li>
-      <li>Share securely and on-brand with password protection, expiration, link revocation, and branded recipient experiences.</li>
-   </ul>
-   <p><a href="/help/assets/share-assets-content-hub.md"><strong>Read documentation</strong></a></p>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">
-   <img alt="Watch the Smart Collections video" src="./assets/whats-new-ch-smart-collections.jpg" />
-   </a>
-   <p><em>GA: October 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">
-      <strong>Smart Collections</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Keep curated content up to date automatically as new approved assets become available.</li>
-      <li>Scale content curation across brands, campaigns, products, and regions without manual collection maintenance.</li>
-      <li>Give teams instant access to the right approved content while maintaining enterprise access controls.</li>
-   </ul>
-   <p><a href="/help/assets/smart-collection-content-hub.md"><strong>Read documentation</strong></a></p>
-</td>
-</table>
+* **Download Insights**: Track total downloads, unique downloaders, download trends over time, top-performing assets ranked by downloads, and detailed logs displaying the asset download details .
 
-<table>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
-   <img alt="Watch the AI Search and sorting video" src="./assets/whats-new-ch-ai-search.jpg" />
-   </a>
-   <p><em>GA: October 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
-      <strong>AI Search and sorting</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Understand intent beyond keywords, including related concepts, synonyms, multilingual queries, and misspellings.</li>
-      <li>Discover relevant assets without knowing exact metadata or search terms.</li>
-      <li>Sort results by business context, such as Channel, Region, Campaign, SKU, and other configured attributes.</li>
-   </ul>
-   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation</strong></a></p>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
-   <img alt="Watch the Generate Dynamic Media renditions on the fly video" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
-   </a>
-   <p><em>GA: August 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
-      <strong>Generate Dynamic Media renditions on the fly</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Produce channel-specific asset variants by resizing, smart cropping, compressing, reformatting, and compositing images.</li>
-      <li>Convert assets to modern formats and optimize file size for high performance.</li>
-      <li>Ensure visual consistency using brand-safe, approved transformations.</li>
-   </ul>
-   <p><a href="/help/assets/generate-on-the-fly-dynamic-media-renditions.md"><strong>Read documentation</strong></a></p>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
-   <img alt="Watch the Self-serve governance (ABAC) using the AEM Governance Agent video" src="./assets/whats-new-ch-abac-coworker.jpg" />
-   </a>
-   <p><em>GA: April 2026</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
-      <strong>Self-serve governance (ABAC) using the AEM Governance Agent</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Create, discover, update, and delete attribute-based access control (ABAC) rules using natural language.</li>
-      <li>Preview generated access rules before applying them to ensure accuracy.</li>
-      <li>Enforce dynamic, metadata-driven access without relying on folder hierarchies.</li>
-   </ul>
-   <p><a href="/help/ai-in-aem/agentic-capabilities/brand-governance/overview.md#permission-and-digital-rights-management"><strong>Read documentation</strong></a></p>
-</td>
-</table>
+* **Link Sharing Insights**: Monitor total links created and viewed, broken down by public and private links, with trends showing link creation and views over time.
 
-## Co-innovation features {#co-innovation-features}
+   >[!VIDEO](https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true)
 
-Co-innovation features are built and validated in partnership with customers. Participating customers get early access to these capabilities, and their feedback shapes how the features evolve before general availability. Select a feature image or title to watch its video.
+### Introducing an Enhanced Asset Browsing Experience {#enhanced-browsing-experience}
 
->[!NOTE]
+Browse and manage assets in Content Hub with more ease and flexibility. The modernized browsing experience introduces new capabilities to help you find, review, and organize assets more efficiently.
+
+What's New:
+
+* **Select All Assets**: Quickly select all assets in the current view to perform bulk actions with ease.
+
+* **Customizable Card Size**: Adjust the size of asset cards to suit your browsing preferences, whether you want to see more assets at once or focus on larger previews.
+
+* **List View**: Switch between card and list views when browsing search results, giving you greater flexibility in how you explore assets.
+
+These enhancements make asset discovery and management more intuitive, efficient, and tailored to the way you work.
+
+## October 2026 release features {#october-2026-release-features}
+
+### Enhanced public link sharing and governance {#enhanced-public-link-sharing}
+
+Content Hub lets you share multiple assets and collections through public links and update existing links by adding or removing assets and collections at any time. Administrators can manage shared links with controls for password protection, expiration, and link revocation to help govern external access. Branded recipient experiences help maintain brand consistency when sharing assets with external stakeholders.
+
+>[!VIDEO](https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true)
+
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/share-assets-content-hub"}
+
+
+## September 2026 release features {#september-2026-release-features}
+
+**Smart Collections**
+
+Smart Collections enable you to automatically organize assets based on defined search criteria. When you create a Smart Collection, the collection stores the search query and filter criteria instead of storing individual assets. Assets that match the configured criteria are automatically displayed in the collection.
+
+Smart Collections automatically remain up to date. When newly approved assets satisfy the configured search criteria, they are automatically added to the collection.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3503809)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/smart-collection-content-hub"}
+
+
+## August 2026 release features {#august-2026-release-features}
+
+**Generate on-the-fly Dynamic Media renditions in Content Hub**
+
+Generate on-the-fly Dynamic Media renditions in Content Hub to quickly create asset variations tailored to different channels and content needs. This eliminates the need to maintain multiple pre-generated renditions, making it easier to adapt and reuse assets across experiences. With optimized renditions available on demand, teams can accelerate content activation and deliver the right asset variation for every experience.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/generate-on-the-fly-dynamic-media-renditions"}
+
+## May 2026 release features {#may-2026-release-features}
+
+**AI Search**
+
+AEM Assets Content Hub now includes AI Search, an advanced search capability that understands the meaning and intent behind user queries instead of relying only on exact keyword matches. AI Search delivers more accurate and context relevant results by recognizing relationships between words, concepts, and user intent. It supports multilingual queries, handles misspellings and typos, understands synonyms, and surfaces relevant assets even when users do not use exact metadata terms. 
+
+For example, a search for `Woman drinking coffee` can also return assets tagged with related terms such as `Lady`, `Girl`, `Latte`, or `Cappuccino`. 
+
+Administrators can enable or disable AI Search in Content Hub using the Configurations menu by selecting either AI Search or traditional keyword search.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/search-assets-content-hub#ai-search-aem-assets-content-hub"}
+
+
+**Custom Sorting options**
+
+Content Hub now allows administrators to enable custom metadata fields as sorting options on the Content Hub home page. In addition to the default sorting options, Size, Modified, Name, and Relevance, administrators can configure business-specific metadata fields such as Channel, Region, SKU, or Campaign to help users organize search results more effectively.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/search-assets-content-hub#configure-sorting-aem-assets-content-hub"}
+
+**Asset Search and Download Event Support for Delivery APIs**
+
+AEM Assets Delivery APIs now support asset search and asset download events, enabling organizations to track and respond to how assets are discovered and consumed across connected applications and experiences. These events help improve visibility into asset usage patterns, support analytics and reporting workflows, and simplify integrations with external systems and automation processes. 
+
+With event-driven insights, teams can better understand content engagement and build more connected digital asset workflows. For more details, see the [API documentation](https://developer.adobe.com/experience-cloud/experience-manager-apis/api/stable/assets/delivery/#operation/asset_downloaded).
+
+**Asset Delivery URL**
+
+Content Hub now allows users to copy an asset's delivery URL directly from the asset properties. This enhancement makes it easier to share and embed approved assets across websites, applications, and external systems. By providing quick access to delivery-ready links, teams can streamline content distribution workflows and accelerate asset reuse across digital experiences.
+
+>[!IMPORTANT]
 >
->To participate in a co-innovation program, contact your Adobe account team.
+>These features are available as Limited Availability features. You can [create and submit an Adobe Customer Support case](https://helpx.adobe.com/enterprise/using/support-for-experience-cloud.html) to enable it for your deployment.
 
-<table>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f0b3fcd-2f7f-4c31-a221-453fb911296f/play?isletterboxed=true">
-   <img alt="Watch the Enhanced collection collaboration video" src="./assets/whats-new-ch-collection-collaboration.jpg" />
-   </a>
-   <p><em>Co-innovation</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f0b3fcd-2f7f-4c31-a221-453fb911296f/play?isletterboxed=true">
-      <strong>Enhanced collection collaboration</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Invite users and groups to collaborate and contribute assets to public or private collections.</li>
-      <li>Add co-owners or transfer collection ownership as responsibilities change.</li>
-      <li>Notify users when a collection is shared with them.</li>
-   </ul>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2d27de5-78a7-43c7-8135-a7cc5f6ad97a/play?isletterboxed=true">
-   <img alt="Watch the Folder-style navigation video" src="./assets/whats-new-ch-folder-navigation.jpg" />
-   </a>
-   <p><em>Co-innovation</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b2d27de5-78a7-43c7-8135-a7cc5f6ad97a/play?isletterboxed=true">
-      <strong>Folder-style navigation</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Browse content through a familiar folder hierarchy.</li>
-      <li>Find assets faster without relying on search or knowing exact metadata.</li>
-      <li>Mirror business structures so teams can navigate content by brand, campaign, region, or use case.</li>
-   </ul>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45234582-e9ee-473e-b556-3fa310372609/play?isletterboxed=true">
-   <img alt="Watch the Multi-portal Content Hub video" src="./assets/whats-new-ch-multi-portal.jpg" />
-   </a>
-   <p><em>Co-innovation</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45234582-e9ee-473e-b556-3fa310372609/play?isletterboxed=true">
-      <strong>Multi-portal Content Hub</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Create tailored content experiences for different brands, regions, teams, or partners, while keeping all assets in the same repository.</li>
-      <li>Give each audience access to the right content while maintaining centralized governance.</li>
-      <li>Scale content distribution across multiple portals without duplicating assets or management effort.</li>
-   </ul>
-</td>
-</table>
 
-<table>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
-   <img alt="Watch the Upload assets to a specific folder video" src="./assets/whats-new-ch-upload-to-folder.jpg" />
-   </a>
-   <p><em>Co-innovation</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
-      <strong>Upload assets to a specific folder</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Upload assets directly to the right folder, keeping content organized from the start.</li>
-      <li>Reduce the administrative overhead of moving assets out of the default upload folder.</li>
-      <li>Improve collaboration between marketers, external partners, and DAM librarians.</li>
-   </ul>
-</td>
-<td>
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:83ceed1a-9c1d-4cb9-8604-1d5dc1c13654/play?isletterboxed=true">
-   <img alt="Watch the Granular actions control video" src="./assets/whats-new-ch-granular-actions.jpg" />
-   </a>
-   <p><em>Co-innovation</em></p>
-   <div>
-      <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:83ceed1a-9c1d-4cb9-8604-1d5dc1c13654/play?isletterboxed=true">
-      <strong>Granular actions control</strong>
-      </a>
-   </div>
-   <ul>
-      <li>Define metadata-driven governance policies for asset actions, such as download and public link sharing.</li>
-      <li>Enable or restrict actions automatically based on asset metadata, such as classification, expiration date, or usage rights.</li>
-      <li>Apply consistent governance policies across all assets without manual intervention.</li>
-   </ul>
-</td>
-</table>
+## February 2026 release features {#february-2026-release-features}
+
+**Permission management in Content Hub using AEM Governance Agent**
+
+In Content Hub, the AEM Governance Agent ensures that only the right people access the right assets at the right time. By applying granular, attribute-based controls and usage rights, it protects sensitive content while enabling secure collaboration. This means reduced compliance risk, stronger brand integrity, and faster workflows, teams can confidently share and reuse assets without worrying about unauthorized access or misuse. This balance of security and flexibility translates into higher operational efficiency and trust across the organization.
+
+![Permission Management Overview](/help/ai-in-aem/agentic-capabilities/brand-governance/assets/permission-management.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/overview#permission-and-digital-rights-management"}
+
+
+## October 2025 release features {#october-2025-release-features}
+
+**Enhancements In Content Hub download experience**
+
+Content Hub now supports downloading multiple asset renditions in a flat hierarchy, eliminating the need to navigate through multiple folders. User preferences for download behavior are now retained for a consistent experience across sessions. The new asset download experience streamlines asset management and improves efficiency by making downloaded files easier to locate and organize.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
+
+## September 2025 release features {#september-2025-release-features}
+
+**Mark Collections as Favourites**
+
+You can now mark collections as Favorites in Content Hub, making it easier to organize and retrieve them. Once added, your favourite collections are conveniently available from the **[!UICONTROL Favourites]** tab on the Content Hub home page.
+
+**Pin collections for quick access**
+
+Content Hub Administrators can now pin collections in Content Hub for quick access. Pinned collections are displayed in a dedicated **[!UICONTROL Pined]** section on the Collections home page, making it easier to keep important collections within reach.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/collections-content-hub#pin-unpin-collection"}
+
+## August 2025 release features {#august-release-features}
+
+**Bulk Search via Filter Properties**
+
+Content Hub now makes it faster to discover the assets you need. With the new Bulk Search capability, you can enter multiple values for any filter property—separated by a delimiter (for example, multiple SKU IDs)—and instantly retrieve all matching assets using a single search.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/search-assets-content-hub#bulk-search"}
+
+## July 2025 release features {#july-2025-release-features}
+
+**Enhanced branding flexibility in Content Hub**
+
+Building on existing personalization features, Content Hub now allows admins to further tailor their deployment by adding custom logo images. Support for the TIFF file format has also been added for both banner and logo images, enabling greater design flexibility.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/configure-content-hub-ui-options#configure-branding-content-hub"}
+
+**Smarter sharing with titled links**
+
+You can now add a title when generating a shared link—whether from the asset details view or after selecting one or more assets. This helps recipients easily identify the purpose of each link, especially when receiving multiple shared assets.
+
+![private and public link](/help/assets/assets/shared-link-for-assets.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/share-assets-content-hub"}
+
+**Improved filter navigation**
+
+Content Hub now includes a **Show All** option within filters, allowing users to view all available facets along with asset counts from the current limitation of viewing only upto ten facets. Enhanced search and sort capabilities within each filter make it easier to discover and manage assets more efficiently.
+
+## June 2025 release features {#june-2025-release-features}
+
+### Collections governance {#collections-governance}
+
+Content Hub now lets you control access to collections during creation, ensuring only authorized users can view or manage grouped assets. It ensures improved security, better collaboration, organized asset management, and simplified governance.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3463336)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/collections-content-hub#create-collections"}
+
+## May 2025 release features {#may-2025-release-features}
+
+Content Hub May release includes the following features:
+
+* [Attribute-based Access Control](#attribute-based-access-control)
+
+* [UI Branding](#ui-branding)
+
+* [Public link sharing](#public-link-sharing)
+
+* [Download multiple assets as a ZIP](#download-multiple-assets-as-zip)
+
+* [Dynamic Media renditions in Content Hub](#dynamic-media-renditions)
+
+### Attribute-based Access Control (ABAC) {#attribute-based-access-control}
+
+Content Hub now allows you to apply rule-based restrictions to access assets. Asset permissions ensure governance and also make sure that only the relevant assets are accessible to users.
+
+The asset restriction rules are based on metadata and if the conditions defined in the rule match the asset metadata, the asset gets displayed to the user groups.
+
+Some of the key benefits of Attribute-based Access Control include:
+
+* Eliminates the dependency on folder structure for permissions
+
+* Allows administrators to upload assets and retroactively determine permission structures
+
+* Reduces number of duplicates - improves asset integrity. Duplicates are needed in folder based permissions when same assets are shared with different groups.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/attribute-based-access-control"}
+
+### UI Branding {#ui-branding}
+
+Content Hub now allows administrators to customize the user interface with brand-specific elements, including banner images, banner titles and body text, as well as primary and secondary colors. These enhancements help ensure brand consistency, simplify user onboarding, and build trust.
+
+![UI Branding](/help/assets/assets/content-hub-ui-branding.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/configure-content-hub-ui-options#configure-branding-content-hub"}
+
+### Public link sharing {#public-link-sharing}
+
+Content Hub now supports generating shareable links to allow external users, without application access, to view asset metadata or download assets.
+
+![UI Branding](/help/assets/assets/public-and-private-link.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/share-assets-content-hub"}
+
+### Download multiple assets as a ZIP {#download-multiple-assets-as-zip}
+
+Content Hub now also allows you to download the selected assets and their renditions in a ZIP file and not as separate files simplifying file management for you.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
+
+### Dynamic Media renditions in Content Hub {#dynamic-media-renditions}
+
+Access all your Dynamic Media preset renditions and smart-crops for download, directly from within the Content Hub User Interface.
+
+​![Dynamic Media renditions](/help/assets/assets/dm-renditions-content-hub.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
+
 
 **See also**
 
