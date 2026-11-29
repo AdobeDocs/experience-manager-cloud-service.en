@@ -124,7 +124,7 @@ The following features are generally available in Content Hub. Select a thumbnai
 
 ## Co-innovation features {#co-innovation-features}
 
-Co-innovation features are built and validated in partnership with customers. Participating customers get early access to these capabilities, and their feedback shapes how the features evolve before general availability. Select a thumbnail to play a feature video.
+Co-innovation features are built and validated in partnership with customers. Participating customers get early access to these capabilities, and their feedback shapes how the features evolve before general availability. Select a thumbnail to play a feature video, and select **Join this co-innovation** to express interest in participating.
 
 >[!NOTE]
 >
@@ -168,13 +168,13 @@ Co-innovation features are built and validated in partnership with customers. Pa
 </tr>
 <tr>
 <td>
-   <p><em>Co-innovation</em></p>
+   <p><a href="https://forms.cloud.microsoft/r/8cjbg9Z6me"><strong>Join this co-innovation</strong></a></p>
 </td>
 <td>
-   <p><em>Co-innovation</em></p>
+   <p><a href="https://forms.cloud.microsoft/r/8cjbg9Z6me"><strong>Join this co-innovation</strong></a></p>
 </td>
 <td>
-   <p><em>Co-innovation</em></p>
+   <p><a href="https://forms.cloud.microsoft/r/8cjbg9Z6me"><strong>Join this co-innovation</strong></a></p>
 </td>
 </tr>
 </table>
@@ -206,10 +206,10 @@ Co-innovation features are built and validated in partnership with customers. Pa
 </tr>
 <tr>
 <td>
-   <p><em>Co-innovation</em></p>
+   <p><a href="https://forms.cloud.microsoft/r/8cjbg9Z6me"><strong>Join this co-innovation</strong></a></p>
 </td>
 <td>
-   <p><em>Co-innovation</em></p>
+   <p><a href="https://forms.cloud.microsoft/r/8cjbg9Z6me"><strong>Join this co-innovation</strong></a></p>
 </td>
 </tr>
 </table>
