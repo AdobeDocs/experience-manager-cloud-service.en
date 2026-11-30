@@ -18,9 +18,9 @@ role_v2:
 ---
 # Manage prompt groups and access permissions {#manage-prompt-access}
 
-Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
+Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. For details on how to configure BAM, see [Brand-Aware Metadata best practices](brand-aware-metadata-best-practices.md).
 
-Access Control Entries (ACEs) associate users or supported user groups with prompt-group privileges. In addition to prompt-group access, users need Adobe Experience Manager (AEM) repository permissions to access metadata schemas and assign or remove prompts from processing profiles. For details on how to configure BAM and generate metadata, see [Brand-Aware Metadata best practices](brand-aware-metadata-best-practices.md).
+Access Control Entries (ACEs) associate users or supported user groups with prompt-group privileges. In addition to prompt-group access, users need Adobe Experience Manager (AEM) repository permissions to access metadata schemas and assign or remove prompts from processing profiles. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
 
 ## Before you begin {#before-you-begin}
 
