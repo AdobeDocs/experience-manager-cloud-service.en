@@ -1,0 +1,146 @@
+---
+title: What's new in Content Hub
+description: Learn about the Content Hub capabilities released in 2026, with videos and links to documentation for each feature.
+role: User
+hide: true
+badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+---
+# What's new in Content Hub {#whats-new-content-hub}
+
+Content Hub is available as part of Experience Manager Assets as a Cloud Service for democratizing access to on-brand content for organizations and their business partners. It focuses on distributing assets for activation at scale and creation of on-brand content variants for improved marketing agility. This article lists the Content Hub features released in 2026. For features released in 2025, see [What's new in Content Hub in 2025](/help/assets/whats-new-content-hub-2025.md).
+
+>[!IMPORTANT]
+>
+>[Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50 Content Hub Limited users.
+
+## Generally available features {#generally-available-features}
+
+The following features are generally available in Content Hub. Select a thumbnail to play a feature video, and select **Read documentation** to learn how to use the feature.
+
+<table>
+<tr>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
+   <img alt="Watch the Download &amp; Link Sharing Insights video" src="./assets/whats-new-ch-insights.jpg" />
+   </a>
+   <p><em>GA: November 2026</em></p>
+   <p><strong>Download &amp; Link Sharing Insights</strong></p>
+   <ul>
+      <li><strong>Download insights</strong>: Track total downloads, unique downloaders, download trends over time, top-performing assets, and detailed download logs.</li>
+      <li><strong>Link sharing insights</strong>: Monitor the number of links created and viewed, broken down by public and private links, with trends over time.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
+   <img alt="Watch the Enhanced Public Link Sharing &amp; Governance video" src="./assets/whats-new-ch-link-sharing.jpg" />
+   </a>
+   <p><em>GA: November 2026</em></p>
+   <p><strong>Enhanced Public Link Sharing &amp; Governance</strong></p>
+   <ul>
+      <li>Share multiple assets and collections through public links.</li>
+      <li>Keep shared links current by adding or removing assets and collections at any time.</li>
+      <li>Share securely and on-brand with password protection, expiration, link revocation, and branded recipient experiences.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">
+   <img alt="Watch the Smart Collections video" src="./assets/whats-new-ch-smart-collections.jpg" />
+   </a>
+   <p><em>GA: October 2026</em></p>
+   <p><strong>Smart Collections</strong></p>
+   <ul>
+      <li>Keep curated content up to date automatically as new approved assets become available.</li>
+      <li>Scale content curation across brands, campaigns, products, and regions without manual collection maintenance.</li>
+      <li>Give teams instant access to the right approved content while maintaining enterprise access controls.</li>
+   </ul>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/share-assets-content-hub.md"><strong>Read documentation</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/smart-collection-content-hub.md"><strong>Read documentation</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
+   <img alt="Watch the AI Search &amp; Sorting video" src="./assets/whats-new-ch-ai-search.jpg" />
+   </a>
+   <p><em>GA: October 2026</em></p>
+   <p><strong>AI Search &amp; Sorting</strong></p>
+   <ul>
+      <li>Understand intent beyond keywords, including related concepts, synonyms, multilingual queries, and misspellings.</li>
+      <li>Discover relevant assets without knowing exact metadata or search terms.</li>
+      <li>Sort results by business context, such as Channel, Region, Campaign, SKU, and other configured attributes.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
+   <img alt="Watch the Generate Dynamic Renditions on the Fly with Search video" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
+   </a>
+   <p><em>GA: August 2026</em></p>
+   <p><strong>Generate Dynamic Renditions on the Fly with Search</strong></p>
+   <ul>
+      <li>Produce channel-specific asset variants by resizing, smart cropping, compressing, reformatting, and compositing images.</li>
+      <li>Convert assets to modern formats and optimize file size for high performance.</li>
+      <li>Ensure visual consistency using brand-safe, approved transformations.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
+   <img alt="Watch the Self-serve Governance (ABAC) using CX Co-Worker video" src="./assets/whats-new-ch-abac-coworker.jpg" />
+   </a>
+   <p><em>GA: April 2026</em></p>
+   <p><strong>Self-serve Governance (ABAC) using CX Co-Worker</strong></p>
+   <ul>
+      <li>Create, discover, update, and delete attribute-based access control (ABAC) rules using natural language.</li>
+      <li>Preview generated access rules before applying them to ensure accuracy.</li>
+      <li>Enforce dynamic, metadata-driven access without relying on folder hierarchies.</li>
+   </ul>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/generate-on-the-fly-dynamic-media-renditions.md"><strong>Read documentation</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/ai-in-aem/agentic-capabilities/brand-governance/overview.md#permission-and-digital-rights-management"><strong>Read documentation</strong></a></p>
+</td>
+</tr>
+</table>
+
+**See also**
+
+* [Translate Assets](/help/assets/translate-assets.md)
+* [Assets HTTP API](/help/assets/mac-api-assets.md)
+* [Assets supported file formats](/help/assets/file-format-support.md)
+* [Search assets](/help/assets/search-assets.md)
+* [Connected assets](/help/assets/use-assets-across-connected-assets-instances.md)
+* [Asset reports](/help/assets/asset-reports.md)
+* [Metadata schemas](/help/assets/metadata-schemas.md)
+* [Download assets](/help/assets/download-assets-from-aem.md)
+* [Manage metadata](/help/assets/manage-metadata.md)
+* [Manage Dynamic Media templates](/help/assets/dynamic-media/manage-dynamic-media-templates.md)
+* [Manage reports in Assets view](/help/assets/manage-reports-assets-view.md)
+* [Search facets](/help/assets/search-facets.md)
+* [Manage collections](/help/assets/manage-collections.md)
+* [Bulk metadata import](/help/assets/metadata-import-export.md)
+* [Publish Assets to AEM and Dynamic Media](/help/assets/publish-assets-to-aem-and-dm.md)
+
