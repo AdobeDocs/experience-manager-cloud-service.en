@@ -83,7 +83,7 @@ To enable the Content Automation by Firefly Services add-on for AEM as a Cloud S
 
 >[!NOTE]
 >
-> Content Automation by Firefly Services is a new add-on, superseding the previous "Content Automation" add-on. It provides the equivalent functionality (the 7 creative operations supported). Customers who licensed the previous add-on can continue using it and are encouraged to update to the new add-on upon renewal. Please get in touch with your Adobe representative to learn more.
+> Content Automation by Firefly Services is a new add-on, superseding the previous "Content Automation" add-on. It provides the equivalent functionality (the seven creative operations supported). Customers who licensed the previous add-on can continue using it and are encouraged to update to the new add-on upon renewal. Get in touch with your Adobe representative to learn more.
 
 ## Use a processing profile to edit your creative assets in bulk {#process-assets}
 

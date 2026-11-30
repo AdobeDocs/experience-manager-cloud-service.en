@@ -12,7 +12,7 @@ role_v2:
 
 # Developing with Content Automation by Firefly Services {#developing-with-content-automation-by-firefly-services}
 
-This article provides information for developers of [!DNL Assets] as a [!DNL Cloud Service], who want to develop code leveraging Adobe Creative Cloud APIs provided by the [Content Automation by Firefly Services](/help/assets/cc-api-integration.md) add-on. The add-on provides access to 7 creative operations powered by the [Adobe Photoshop API V2](https://developer.adobe.com/firefly-services/docs/photoshop/) that can be executed on content from [!DNL Assets].
+This article provides information for developers of [!DNL Assets] as a [!DNL Cloud Service], who want to develop code leveraging Adobe Creative Cloud APIs provided by the [Content Automation by Firefly Services](/help/assets/cc-api-integration.md) add-on. The add-on provides access to seven creative operations powered by the [Adobe Photoshop API V2](https://developer.adobe.com/firefly-services/docs/photoshop/) that can be executed on content from [!DNL Assets].
 
 ## Prerequisites {#prerequisites}
 
@@ -26,7 +26,7 @@ Note that the Photoshop API V2 is also available via other Adobe products, inclu
 
 >[!NOTE]
 >
-> Photoshop API V2 requires special set up for authentication with the Content Automation by Firefly Services add-on. When you are ready to start developing, please create a support ticket requesting assistance with the authentication setup.
+> Photoshop API V2 requires special set up for authentication with the Content Automation by Firefly Services add-on. When you are ready to start developing, create a support ticket requesting assistance with the authentication setup.
 
 ## Developer guides and examples {#developer-guides-examples}
 
@@ -40,7 +40,7 @@ You can follow the AppBuilder guide on [building a custom Asset Compute worker](
 
 ## API operations available {#api-operations-available}
 
-As a part of the [Content Automation by Firefly Services](/help/assets/cc-api-integration.md) add-on, developers have access to seven API operations provided by the [Adobe Photoshop API V2](https://developer.adobe.com/firefly-services/docs/photoshop/). Please refer to the table below for details.
+As a part of the [Content Automation by Firefly Services](/help/assets/cc-api-integration.md) add-on, developers have access to seven API operations provided by the [Adobe Photoshop API V2](https://developer.adobe.com/firefly-services/docs/photoshop/). Refer to the table below for details.
 
 | **Photoshop API operation** | **Capability**                                                                              | **Photoshop API documentation**                                                                                                                                                          | **Photoshop API endpoint**                                                                                                                                                                                                              |
 | --------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
