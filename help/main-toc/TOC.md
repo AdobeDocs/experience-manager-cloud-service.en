@@ -838,6 +838,7 @@ user-guide-title: AEM as a Cloud Service
     + [Manage asset metadata](/help/assets/metadata-assets-view.md)
     + [Import metadata form from Admin View to Assets View](/help/assets/import-metadata-form-from-admin-view-to-assets-view.md)
     + [Bulk rename](/help/assets/bulk-rename-assets-view.md)
+    + [Export metadata from Assets View](/help/assets/bulk-metadata-export.md)
     + [Bulk metadata edit](/help/assets/bulk-metadata-edit.md)
     + [Share assets](/help/assets/share-links-for-assets-view.md)
     + [Manage collections](/help/assets/manage-collections-assets-view.md)
