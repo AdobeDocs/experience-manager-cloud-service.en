@@ -1,5 +1,5 @@
 ---
-title: Content Automation by Firfly Services for integration with Photoshop API
+title: Content Automation by Firefly Services for integration with Photoshop API
 description: Generate variations of assets using integration with Creative Cloud Photoshop API
 contentOwner: AG
 feature: Upload, Asset Processing, Publishing, Asset Compute Microservices, Photoshop API
@@ -64,26 +64,26 @@ Admins can create processing profiles to automate the following creative operati
 To enable the Content Automation by Firefly Services add-on for AEM as a Cloud Service program using Cloud Manager:
 
  1. Contact your account representative to license the Content Automation by Firefly Services add-on.
- 2. Access Cloud Manager and switch  to your organization using the organization selector.
- 3. Click **[!UICONTROL Add Program]** and specify a program name.
- 4. Click **[!UICONTROL Continue]**.
- 5. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
- 6. Click **[!UICONTROL Create]**.
- 7. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
+ 1. Access Cloud Manager and switch to your organization using the organization selector.
+ 1. Click **[!UICONTROL Add Program]** and specify a program name.
+ 1. Click **[!UICONTROL Continue]**.
+ 1. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
+ 1. Click **[!UICONTROL Create]**.
+ 1. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
 
  If you need to add Content Automation by Firefly Services add-on to an existing AEM as a Cloud Service program in Cloud Manager:
 
-   8. Click ... on the program card.
+   1. Click ... on the program card.
 
-   9. Select **[!UICONTROL Edit Program]** and then select **[!UICONTROL Solutions & Add-ons]** tab.
+   1. Select **[!UICONTROL Edit Program]** and then select **[!UICONTROL Solutions & Add-ons]** tab.
 
-   10. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
-   11. Click **[!UICONTROL Update]**.
-   12. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
+   1. Expand **[!UICONTROL Assets]** and select **[!UICONTROL Content Automation by Firefly Services]**.
+   1. Click **[!UICONTROL Update]**.
+   1. Run the pipeline to [deploy the changes to Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/deploy-code.html).
 
 >[!NOTE]
 >
-> Content Automation by Firefly Services is a new add-on, superseding the previous "Content Automation" add-on. It provides the equivalent functionality (the 7 creative operations supported). Customers who licensed the previous add-on can continue using it and are encouraged to update to the new add-on upon renewal. Please get in touch with your Adobe representative to learn more. 
+> Content Automation by Firefly Services is a new add-on, superseding the previous "Content Automation" add-on. It provides the equivalent functionality (the 7 creative operations supported). Customers who licensed the previous add-on can continue using it and are encouraged to update to the new add-on upon renewal. Please get in touch with your Adobe representative to learn more.
 
 ## Use a processing profile to edit your creative assets in bulk {#process-assets}
 
@@ -91,25 +91,25 @@ To use processing profiles to automatically create variations, follow these step
 
 1. Navigate to **[!UICONTROL Tools]** > **[!UICONTROL Assets]** > **[!UICONTROL Processing Profiles]**.
 
-2. Select **[!UICONTROL Create]**, and specify a **[!UICONTROL Name]**.
+1. Select **[!UICONTROL Create]**, and specify a **[!UICONTROL Name]**.
 
-3. Select the **[!UICONTROL Creative]** tab, specify the output folder, select **[!UICONTROL Add New]** to add a creative configuration.
+1. Select the **[!UICONTROL Creative]** tab, specify the output folder, select **[!UICONTROL Add New]** to add a creative configuration.
 
-4. Provide **[!UICONTROL Rendition Name]** (or output name), **[!UICONTROL Extension]** (or file type), select **[!UICONTROL Quality]** (or output parameters), select **[!UICONTROL Includes]** and **[!UICONTROL Excludes]** MIME type lists (or input asset filter), and select the required creative operation.
+1. Provide **[!UICONTROL Rendition Name]** (or output name), **[!UICONTROL Extension]** (or file type), select **[!UICONTROL Quality]** (or output parameters), select **[!UICONTROL Includes]** and **[!UICONTROL Excludes]** MIME type lists (or input asset filter), and select the required creative operation.
 
    ![[!UICONTROL Creative] tab in [!UICONTROL Processing Profile]](assets/creative-processing-profile.png)
 
-5. Some operations require extra parameters (asset). Provide values for these extra parameters, if necessary.
+1. Some operations require extra parameters (asset). Provide values for these extra parameters, if necessary.
 
-6. Add more creative operations as a part of the same processing profile or Save the profile.
+1. Add more creative operations as a part of the same processing profile or Save the profile.
 
-7. Apply the processing profile to a folder. On a folder's **[!UICONTROL Properties]** page, select **[!UICONTROL Asset Processing]**, and select the processing profile to apply.
+1. Apply the processing profile to a folder. On a folder's **[!UICONTROL Properties]** page, select **[!UICONTROL Asset Processing]**, and select the processing profile to apply.
 
 After you apply the processing profile to a DAM folder, all the assets uploaded or updated in this folder execute the defined operations in addition to the standard processing. The subfolders inherit the same profiles as applied on the parent folders. Users can override this inheritance.
 
-To reprocess existing assets, select **[!UICONTROL Reprocess]** option, and then select the required processing profile. This will execute creative operations defined in the profile on the assets you selected. 
+To reprocess existing assets, select **[!UICONTROL Reprocess]** option, and then select the required processing profile. This executes creative operations defined in the profile on the assets you selected.
 
-![Reprocess assets with a processing profile](assets/reprocess-content-automation.png)
+![Reprocess assets with a processing profile](assets/content-automation-reprocess.png)
 
 *Figure: Reprocess existing assets with creative processing profiles*
 
