@@ -1,0 +1,134 @@
+---
+title: What's new in Content Hub in 2025
+description: Learn about the Content Hub capabilities released in 2025.
+role: User
+hide: true
+badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+---
+# What's new in Content Hub in 2025 {#whats-new-content-hub-2025}
+
+This article lists the Content Hub features released in 2025. For the latest features, see [What's new in Content Hub](/help/assets/whats-new-content-hub-2026.md).
+
+## October 2025 release features {#october-2025-release-features}
+
+**Enhancements In Content Hub download experience**
+
+Content Hub now supports downloading multiple asset renditions in a flat hierarchy, eliminating the need to navigate through multiple folders. User preferences for download behavior are now retained for a consistent experience across sessions. The new asset download experience streamlines asset management and improves efficiency by making downloaded files easier to locate and organize.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
+
+## September 2025 release features {#september-2025-release-features}
+
+**Mark Collections as Favourites**
+
+You can now mark collections as Favorites in Content Hub, making it easier to organize and retrieve them. Once added, your favourite collections are conveniently available from the **[!UICONTROL Favourites]** tab on the Content Hub home page.
+
+**Pin collections for quick access**
+
+Content Hub Administrators can now pin collections in Content Hub for quick access. Pinned collections are displayed in a dedicated **[!UICONTROL Pined]** section on the Collections home page, making it easier to keep important collections within reach.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/collections-content-hub#pin-unpin-collection"}
+
+## August 2025 release features {#august-release-features}
+
+**Bulk Search via Filter Properties**
+
+Content Hub now makes it faster to discover the assets you need. With the new Bulk Search capability, you can enter multiple values for any filter property—separated by a delimiter (for example, multiple SKU IDs)—and instantly retrieve all matching assets using a single search.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/search-assets-content-hub#bulk-search"}
+
+## July 2025 release features {#july-2025-release-features}
+
+**Enhanced branding flexibility in Content Hub**
+
+Building on existing personalization features, Content Hub now allows admins to further tailor their deployment by adding custom logo images. Support for the TIFF file format has also been added for both banner and logo images, enabling greater design flexibility.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/configure-content-hub-ui-options#configure-branding-content-hub"}
+
+**Smarter sharing with titled links**
+
+You can now add a title when generating a shared link—whether from the asset details view or after selecting one or more assets. This helps recipients easily identify the purpose of each link, especially when receiving multiple shared assets.
+
+![private and public link](/help/assets/assets/shared-link-for-assets.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/share-assets-content-hub"}
+
+**Improved filter navigation**
+
+Content Hub now includes a **Show All** option within filters, allowing users to view all available facets along with asset counts from the current limitation of viewing only upto ten facets. Enhanced search and sort capabilities within each filter make it easier to discover and manage assets more efficiently.
+
+## June 2025 release features {#june-2025-release-features}
+
+### Collections governance {#collections-governance}
+
+Content Hub now lets you control access to collections during creation, ensuring only authorized users can view or manage grouped assets. It ensures improved security, better collaboration, organized asset management, and simplified governance.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3463336)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/collections-content-hub#create-collections"}
+
+## May 2025 release features {#may-2025-release-features}
+
+Content Hub May release includes the following features:
+
+* [Attribute-based Access Control](#attribute-based-access-control)
+
+* [UI Branding](#ui-branding)
+
+* [Public link sharing](#public-link-sharing)
+
+* [Download multiple assets as a ZIP](#download-multiple-assets-as-zip)
+
+* [Dynamic Media renditions in Content Hub](#dynamic-media-renditions)
+
+### Attribute-based Access Control (ABAC) {#attribute-based-access-control}
+
+Content Hub now allows you to apply rule-based restrictions to access assets. Asset permissions ensure governance and also make sure that only the relevant assets are accessible to users.
+
+The asset restriction rules are based on metadata and if the conditions defined in the rule match the asset metadata, the asset gets displayed to the user groups.
+
+Some of the key benefits of Attribute-based Access Control include:
+
+* Eliminates the dependency on folder structure for permissions
+
+* Allows administrators to upload assets and retroactively determine permission structures
+
+* Reduces number of duplicates - improves asset integrity. Duplicates are needed in folder based permissions when same assets are shared with different groups.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/attribute-based-access-control"}
+
+### UI Branding {#ui-branding}
+
+Content Hub now allows administrators to customize the user interface with brand-specific elements, including banner images, banner titles and body text, as well as primary and secondary colors. These enhancements help ensure brand consistency, simplify user onboarding, and build trust.
+
+![UI Branding](/help/assets/assets/content-hub-ui-branding.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/configure-content-hub-ui-options#configure-branding-content-hub"}
+
+### Public link sharing {#public-link-sharing}
+
+Content Hub now supports generating shareable links to allow external users, without application access, to view asset metadata or download assets.
+
+![UI Branding](/help/assets/assets/public-and-private-link.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/share-assets-content-hub"}
+
+### Download multiple assets as a ZIP {#download-multiple-assets-as-zip}
+
+Content Hub now also allows you to download the selected assets and their renditions in a ZIP file and not as separate files simplifying file management for you.
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
+
+### Dynamic Media renditions in Content Hub {#dynamic-media-renditions}
+
+Access all your Dynamic Media preset renditions and smart-crops for download, directly from within the Content Hub User Interface.
+
+​![Dynamic Media renditions](/help/assets/assets/dm-renditions-content-hub.png)
+
+[!BADGE Dive Deeper into this Feature]{type=Informative url="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-hub/download-assets-content-hub#download-asset-renditions"}
