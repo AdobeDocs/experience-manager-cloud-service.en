@@ -16,7 +16,7 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 ---
-# Manage prompt groups and access permissions in AEM {#manage-prompt-access}
+# Manage prompt groups and access permissions {#manage-prompt-access}
 
 Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
 
