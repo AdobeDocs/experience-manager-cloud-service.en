@@ -25,8 +25,8 @@ Access Control Entries (ACEs) associate users or supported user groups with prom
 ## Before you begin {#before-you-begin}
 
 Ensure you have:
-* Access to an AEM Assets as a Cloud Service with BAM enabled.
-* Access Control Entries (ACEs) and the appropriate AEM repository permissions to perform prompt-related operations.
+* Access to AEM with permission to configure ACEs.
+* The appropriate AEM repository permission to perform prompt-related operations.
 
 ## Prompt groups and default permissions {#prompt-groups-default-access}
 
