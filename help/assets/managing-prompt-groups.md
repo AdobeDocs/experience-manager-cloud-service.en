@@ -69,13 +69,13 @@ A new prompt group is created automatically when an ACE is configured with the a
 1. Click **[!UICONTROL Add]**.
 ![Adding ACE](assets/adding.png)
 
-The following privileges are mapped to prompt group permissions.
+   The following privileges are mapped to prompt group permissions.
 
-| Privileges on ACE | Type of access |
-| --- | --- |
-| `jcr:all` | All privileges, including read, write, and delete. |
-| `jcr:read` | Read access to prompts. |
-| `rep:write` | Write and delete access to prompts. |
+   | Privileges on ACE | Type of access |
+   | --- | --- |
+   | `jcr:all` | All privileges, including read, write, and delete. |
+   | `jcr:read` | Read access to prompts. |
+   | `rep:write` | Write and delete access to prompts. |
 
 ## Supported users and user groups for Access Control Entries (ACEs) {#supported-users-and-user-groups}
 
