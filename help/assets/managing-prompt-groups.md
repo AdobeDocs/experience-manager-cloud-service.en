@@ -119,6 +119,7 @@ These permissions are required in addition to the metadata schema permissions an
 
 A single ACE can be used to grant a user or an Adobe Admin console user group access to multiple prompt groups. This simplifies permission management when the same set of users requires access to several prompt groups. Instead of creating separate ACEs for each prompt group, administrators can configure a single ACE and specify multiple prompt group names using the `autogen:promptGroup` restriction. This allows the selected user or user group to access multiple prompt groups through a single ACE, reducing configuration overhead and simplifying access management.
 
+![Assigning Access to Multiple Prompt Groups](assets/autogen.png)
 
 **See also**
 
