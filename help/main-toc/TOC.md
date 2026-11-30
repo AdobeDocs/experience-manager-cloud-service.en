@@ -696,6 +696,7 @@ user-guide-title: AEM as a Cloud Service
     + [Developer docs and APIs references](/help/assets/developer-reference-material-apis.md)
     + [Folder metadata schema](/help/assets/folder-metadata-schema.md)
     + [Generate Brand Aware metadata](/help/assets/brand-aware-metadata.md)
+    + [Manage prompt groups and access permissions](/help/assets/managing-prompt-groups.md)
     + [Work with image and video profiles](/help/assets/dynamic-media/about-image-video-profiles.md)
     + [Translate assets](/help/assets/translate-assets.md)
     + [Search facets](/help/assets/search-facets.md)
