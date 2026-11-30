@@ -22,7 +22,7 @@ level_v2:
 ---
 # Rule Editor Enhancements and Use Cases
 
-<span class="preview"> These are pre-release features available through our <a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/release-notes/prerelease.html#new-features">pre-release channel</a>. These enhancements are also applicable for Edge Delivery Services Forms.
+Rule Editor enhancements have different availability and access requirements. Check the feature-availability comparison below before configuring your environment. The prerelease enhancements described in this article also apply to Edge Delivery Services Forms. Availability depends on the form type and supported release identified in each row.
 
 This article introduces the latest enhancements to the rule editor in Adaptive Forms. These updates are designed to help you define form behavior more easily, without writing custom code, and to create more dynamic, responsive, and personalized form experiences.
 
@@ -38,9 +38,28 @@ The table below lists recent enhancements to the rule editor in Adaptive Forms, 
 | [Combined When conditions with the File Attachment component](#combined-when-conditions-with-the-file-attachment-component) | Create a When rule for the File Attachment component using Add Condition and AND or OR logic, so the attachment is evaluated together with other validations. | - Actions run only when attachment state and other checks evaluate as intended <br> - Fewer chained rules for upload scenarios <br> - Clearer authoring for forms that require files and validated inputs together |
 | [Support for query string, UTM, and browser parameters](#url-and-browser-parameter-based-rules-in-adaptive-forms) | Create rules that adapt form behavior based on URL parameters or browser-specific values.        | - Enables personalization based on source or environment <br> - Useful for marketing or tracking-specific flows <br> - No need for extra scripting or customization |
 
+The following comparison distinguishes the enhancements covered in this article from related Rule Editor capabilities. **GA** means generally available in the supported regular release. **Prerelease** means documented for the prerelease channel. **Early Access** requires an access request to Adobe.
+
+| Enhancement | Availability | Access method |
+|---|---|---|
+| Validate fields, panels, and forms using `validate()` | Documented prerelease | Enable the prerelease channel in cloud development or sandbox environments, or prerelease mode in the local SDK. |
+| Download Document of Record from the Rule Editor | Documented prerelease | Use the prerelease channel or SDK prerelease mode. The form must also be configured to generate a Document of Record. |
+| Dynamic variables: Set Variable Value and Get Variable Value | Documented prerelease | Use the prerelease channel or SDK prerelease mode. Authoring still checks `FT_FORMS-19884` for the functions and additionally `FT_FORMS-19582` for top-level actions. If unavailable, ask Adobe Support to check feature-specific access and the deployed runtime. These checks do not mean every customer must request manual activation. Do not use local SDK toggle instructions for hosted cloud environments. |
+| Custom event-based rules | Documented prerelease | Use the prerelease channel or SDK prerelease mode. |
+| Context-aware rule execution for repeatable panels | Documented prerelease | Use the prerelease channel or SDK prerelease mode. |
+| Combined When conditions for the File Attachment component | Documented prerelease | Use the prerelease channel or SDK prerelease mode. |
+| Rules using query string, UTM, and browser parameters | Documented prerelease | Use the prerelease channel or SDK prerelease mode. |
+| Navigate To with `EVENT_PAYLOAD` in Invoke Service handlers | GA in October 2026 for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required for this GA capability. |
+| Functions and mathematical expressions in Invoke Service input parameters | GA in October 2026 for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required for this GA capability. |
+| Retrieve values from a JSON array and bind them to fields | GA in October 2026 for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required for this GA capability. |
+| Direct API integration without a Form Data Model | Early Access, not GA | [Request Early Access](mailto:aem-forms-ea@adobe.com). Follow the feature's [API Integration Tool instructions](/help/forms/api-integration-in-rule-editor.md) after access is confirmed. |
+| Client-side custom-function parsing for ES10+ features, including newer syntax such as optional chaining | Default-enabled for Adaptive Forms v2 (AFv2) in updated builds | Use compatible backend and authoring versions with default parser support. These builds do not require `FT_FORMS-17107` for the AFv2 parser. For older builds, contact Adobe Support rather than assuming prerelease mode alone is sufficient. This does not describe the older ECMAScript 2019 support or foundation-component forms. |
+| Static imports for custom functions in Universal Editor | Part of the same client-side parser enhancement, default-enabled in updated AFv2 builds; not a separately enrolled feature | Use compatible updated backend and authoring versions and follow the [Universal Editor static-import instructions](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md). Keep the configured entry script and import reusable modules from it. Updated builds with default parser support do not require the parser toggle; other Edge Delivery Services setup requirements still apply. |
+| Form-specific custom-function scripts in Edge Delivery Services Forms | GA for Edge Delivery Services Forms | Set **Custom Function Path** in the [form configuration](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md) to the desired script. Leave it blank to use `/blocks/form/functions.js`. Script loading still checks `FT_FORMS-12423`. If scripts do not load, ask Adobe Support to check feature availability and the environment configuration. GA does not mean every internal toggle has been removed. |
+
 >[!NOTE]
 >
-> The enhancements are also applicable to the [Rule Editor of Edge Delivery Sevices Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md).
+> The prerelease enhancements described in this article are also applicable to the [Rule Editor of Edge Delivery Services Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md). For related capabilities in the comparison, follow the form-type and release requirements in each row.
 
 Let's now explore each method in detail with specific use cases to help you understand how these features can be used to deliver a personalized experience for users
  
@@ -107,6 +126,30 @@ These variables:
 * Are not submitted with the form data.
 * Can hold intermediate or calculated values.
 * Can be used in conditional logic and actions.
+
+>[!NOTE]
+>
+> Dynamic variables are part of the Rule Editor enhancements documented as prerelease features. The setup depends on your environment:
+>
+> * **Cloud development or sandbox:** In Cloud Manager, set the environment variable `AEM_RELEASE_CHANNEL` to `prerelease`, apply it to **All** services, and select the **Variable** type. Save and wait for the environment to refresh. Check the AEM **About** page for `PRERELEASE` in the version. See [Enable the prerelease channel](/help/release-notes/prerelease.md#cloud-environments) for the complete procedure.
+> * **Local AEM SDK:** Start the SDK with `-r prerelease` on its first startup. This setting is sticky; changing it requires reinstalling the SDK. See [Start the SDK in prerelease mode](/help/release-notes/prerelease.md#prerelease-mode). If your setup requires a feature-specific toggle, follow the [local SDK feature-toggle instructions](/help/forms/enable-feature-toggle.md).
+> * **Staging or production:** The prerelease channel is not supported. Contact Adobe Support to confirm whether the capability is supported and available for your environment.
+
+>[!NOTE]
+>
+> For a feature listed as Early Access, email [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your official work email address. Include your organization ID, program details (name or ID), and the specific Rule Editor enhancement you want to use.
+>
+> To help Adobe assess your setup, also provide the environment ID and type, the AEM build, and the Forms add-on and Core Components versions. Ask the team to confirm availability, whether a feature-specific toggle is needed, and the applicable toggle ID if one is required.
+>
+> For a documented prerelease feature in development or sandbox, follow the prerelease configuration instructions above. If it remains unavailable, contact Adobe Support with the same environment and version details. An Early Access request is not a substitute for configuring the prerelease channel.
+
+>[!NOTE]
+>
+> The general error pattern `changes to properties.* are not supported` uses `*` to represent the property name. An equivalent template is `changes to properties.<propertyName> are not supported`. An observed example is `changes to properties.dodClick are not supported`.
+>
+> This means the attempted property change is not supported by the runtime in that situation. When it occurs while setting a dynamic variable, check the environment's prerelease configuration and the supported AEM Forms and Core Components versions. This error alone does not confirm that a feature toggle is disabled or rule out a product defect.
+>
+> If the error continues, contact Adobe Support with your environment details, AEM build, Forms add-on and Core Components versions, reproduction steps, and console error.
 
 **Scenario**: An online shopping form allows users to select a product, enter quantity, and choose a country for shipping. The product price is a fixed value captured through a form field, while the shipping charge varies dynamically depending on the country selected.
 
