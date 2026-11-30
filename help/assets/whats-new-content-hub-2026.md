@@ -15,6 +15,10 @@ role_v2:
 
 Content Hub is available as part of Experience Manager Assets as a Cloud Service for democratizing access to on-brand content for organizations and their business partners. It focuses on distributing assets for activation at scale and creation of on-brand content variants for improved marketing agility. This article lists the Content Hub features released in 2026. For features released in 2025, see [What's new in Content Hub in 2025](/help/assets/whats-new-content-hub-2025.md).
 
+>[!IMPORTANT]
+>
+>[Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50 Content Hub Limited users.
+
 ## Generally available features {#generally-available-features}
 
 The following features are generally available in Content Hub. Select a thumbnail to play a feature video, and select **Read documentation** to learn how to use the feature.
