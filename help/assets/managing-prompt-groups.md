@@ -45,7 +45,7 @@ The following privileges are mapped to prompt group permissions.
 | `rep:write` | Write and delete access to prompts. |
 
 
-## Grant access to a prompt group {#grant-prompt-group-access}
+## Grant access to a prompt user or group {#grant-prompt-user-group-access}
 
 You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/brand-aware-metadata`. A single ACE can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. Administrators can configure a single ACE and specify multiple prompt groups using the `autogen:promptGroup` restriction.
 
@@ -71,7 +71,7 @@ In addition to the ACEs configured for prompt groups, you must have the appropri
 
 Depending on the operations you need to perform, administrators must grant the following permissions for metadata schemas and processing profiles.
 
-### Permissions for Metadata Schemas {#permissions-for-metadata-schemas}
+### Permissions for metadata schemas {#permissions-for-metadata-schemas}
 
 To edit prompts, you must have the appropriate permissions to access metadata schemas in AEM. Administrators must ensure that you have the required access to the metadata schema resource path. Without these permissions, you may be unable to read or modify prompts, even if you have been granted access through a prompt group ACE. The ACE path is `/conf/global/settings/dam/adminui-extension/metadataschema` and the required permissions are `jcr:read` and `jcr:readAccessControl`. 
 
