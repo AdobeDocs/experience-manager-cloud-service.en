@@ -49,7 +49,7 @@ The following privileges are mapped to prompt group permissions.
 
 You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/brand-aware-metadata`. A single ACE can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. Administrators can configure a single ACE and specify multiple prompt groups using the `autogen:promptGroup` restriction.
 
-1. In AEM, navigate to **[!UICONTROL Tools]** > **[!UICONTROL Security]** > **[!UICONTROL Permissions]**.
+1. In [!DNL Assets], switch to **[!UICONTROL Admin view]** and navigate to **[!UICONTROL Tools]** > **[!UICONTROL Security]** > **[!UICONTROL Permissions]**.
 ![Prompt-group](assets/prompt.png)
 1. Select the user or the user group from the drop-down that needs access and click **[!UICONTROL Add ACE]**.
 ![Add ACE](assets/add.png)
