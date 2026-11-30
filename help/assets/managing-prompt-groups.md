@@ -18,7 +18,7 @@ role_v2:
 ---
 # Manage prompt groups and access permissions for BAM {#manage-bam-prompt-access}
 
-Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. Prompt groups organize related prompts, while ACEs control which users or user groups can access and manage them. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
+Brand Aware Metadata (BAM) prompt groups let administrators organize related prompts and control who can access or manage them. For details on how to create prompts and generate asset metadata, see [Generate Brand-Aware Metadata](brand-aware-metadata.md).
 
 Access Control Entries (ACEs) associate users or supported user groups with prompt-group privileges. In addition to prompt-group access, users need Adobe Experience Manager (AEM) repository permissions to access metadata schemas and assign or remove prompts from processing profiles. For details on how to configure BAM and generate metadata, see [Brand-Aware Metadata best practices](brand-aware-metadata-best-practices.md).
 
@@ -38,26 +38,12 @@ Non-administrators who need access to prompts must have the read permission on t
 
 The following privileges are mapped to prompt group permissions.
 
-<table>
-    <tbody>
-    <tr>
-    <td><strong>Privileges on ACE</strong></td>
-    <td><strong>Type of access</strong></td>
-    </tr>
-    <tr>
-    <td>jcr:all</td>
-    <td>All privileges, including read, write, and delete.</td>
-    </tr>
-    <tr>
-    <td>jcr:read</td>
-    <td> Read access to prompts.</td>
-    </tr>
-    <tr>
-    <td>rep:write</td>
-    <td> Write and delete access to prompts.<br /> </td>
-    </tr>
-    </tbody>
-   </table>
+| Privileges on ACE | Type of access |
+| --- | --- |
+| `jcr:all` | All privileges, including read, write, and delete. |
+| `jcr:read` | Read access to prompts. |
+| `rep:write` | Write and delete access to prompts. |
+
 
 ## Grant access to a prompt group {#grant-prompt-group-access}
 
