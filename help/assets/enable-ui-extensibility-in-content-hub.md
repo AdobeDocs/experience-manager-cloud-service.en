@@ -85,20 +85,19 @@ Fulfil the following requirements before building UI extensions for [!DNL Conten
 
 ## Add the UI extensibility component to [!DNL Content Hub] {#add-ui-extensibility-content-hub}
 
-You can get started with UI extensibility in [!DNL Content Hub] in either of the following ways:
+1. See [AEM Assets Content Hub Extensibility](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/) for an overview of UI extensibility and the Adobe App Builder framework.
 
-* **Through Adobe Support:** Contact [Adobe Support](https://helpx.adobe.com/business/enterprise.html) for assistance with UI extensibility in [!DNL Content Hub].
-* **Using App Builder skills:** Use an AI coding assistant to guide you through building, testing, and deploying UI extensions. For details, see [Build the extension with App Builder skills](#build-with-app-builder-skills).
+2. See [Extension Points](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/) to understand the unified `aem/assets/contenthub/1` extension point and how to add custom UI components to Asset Cards, Collection Cards, Asset Details, and the Selection Bar.
 
-See [AEM Assets Content Hub Extensibility](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/) for an overview of UI extensibility and the Adobe App Builder framework.
+3. See [Common Concepts in Creating Extensions](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/commons/) to understand extension registration, communication between extensions and Content Hub, and the common APIs available to UI extensions.
 
-See [Extension Point](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/) to understand the unified `aem/assets/contenthub/1` extension point and how to add custom UI components to Asset Cards, Collection Cards, Asset Details, and the Selection Bar.
+4. Use the [AEM Assets Content Hub sample application](https://github.com/adobe/aem-uix-examples/tree/main/aem-assets-contenthub-sample) to get started with extension development.
 
-Start developing your extension using the [AEM Assets Content Hub sample application](https://github.com/adobe/aem-uix-examples/tree/main/aem-assets-contenthub-sample). Follow the [Step-by-Step Extension Development](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/extension-development/) guide for more details.
+5. Follow the [Step-by-Step Extension Development](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/extension-development/) guide to set up your local environment, create an extension, test it, and deploy it.
 
-See [Code Generation](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/code-generation/) for information about generating the extension code.
+6. See [Code Generation](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/code-generation/) for information about generating the extension code.
 
-For guidance on resolving development and testing issues, see [Troubleshooting](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/debug/).
+7. For guidance on resolving development and testing issues, see [Troubleshooting](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/debug/).
 
 ### Build the extension with App Builder skills {#build-with-app-builder-skills}
 
