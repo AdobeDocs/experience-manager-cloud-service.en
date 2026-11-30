@@ -51,7 +51,7 @@ You can configure the prompt-group Access Control Entries (ACEs) at `/var/dam/br
 
 1. In AEM, navigate to **[!UICONTROL Tools]** > **[!UICONTROL Security]** > **[!UICONTROL Permissions]**.
 ![Prompt-group](assets/prompt.png)
-1. Select the user or the user group that needs access and click **[!UICONTROL Add ACE]**.
+1. Select the user or the user group from the drop-down that needs access and click **[!UICONTROL Add ACE]**.
 ![Add ACE](assets/add.png)
 1. Add a new ACE for the path `/var/dam/brand-aware-metadata`. Select `jcr:read` and `rep:write` to add the privileges and set the `autogen:promptGroup` restriction from **[!UICONTROL Restrictions]** to default.
 1. Click **[!UICONTROL Add]**.
@@ -63,7 +63,7 @@ ACEs can be assigned to either user or user groups to manage access to prompt gr
 
 >[!NOTE]
 >
->AEM-native user groups are not supported for prompt group access control. This is because prompts are managed by a service that operates outside the AEM environment, and AEM-native user groups cannot be resolved or accessed by external services.
+>AEM native user groups are not supported for prompt group access control. This is because prompts are managed by a service that operates outside the AEM environment, and AEM-native user groups cannot be resolved or accessed by external services.
 
 ## Additional repository permissions for managing prompts {#additional-repository-permissions}
 
