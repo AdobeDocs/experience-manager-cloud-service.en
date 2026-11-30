@@ -21,17 +21,19 @@ Looking for earlier releases? [Explore what's new in 2025 →](/help/assets/what
 >
 >**Included with your plan.** [Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50.
 
+**2026 RELEASES**
+
 ## Generally available features {#generally-available-features}
 
-**2026 releases** | 6 features
-
-Play a demo right here, or read the documentation for a deeper dive.
+Watch a demo, or read the documentation for a deeper dive.
 
 <table>
 <tr>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · November 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
+   <img alt="Watch the Download &amp; Link Sharing Insights demo" src="./assets/whats-new-ch-insights.jpg" />
+   </a>
+   <p>[GA · November 2026]{class="badge positive"}</p>
    <p><strong>Download &amp; Link Sharing Insights</strong></p>
    <ul>
       <li>Track total downloads, unique downloaders, trends, top-performing assets, and detailed download logs.</li>
@@ -39,8 +41,10 @@ Play a demo right here, or read the documentation for a deeper dive.
    </ul>
 </th>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · November 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
+   <img alt="Watch the Enhanced Public Link Sharing &amp; Governance demo" src="./assets/whats-new-ch-link-sharing.jpg" />
+   </a>
+   <p>[GA · November 2026]{class="badge positive"}</p>
    <p><strong>Enhanced Public Link Sharing &amp; Governance</strong></p>
    <ul>
       <li>Share multiple assets and collections through public links.</li>
@@ -49,8 +53,10 @@ Play a demo right here, or read the documentation for a deeper dive.
    </ul>
 </th>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · October 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">
+   <img alt="Watch the Smart Collections demo" src="./assets/whats-new-ch-smart-collections.jpg" />
+   </a>
+   <p>[GA · October 2026]{class="badge positive"}</p>
    <p><strong>Smart Collections</strong></p>
    <ul>
       <li>Automatically keep collections current as new approved assets become available.</li>
@@ -75,8 +81,10 @@ Play a demo right here, or read the documentation for a deeper dive.
 <table>
 <tr>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · October 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
+   <img alt="Watch the AI Search &amp; Sorting demo" src="./assets/whats-new-ch-ai-search.jpg" />
+   </a>
+   <p>[GA · October 2026]{class="badge positive"}</p>
    <p><strong>AI Search &amp; Sorting</strong></p>
    <ul>
       <li>Search by intent, with support for synonyms, multilingual queries, and misspellings.</li>
@@ -85,8 +93,10 @@ Play a demo right here, or read the documentation for a deeper dive.
    </ul>
 </th>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · August 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
+   <img alt="Watch the Generate Dynamic Renditions on the Fly with Search demo" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
+   </a>
+   <p>[GA · August 2026]{class="badge positive"}</p>
    <p><strong>Generate Dynamic Renditions on the Fly with Search</strong></p>
    <ul>
       <li>Create channel-ready variants with resizing, smart cropping, compression, reformatting, and compositing.</li>
@@ -95,8 +105,10 @@ Play a demo right here, or read the documentation for a deeper dive.
    </ul>
 </th>
 <th style="text-align:left">
-   <table><thead><tr><th>embed</th></tr></thead><tbody><tr><td><a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true</a></td></tr></tbody></table>
-   <p><em>GA · April 2026</em></p>
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
+   <img alt="Watch the Self-serve Governance (ABAC) using CX Co-Worker demo" src="./assets/whats-new-ch-abac-coworker.jpg" />
+   </a>
+   <p>[GA · April 2026]{class="badge positive"}</p>
    <p><strong>Self-serve Governance (ABAC) using CX Co-Worker</strong></p>
    <ul>
       <li>Create, discover, update, and delete attribute-based access rules using natural language.</li>
