@@ -43,17 +43,17 @@ Access to a prompt group is managed through ACEs that associate user groups with
 
 ## Default prompt group and default permissions {#default-prompt-group-and-default-permissions}
 
-### default prompt group {default-prompt-group}
+### default prompt group {#default-prompt-group}
 
 A **default** prompt group is automatically available in AEM, allowing administrators to create and manage prompts without explicitly creating a prompt group. When an administrator creates a prompt for the first time, the default prompt group is available as the default option. If there is no need to organize prompts into separate groups, administrators can continue using the default prompt group, where all newly created prompts are stored by default. Creating additional prompt groups is optional and is only necessary when administrators want to organize prompts into logical collections or manage them separately.
 
-### Default permissions and minimum access requirements {default-permissions}
+### Default permissions and minimum access requirements {#default-permissions}
 
 By default, AEM administrators have full access to all prompts and prompt groups, including read, write, delete, and other prompt management operations. Administrators do not need any additional Access Control Entries (ACEs) to perform these operations.
 
 If the requirement is to allow only administrators to manage prompts, and there is no need to organize prompts into separate prompt groups or grant access to other users, no additional configuration is required. Administrators can use the default prompt group to create, manage, and delete prompts without explicitly configuring ACEs.
 
-### Minimum permissions for non-administrator users {#minimum-permissions-for-non-administrator users}
+### Minimum permissions for non-administrator users {#minimum-permissions-for-non-administrator-users}
 
 Unlike administrators, non-administrator users must be explicitly granted access to use the prompts functionality. At a minimum, every non-administrator user who needs access to prompts must have read permission on the default prompt group. This is the baseline permission required to access the prompts functionality, even if the user also needs access to other prompt groups. Administrators can grant this permission by creating an ACE for the individual user or an Adobe admin console user group. Additional permissions can then be granted based on the operations the user needs to perform, such as creating, editing, or deleting prompts within specific prompt groups.
 
@@ -65,7 +65,7 @@ A new prompt group is created automatically when an ACE is configured with the a
 ![Prompt-group](assets/prompt.png)
 1. Select the user or the user group from the drop-down that needs access and click **[!UICONTROL Add ACE]**.
 ![Add ACE](assets/add.png)
-1. Add a new ACE for the path `/var/dam/brand-aware-metadata`. Select `jcr:read` and `rep:write` to add the privileges and set the `autogen:promptGroup` restriction from **[!UICONTROL Restrictions]** to default.
+1. Add a new ACE for the path `/var/dam/brand-aware-metadata`. Select `jcr:read`, `rep:write`, or  `jcr:all` to add the privileges and set the `autogen:promptGroup` restriction from **[!UICONTROL Restrictions]**.
 1. Click **[!UICONTROL Add]**.
 ![Adding ACE](assets/adding.png)
 
