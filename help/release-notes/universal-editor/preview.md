@@ -20,7 +20,7 @@ role_v2:
 
 # Universal Editor Preview Release Notes {#preview}
 
-These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 5 November 2026.
+These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 3 December 2026.
 
 These **preview** release notes are provided as a convenience so you know what changes to the Universal Editor are upcoming and you can test them by [switching to your preview version.](/help/sites-cloud/authoring/universal-editor/navigation.md#user-properties)
 
@@ -34,14 +34,12 @@ These **preview** release notes are provided as a convenience so you know what c
 
 ## Upcoming Features {#upcoming-features}
 
-* ID-based Content Fragment references were added reducing lookup requests.
-  * Please contact Adobe to enable this feature.
-* Support for composite Content Fragment fields was added.
-* A lightweight WebMCP tool for retrieving the current selection and its loaded content was added.
-  * Please contact Adobe to enable this feature.
-* Variation selection and variation-aware previews were added to the new Content Fragment and Experience Fragment reference pickers.
+* Content fragment validation now supports uniqueness checks.
+* The properties renderer now supports editable grid lists behind the `ftSites57398` feature flag, which is disabled by default.
 
 ## Upcoming Changes {#upcoming-improvements}
 
-* Tag fields no longer render a separate picker for each tag. Multiple tags now share one picker, while single-tag fields respect their configuration.
-* Error notifications were updated to support structured service errors while retaining compatibility with older responses.
+* Remote assets returned as plain delivery URLs now display correctly in the properties rail.
+* A neutral notification now appears when content changes break MSM inheritance for a component.
+* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms & Documents instead of an invalid page in the Sites console.
+* The extensible modal now correctly throttles resize events.
