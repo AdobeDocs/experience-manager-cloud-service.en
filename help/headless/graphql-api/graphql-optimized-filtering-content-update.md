@@ -50,6 +50,7 @@ There are prerequisites for this task:
    |3 |`CF_MIGRATION_BATCH` |`50` |`50` |All | |Variable |Size of the batch for saving the number of Content Fragments after migration. This is relevant to how many CFs are saved to the repository in one batch, and can be used to optimize the number of writes to the repository. |
    |4 |`CF_MIGRATION_LIMIT` |`1000` |`1000` |All | |Variable |Max number of Content Fragments to process at a time. See also notes for `CF_MIGRATION_INTERVAL`. |
    |5 |`CF_MIGRATION_INTERVAL` |`60` |`600` |All | |Variable |Interval (seconds) to process the remaining Content Fragments up until the next Limit. This interval is also considered as both a wait-time before starting the job, and a delay between processing of each subsequent CF_MIGRATION_LIMIT number of CFs. (*) |
+   |6 |`CF_MIGRATION_IGNORE_INVALID` |`1` |`0` |All | |Variable |When enabled (!=0), invalid Content Fragments (for example, missing content fragment model) are logged and ignored instead of failing the migration job. See the note below. Leave at the default (`0`) unless irrecoverable fragments would otherwise block completion. |
 
    >[!NOTE]  
    >
@@ -65,7 +66,11 @@ There are prerequisites for this task:
    >* Approximate time required to complete the migration = 60 + (20,000/1000 * 60) = 1260 Sec = 21 Minutes
    >  The additional "60" seconds added at the start is due to the initial delay when starting the job.
    >
-   >This is only the *minimum* time required to complete the job, and does not include the I/O time. The actual time taken could be more than this estimation.  
+   >This is only the *minimum* time required to complete the job, and does not include the I/O time. The actual time taken could be more than this estimation.
+
+   >[!NOTE]
+   >
+   >Use `CF_MIGRATION_IGNORE_INVALID` only after you have confirmed that remaining fragments cannot be structurally upgraded (for example, corrupt data or a missing `cq:model`). Those fragments are not migrated; the job can still complete and set `cfGlobalVersion` on `/content/dam`. Review author logs for `Ignoring invalid content fragment` and fix or remove affected paths if you need them in GraphQL results.
 
 1. Monitor the progress and completion of the update.
 
