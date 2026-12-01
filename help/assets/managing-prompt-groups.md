@@ -31,12 +31,12 @@ In addition to prompt group ACEs, users must have the appropriate AEM repository
 
 ## Prompt group {#prompt-group}
 
-A prompt group is a logical collection of prompts within AEM. Prompt groups provide a way to organize related prompts and define access permissions for the same. For example, an organization might create separate prompt groups for different teams or use cases.
+A prompt group is a logical collection of prompts within the AEM. Prompt groups provide a way to organize related prompts and define access permissions for the same. For example, an organization might create separate prompt groups for different teams or use cases.
 
 | Prompt group | Description |
 | --- | --- |
 | Content creation prompts | Prompts used for content generation workflows. |
-| Marketing prompts | Prompts used by marketing teams. |
+| Marketing prompts | Prompts used by the marketing teams. |
 | Product description prompts | Prompts used for generating product descriptions. |
 
 Access to a prompt group is managed through ACEs that associate user groups with specific permissions.
@@ -45,21 +45,21 @@ Access to a prompt group is managed through ACEs that associate user groups with
 
 ### default prompt group {#default-prompt-group}
 
-A **default** prompt group is automatically available in AEM, allowing administrators to create and manage prompts without explicitly creating a prompt group. When an administrator creates a prompt for the first time, the default prompt group is available as the default option. If there is no need to organize prompts into separate groups, administrators can continue using the default prompt group, where all newly created prompts are stored by default. Creating additional prompt groups is optional and is only necessary when administrators want to organize prompts into logical collections or manage them separately.
+A **default** prompt group is automatically available in AEM, allowing administrators to create and manage prompts without explicitly creating a prompt group. When an administrator creates a prompt for the first time, the **default** prompt group is available as the default option. If there is no need to organize prompts into separate groups, administrators can continue using the **default** prompt group, where all newly created prompts are stored by default. Creating additional prompt groups is optional and is only necessary when administrators want to organize prompts into logical collections or manage them separately.
 
 ### Default permissions and minimum access requirements {#default-permissions}
 
-By default, AEM administrators have full access to all prompts and prompt groups, including read, write, delete, and other prompt management operations. Administrators do not need any additional Access Control Entries (ACEs) to perform these operations.
+By default, AEM administrators have full access to all prompts and prompt groups, including read, write, delete, and other prompt management operations. Administrators do not need any additional ACEs to perform these operations.
 
-If the requirement is to allow only administrators to manage prompts, and there is no need to organize prompts into separate prompt groups or grant access to other users, no additional configuration is required. Administrators can use the default prompt group to create, manage, and delete prompts without explicitly configuring ACEs.
+If the requirement is to allow only administrators to manage prompts, and there is no need to organize prompts into separate prompt groups or grant access to other users, no additional configuration is required. Administrators can use the **default** prompt group to create, manage, and delete prompts without explicitly configuring ACEs.
 
 ### Minimum permissions for non-administrator users {#minimum-permissions-for-non-administrator-users}
 
-Unlike administrators, non-administrator users must be explicitly granted access to use the prompts functionality. At a minimum, every non-administrator user who needs access to prompts must have read permission on the default prompt group. This is the baseline permission required to access the prompts functionality, even if the user also needs access to other prompt groups. Administrators can grant this permission by creating an ACE for the individual user or an Adobe admin console user group. Additional permissions can then be granted based on the operations the user needs to perform, such as creating, editing, or deleting prompts within specific prompt groups.
+Unlike administrators, non-administrator users must be explicitly granted access to use the prompts functionality. At a minimum, every non-administrator user who needs access to prompts must have read permission on the **default** prompt group. This is the baseline permission required to access the prompts functionality, even if the user also needs access to other prompt groups. Administrators can grant this permission by creating an ACE for the individual user or an Adobe Admin Console user group. Additional permissions can then be granted based on the operations the user needs to perform, such as creating, editing, or deleting prompts within specific prompt groups.
 
 ## Creating a new prompt group {#creating-a-new-prompt-group}
 
-A new prompt group is created automatically when an ACE is configured with the appropriate restriction. To create a new prompt group:
+A new prompt group is created automatically when an ACE is configured with the appropriate restriction. Follow these steps to create a new prompt group:
 
 1. In [!DNL Assets], switch to **[!UICONTROL Admin view]** and navigate to **[!UICONTROL Tools]** > **[!UICONTROL Security]** > **[!UICONTROL Permissions]**.
 ![Prompt-group](assets/prompt.png)
@@ -69,25 +69,25 @@ A new prompt group is created automatically when an ACE is configured with the a
 1. Click **[!UICONTROL Add]**.
 ![Adding ACE](assets/adding.png)
 
-   The following privileges are mapped to prompt group permissions.
+   The following privileges are mapped to the prompt group permissions.
 
    | Privileges on ACE | Type of access |
    | --- | --- |
    | `jcr:all` | All privileges, including read, write, and delete. |
-   | `jcr:read` | Read access to prompts. |
-   | `rep:write` | Write and delete access to prompts. |
+   | `jcr:read` | Read access to the prompts. |
+   | `rep:write` | Write and delete access to the prompts. |
 
 ## Supported users and user groups for Access Control Entries (ACEs) {#supported-users-and-user-groups}
 
-ACEs can be assigned to either individual users or user groups to manage access to prompt groups. However, when assigning an ACE to a user group, the group must be created and managed through Adobe Admin console.
+ACEs can be assigned to either individual users or user groups to manage access to the prompt groups. However, when assigning an ACE to a user group, the group must be created and managed through the Adobe Admin Console.
 
-AEM native user groups are not supported for prompt group access control. This is because prompts are managed by a service that operates outside the AEM environment, and AEM native user groups cannot be resolved or accessed by external services. Therefore, only Adobe Admin console user groups can be used when configuring group-based ACEs.
+AEM native user groups are not supported for prompt group access control. This is because prompts are managed by a service that operates outside the AEM environment, and AEM native user groups cannot be resolved or accessed by external services. Therefore, only Adobe Admin Console user groups can be used when configuring group-based ACEs.
 
 ### Limitations of nested group {#limitations-of-nested-group}
 
-Currently, nested user groups are not supported for prompt group access control. This means that permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from Adobe Admin console.
+Currently, nested user groups are not supported for prompt group access control. This means that permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from Adobe Admin Console.
 
-To ensure that permissions are evaluated correctly, administrators must assign ACEs directly to individual users or Adobe Admin console user groups, without relying on nested group memberships.
+To ensure that permissions are evaluated correctly, administrators must assign ACEs directly to individual users or Adobe Admin Console user groups, without relying on the nested group memberships.
 
 The support for nested user groups is planned for a future release.
 
@@ -103,8 +103,8 @@ To  edit prompts, users must have the appropriate permissions to access metadata
 
 Administrators must ensure that users have the required access to the metadata schema resource path. Without these permissions, users may be unable to read or modify prompts, even if they have been granted access through a prompt group ACE.
 
-* The resource path is `/conf/global/settings/dam/adminui-extension/metadataschema`
-* The required permissions are `jcr:read` and `jcr:readAccessControl`
+* The resource path is `/conf/global/settings/dam/adminui-extension/metadataschema`.
+* The required permissions are `jcr:read` and `jcr:readAccessControl`.
 
 ### Permissions for processing profiles
 
@@ -112,12 +112,12 @@ To assign prompts to a processing profile or remove prompts from an existing pro
 
 These permissions are required in addition to the metadata schema permissions and the ACEs configured for prompt groups.
 
-* The resource path is `/conf/global/settings/dam/processing`
-* The required permissions are `jcr:read` and `rep:write`
+* The resource path is `/conf/global/settings/dam/processing`.
+* The required permissions are `jcr:read` and `rep:write`.
 
-## Assigning Access to Multiple Prompt Groups Using a Single ACE
+## Assigning access to multiple prompt groups using a single ACE
 
-A single ACE can be used to grant a user or an Adobe Admin console user group access to multiple prompt groups. This simplifies permission management when the same set of users requires access to several prompt groups. Instead of creating separate ACEs for each prompt group, administrators can configure a single ACE and specify multiple prompt group names using the `autogen:promptGroup` restriction. This allows the selected user or user group to access multiple prompt groups through a single ACE, reducing configuration overhead and simplifying access management.
+A single ACE can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. This simplifies permission management when the same set of users requires access to several prompt groups. Instead of creating separate ACEs for each prompt group, administrators can configure a single ACE and specify multiple prompt group names using the `autogen:promptGroup` restriction. This allows the selected user or user group to access multiple prompt groups through a single ACE, reducing configuration overhead and simplifying access management.
 
 ![Assigning Access to Multiple Prompt Groups](assets/autogen.png)
 
