@@ -49,7 +49,7 @@ Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) 
 >
 >To participate or learn more on the Coworker capabilities, send an email to `dm-beta-feedback@adobe.com`.
 
-## Content optimization in action: Replace and transform images in the Universal Editor {#replace-transform-images-universal-editor}
+## Content optimization in action: Replace and transform images in the Universal Editor with Adobe Coworker {#replace-transform-images-universal-editor}
 
 The Content Optimization Agentic Capability is also available while you author pages in the Universal Editor. Through the Coworker side panel, you can discover the right image, replace an existing image on the page, and generate a new rendition, all without leaving your authoring workflow. The following video walks through this process. For step-by-step instructions, see [Replace and transform an image using Coworker](/help/sites-cloud/authoring/universal-editor/authoring.md#replace-and-transform-an-image-using-coworker).
 
