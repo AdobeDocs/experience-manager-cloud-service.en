@@ -59,7 +59,7 @@ The agent supports design work from source sites, Figma, and supplied references
 
 ### Guided Redesign {#guided-redesign}
 
-Guided redesign converts a site (or a set of its pages) to a new design in stages. It is provided by [the Stardust add-on, `stardust@excat-extended`.](/help/ai-in-aem/agents/brand-experience/modernization/capabilities.md#development) The agent captures the current design, records the direction you want, builds before-and-after prototypes for review, and then turns the approved design into blocks and content. Use it for a redesign across several pages rather than for restyling one page or block. The agent keeps the working files and progress of a redesign in the repository, so you can continue it in a later conversation.
+Guided redesign converts a site (or a set of its pages) to a new design in stages. It is provided by [the Stardust add-on, `stardust@excat-extended`.](capabilities.md#development) The agent captures the current design, records the direction you want, builds before-and-after prototypes for review, and then turns the approved design into blocks and content. Use it for a redesign across several pages rather than for restyling one page or block. The agent keeps the working files and progress of a redesign in the repository, so you can continue it in a later conversation.
 
 You don't need to know the stages by name. Describe the result you want, for example "Redesign the home page and the product pages in a lighter, more editorial style", and the agent proposes the steps. You can also ask for one step directly:
 
