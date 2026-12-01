@@ -39,11 +39,15 @@ Some of the key benefits of the Content Discovery Agentic Capability include:
 
 * **Consistent Content Utilization**: Ensures reuse of approved assets and fragments, maintaining brand consistency across channels.
 
-   >[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?playbacktype=hls&isletterboxed=true)
+## Content discovery in action: Find images in the Universal Editor with Adobe Coworker {#find-images-universal-editor-coworker}
 
-   >[!NOTE]
-   >
-   >To participate or learn more on the Coworker capabilities, send an email to `dm-beta-feedback@adobe.com`.
+The Content Discovery Agentic Capability is also available while you author pages in the Universal Editor. From the Coworker side panel, describe the image you need in natural language, and the agentic capability searches your AEM assets and returns relevant matches, so you can locate the right image without leaving the editor or browsing the repository. The following video demonstrates this workflow.
+
+>[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?playbacktype=hls&isletterboxed=true)
+
+>[!NOTE]
+>
+>To participate or learn more on the Coworker capabilities, send an email to `dm-beta-feedback@adobe.com`.
 
 >[!IMPORTANT]
 >
