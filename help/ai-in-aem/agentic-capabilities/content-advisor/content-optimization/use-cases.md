@@ -41,7 +41,7 @@ Some of the key benefits of the Content Optimization Agentic Capability include:
 
 ## AEM Dynamic Media templates with Adobe Journey Optimizer in Adobe Coworker {#dynamic-media-templates-ajo-coworker}
 
-Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) in Adobe Coworker to adapt a single design for different customer moments. The following video demonstrates how to personalize content at send time and email open time, so you can reuse a template instead of creating a separate design for every variation.
+Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) in Adobe Coworker to create personalized content variations from a single design. The following video demonstrates how reusable templates simplify content adaptation without creating a separate design for every variation.
 
 >[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:97c98c24-838c-4ad8-a362-b593cc48edf7/play?playbacktype=hls&isletterboxed=true)
 
