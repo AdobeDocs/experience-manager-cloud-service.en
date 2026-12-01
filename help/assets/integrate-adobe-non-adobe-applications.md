@@ -157,6 +157,26 @@ Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select t
 
 Content Advisor displays properties (metadata) for files in a read-only view. The properties are not displayed for collections and folders.
 
+### View asset relations consistent with Assets view {#asset-relations-content-advisor}
+
+Content Advisor displays the asset relations defined in Assets view, so you can see which assets are the source of an asset, which assets are derived from it, and which other assets are related to it. This helps you find the right version or companion asset, such as a high-resolution source file or an approved derivative, without leaving your host Adobe application or searching for each asset separately.
+
+To view asset relations in [Adobe Express](/help/assets/native-integration-adobe-express.md):
+
+1. In Adobe Express, click **[!UICONTROL Assets]** in the left rail to open Content Advisor.
+
+1. Browse or search for an asset, and click the asset card to open its details.
+
+1. Select **[!UICONTROL Asset Relations]** from the **[!UICONTROL Info]** drop-down list. Content Advisor displays the related assets grouped under **[!UICONTROL Source]**, **[!UICONTROL Derived]**, and **[!UICONTROL Other]**. If no relations exist for the asset, Content Advisor displays the **Asset has no relations yet** message.
+
+1. Click a related asset to add it to your design.
+
+Asset relations display in a read-only view in Content Advisor. To relate or unrelate assets, use Assets view. For more information, see [Asset relations](/help/assets/asset-relations-for-assets-view.md).
+
+>[!IMPORTANT]
+>
+>Asset relations in Content Advisor are currently available only in Adobe Express.
+
 ### Access filters consistent with Assets view {#filters-content-advisor}
 
 Content Advisor provides the same filtering capabilities within your host Adobe application that are  available in the Assets view, enabling you to refine assets using predefined filters. Same filtering capabilities as available in Assets view also apply to the filters specific to content types, such as files, folders, and collections. This ensures a consistent asset discovery experience and helps you efficiently locate relevant assets within your host Adobe application.
