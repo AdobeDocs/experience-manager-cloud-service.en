@@ -28,7 +28,7 @@ role_v2:
 
 # Experience Modernization Agent Overview {#experience-modernization-agent}
 
-The Experience Modernization Agent is Adobe's AI development agent for [Edge Delivery Services](/help/edge/overview.md) and is part of the [Brand Experience Agent.](/help/ai-in-aem/agents/brand-experience/overview.md) It gives you a ready-to-use development environment in your browser, with nothing to install.
+The Experience Modernization Agent is Adobe's AI development agent for [Edge Delivery Services](/help/edge/overview.md) and is part of the [Brand Experience Agent.](/help/ai-in-aem/agentic-capabilities/brand-experience/overview.md) It gives you a ready-to-use development environment in your browser, with nothing to install.
 
 You can begin by migrating a site's content and design, then keep working with the agent to integrate third-party systems, redesign the site, refactor its blocks, or extend how it works. Developers can build integrations and complex behavior, while designers and marketers refine the site's appearance by prompting rather than writing CSS or JavaScript. The [knowledge you need](#who-can-use-ema) depends on the work you need to do.
 
