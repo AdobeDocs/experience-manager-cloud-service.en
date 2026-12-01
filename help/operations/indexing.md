@@ -349,7 +349,7 @@ To illustrate the deployment of a customized version of the out-of-the-box index
                         jcr:primaryType="nt:unstructured"
                         analyzed="{Boolean}true"
                         isRegexp="{Boolean}true"
-                        name="jcr:title\..*"
+                        name="jcr:title\\..*"
                         nodeScopeIndex="{Boolean}true"
                         propertyIndex="{Boolean}true"
                         type="String"/>
