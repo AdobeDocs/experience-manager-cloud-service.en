@@ -349,7 +349,7 @@ To illustrate the deployment of a customized version of the out-of-the-box index
                         jcr:primaryType="nt:unstructured"
                         analyzed="{Boolean}true"
                         isRegexp="{Boolean}true"
-                        name="jcr:title\\..*"
+                        name="jcr:title\..*"
                         nodeScopeIndex="{Boolean}true"
                         propertyIndex="{Boolean}true"
                         type="String"/>
@@ -511,7 +511,7 @@ Sometimes, it is necessary to undo a modification in an index definition, for ex
 #### Removing an Index {#removing-an-index}
 
 The following procedure applies only to indexes managed using legacy index management.
-For indexes managed via simplified index management, remove theirs entries from `diff.json` and redeploy; no dummy index or copying is required.
+For indexes managed via simplified index management, remove their entries from `diff.json` and redeploy; no dummy index or copying is required.
 
 Note that the original OOTB indexes cannot be removed, as they are used by AEM.
 
@@ -530,17 +530,17 @@ Below we describe the two possible cases: removing customizations of an OOTB ind
 
 ##### Removing Customizations of an Out-Of-The-Box Index
 
-The following only applies only for index managed with legacy index management;
+The following applies only for index managed with legacy index management;
 to remove a customization managed by simplified index management, remove its entry from `diff.json` and redeploy; no dummy index is required.
 
-Follow the steps described in [Undoing a Change](#undoing-a-change-undoing-a-change) using the definitions of the OOTB index as the new version. For example, if you have already deployed `cqPageLucene-2-custom-3`, but no longer need the customizations and want to switch back to the default `cqPageLucene-2` index, then you need to add an index `cqPageLucene-2-custom-4` that contains the index definition of `cqPageLucene-2`.
+Follow the steps described in [Undoing a Change](#undoing-a-change) using the definitions of the OOTB index as the new version. For example, if you have already deployed `cqPageLucene-2-custom-3`, but no longer need the customizations and want to switch back to the default `cqPageLucene-2` index, then you need to add an index `cqPageLucene-2-custom-4` that contains the index definition of `cqPageLucene-2`.
 
 ##### Removing a Fully Custom Index
 
-The following only applies only for index managed with legacy index management;
+The following applies only for index managed with legacy index management;
 to remove an index managed by simplified index management, remove its entry from `diff.json` and redeploy; no dummy index is required.
 
-Follow the steps described in [Undoing a Change](#undoing-a-change-undoing-a-change) using a dummy index as the new version. A dummy index is never used for queries and does not contain any data, so the effect is the same as if the index did not exist. For this example, you can name it `/oak:index/acme.product-1-custom-3`. This name replaces the index `/oak:index/acme.product-1-custom-2`. An example of such a dummy index is:
+Follow the steps described in [Undoing a Change](#undoing-a-change) using a dummy index as the new version. A dummy index is never used for queries and does not contain any data, so the effect is the same as if the index did not exist. For this example, you can name it `/oak:index/acme.product-1-custom-3`. This name replaces the index `/oak:index/acme.product-1-custom-2`. An example of such a dummy index is:
 
 ```xml
 <acme.product-1-custom-3
