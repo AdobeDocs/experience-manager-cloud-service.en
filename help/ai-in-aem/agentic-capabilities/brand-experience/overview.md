@@ -28,13 +28,13 @@ Through these agentic capabilities, the Brand Experience Agentic Capability abso
 
 ## Experience Modernization Agent {#experience-modernization}
 
-[The Experience Modernization Agent](/help/ai-in-aem/agents/brand-experience/modernization/overview.md) unlocks the full value of Edge Delivery Services (including AEM authoring) by making website migrations and ongoing evolution fast and frictionless.
+[The Experience Modernization Agent](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/overview.md) unlocks the full value of Edge Delivery Services (including AEM authoring) by making website migrations and ongoing evolution fast and frictionless.
 
 ### Experience Modernization Job {#modernization-job}
 
 Experience Modernization removes the friction from large-scale site migrations by automatically modernizing existing experiences, helping teams transition faster while maintaining continuity, quality, and trust.
 
-Migrations can be driven from a live source website, from Figma designs, or a combination of both. The agent supports [redesign migrations that map source content into Figma-derived blocks](/help/ai-in-aem/agents/brand-experience/modernization/restyling.md#during-migration) and [generating new pages directly from Figma frames.](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
+Migrations can be driven from a live source website, from Figma designs, or a combination of both. The agent supports [redesign migrations that map source content into Figma-derived blocks](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/restyling.md#during-migration) and [generating new pages directly from Figma frames.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
 
 ## Experience Production Agentic Capability {#experience-production}
 
