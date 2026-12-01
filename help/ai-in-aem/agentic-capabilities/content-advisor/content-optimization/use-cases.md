@@ -39,7 +39,7 @@ Some of the key benefits of the Content Optimization Agentic Capability include:
 
 * **[Seamless collaboration with the Content Discovery agentic capability](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md)**: Builds upon the assets identified by the Content Discovery agentic capability, enabling end-to-end asset retrieval and optimization through natural conversation.
 
-## AEM Dynamic Media templates with Adobe Journey Optimizer in Adobe Coworker {#dynamic-media-templates-ajo-coworker}
+## Content optimization in action: Dynamic Media templates and AJO in Adobe Coworker {#dynamic-media-templates-ajo-coworker}
 
 Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) in Adobe Coworker to create personalized content variations from a single design. The following video demonstrates how reusable templates simplify content adaptation without creating a separate design for every variation.
 
