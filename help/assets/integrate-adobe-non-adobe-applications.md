@@ -169,6 +169,8 @@ To view asset relations in [Adobe Express](/help/assets/native-integration-adobe
 
 1. Select **[!UICONTROL Asset Relations]** from the **[!UICONTROL Info]** drop-down list. Content Advisor displays the related assets grouped under **[!UICONTROL Source]**, **[!UICONTROL Derived]**, and **[!UICONTROL Other]**. If no relations exist for the asset, Content Advisor displays the **Asset has no relations yet** message.
 
+   ![Asset relations in Content Advisor for Adobe Express](assets/content-advisor-asset-relations.png){width="350" align="center"}
+
 1. Click a related asset to add it to your design.
 
 Asset relations display in a read-only view in Content Advisor. To relate or unrelate assets, use Assets view. For more information, see [Asset relations](/help/assets/asset-relations-for-assets-view.md).
