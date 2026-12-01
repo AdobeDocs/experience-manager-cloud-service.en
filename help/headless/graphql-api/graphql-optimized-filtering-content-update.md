@@ -70,7 +70,7 @@ There are prerequisites for this task:
 
    >[!NOTE]
    >
-   >Use `CF_MIGRATION_IGNORE_INVALID` only after you have confirmed that remaining fragments cannot be structurally upgraded (for example, corrupt data or a missing `cq:model`). Those fragments are not migrated; the job can still complete and set `cfGlobalVersion` on `/content/dam`. Review author logs for `Ignoring invalid content fragment` and fix or remove affected paths if you need them in GraphQL results.
+   >Use `CF_MIGRATION_IGNORE_INVALID` only after you have confirmed that remaining fragments cannot be structurally upgraded (for example, corrupt data or a missing `cq:model`). Those fragments are not migrated; the job can still complete and set `cfGlobalVersion` on `/content/dam`. Review author and publish logs for `Ignoring invalid content fragment` and fix or remove affected paths if you need them in GraphQL results.
 
 1. Monitor the progress and completion of the update.
 
