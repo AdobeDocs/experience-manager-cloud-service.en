@@ -161,6 +161,8 @@ Content Advisor displays properties (metadata) for files in a read-only view. Th
 
 Content Advisor displays the asset relations defined in Assets view, so you can see which assets are the source of an asset, which assets are derived from it, and which other assets are related to it. This helps you find the right version or companion asset, such as a high-resolution source file or an approved derivative, without leaving your host Adobe application or searching for each asset separately.
 
+![Asset relations in Content Advisor for Adobe Express](assets/content-advisor-asset-relations.png)
+
 To view asset relations in [Adobe Express](/help/assets/native-integration-adobe-express.md):
 
 1. In Adobe Express, click **[!UICONTROL Assets]** in the left rail to open Content Advisor.
@@ -168,8 +170,6 @@ To view asset relations in [Adobe Express](/help/assets/native-integration-adobe
 1. Browse or search for an asset, and click the asset card to open its details.
 
 1. Select **[!UICONTROL Asset Relations]** from the **[!UICONTROL Info]** drop-down list. Content Advisor displays the related assets grouped under **[!UICONTROL Source]**, **[!UICONTROL Derived]**, and **[!UICONTROL Other]**. If no relations exist for the asset, Content Advisor displays the **Asset has no relations yet** message.
-
-   ![Asset relations in Content Advisor for Adobe Express](assets/content-advisor-asset-relations.png){width="350" align="center"}
 
 1. Click a related asset to add it to your design.
 
