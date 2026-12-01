@@ -97,7 +97,7 @@ In addition to the ACEs configured for prompt groups, users must have the approp
 
 Depending on the operations a user needs to perform, administrators must grant the following permissions.
 
-### Permissions for metadata schemas
+### Permissions for metadata schemas {#permissions-for-metadata-schemas}
 
 To  edit prompts, users must have the appropriate permissions to access metadata schemas in AEM. 
 
@@ -106,7 +106,7 @@ Administrators must ensure that users have the required access to the metadata s
 * The resource path is `/conf/global/settings/dam/adminui-extension/metadataschema`.
 * The required permissions are `jcr:read` and `jcr:readAccessControl`.
 
-### Permissions for processing profiles
+### Permissions for processing profiles {#permissions-for-processing-profiles}
 
 To assign prompts to a processing profile or remove prompts from an existing processing profile, users must have additional permissions to access and manage processing profiles in AEM.
 
@@ -115,7 +115,7 @@ These permissions are required in addition to the metadata schema permissions an
 * The resource path is `/conf/global/settings/dam/processing`.
 * The required permissions are `jcr:read` and `rep:write`.
 
-## Assigning access to multiple prompt groups using a single ACE
+## Assigning access to multiple prompt groups using a single ACE {#assigning-access-to-multiple-prompt-groups}
 
 A single ACE can be used to grant a user or an Adobe Admin Console user group access to multiple prompt groups. This simplifies permission management when the same set of users requires access to several prompt groups. Instead of creating separate ACEs for each prompt group, administrators can configure a single ACE and specify multiple prompt group names using the `autogen:promptGroup` restriction. This allows the selected user or user group to access multiple prompt groups through a single ACE, reducing configuration overhead and simplifying access management.
 
