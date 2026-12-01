@@ -26,16 +26,21 @@ For a whole-project assessment, start with a runbook instead of naming a single 
 Review my code for AEMaaCS migration
 ```
 
-The skill generates a **read-only `migration-runbook.md`** at your project root without changing any code. The runbook covers **every** pattern the migration skill can address and, for each one, records:
+The skill generates a **read-only `migration-runbook.md`** at your project root without changing any code. The runbook covers **every** pattern the migration skill can address and is laid out so you can read the top and start working:
 
-* The detection strategy used (BPA/CAM findings, analyzer, or heuristic content scan)
-* The affected files and a per-pattern finding count
-* A copy-paste prompt to start that pattern's migration session
+* **Start here**: an ordered plan, one step per pattern with findings (highest severity and largest count first), each with a copy-paste prompt. It begins with any Cloud Manager pre-flight item and ends with a check before you push.
+* **Progress since the last runbook**: when you regenerate the runbook, it shows how each pattern's count changed since the previous run, for example `Scheduler 5 → 0 ✓ done`.
+* **Cloud Manager readiness**: settings that would make Cloud Manager measure 0% test coverage, reliability Blocker bugs already in the code, and modules without tests. See [Before You Push to Cloud Manager](#before-push).
+* **Files touched by several patterns**: files that more than one pattern session will change. Run those sessions one after another, not in parallel.
+* **One section per pattern**: the detection strategy (BPA/CAM findings, analyzer, or heuristic content scan), the affected files and a copy-paste prompt. Folders that use the same unsupported run mode are grouped into one row.
+* **Integration Discovery**: known integrations such as Adobe Target, and outbound endpoints grouped by the component that calls them, with the run modes that configure them. Hosts are counted, never shown.
 
-Because the runbook also writes a findings cache alongside the markdown, a later pattern session reuses the findings already discovered — the agent does not re-scan. Use the runbook to prioritize which patterns to tackle first, then start pattern sessions as described below.
+Lists longer than ten rows show the first ten; expand the rest in place.
+
+Because the runbook also writes a findings cache alongside the markdown, a later pattern session reuses the findings already discovered — the agent does not re-scan. Regenerate the runbook after each pattern session to track progress.
 
 >[!NOTE]
->The runbook is read-only. It never edits code, and heuristic (non-BPA) findings are candidate matches to confirm rather than authoritative counts.
+>The runbook is read-only. It never edits code, and heuristic (non-BPA) findings are candidate matches to confirm rather than authoritative counts. The scan skips hidden folders such as `.agents`, `.claude` and `.github`, where coding agents install skills.
 
 ## How a Session Works {#workflow-overview}
 
@@ -290,6 +295,29 @@ Validate my scheduler migration on the local Cloud SDK.
 
 >[!NOTE]
 >Validation proves the migration contract and deployment health, not your business logic. The build skips unit tests, so run your own tests separately. Before deployment, the agent checks your configuration for side effects, such as connections to production systems, because installing a bundle can start schedulers or listeners.
+
+### Before You Push to Cloud Manager {#before-push}
+
+A successful local build with passing unit tests does not mean the Cloud Manager [code quality step](/help/implementing/cloud-manager/code-quality-testing.md) passes. Two results most often fail migrated projects:
+
+* **Reliability rating**: a single Blocker bug, such as a stream that is never closed, fails the pipeline, and the failure cannot be overridden.
+* **Coverage**: below 50%, the pipeline pauses. Coverage counts every module with Java code, including legacy code without tests. A Surefire `argLine` that drops the JaCoCo agent, or a JaCoCo version too old for your build JDK, makes Cloud Manager measure 0% however many tests pass.
+
+The skill checks these at three points:
+
+| When | What the agent does |
+|------|---------------------|
+| You generate the runbook | Lists Cloud Manager pre-flight items, reliability Blockers already in the code and modules without tests, without building. Fix the pre-flight items before the first pattern. |
+| A pattern session ends | Reports only the Blockers that session introduced, and fixes them before the session closes. Findings that were already there stay in the runbook. |
+| You are ready to push | Runs the same check, then, after asking you, a build like Cloud Manager's that runs your unit tests and measures coverage. It fixes build settings first, then Blocker bugs, then adds tests for the classes that close the coverage gap. |
+
+Start the last step with:
+
+```
+Am I ready to push to Cloud Manager?
+```
+
+The result is a local prediction. The Security and Maintainability ratings and most of the rule set are not evaluated, so Cloud Manager's own scan remains authoritative. The agent never excludes code from coverage, disables tests or suppresses warnings to make the check pass. If your local Cloud SDK is running, the agent also runs the validation above and reports both results.
 
 ## BPA Source Options {#bpa-source}
 
