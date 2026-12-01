@@ -24,7 +24,7 @@ Adobe Experience Manager (AEM) provides a flexible, permission-based approach to
 
 A default prompt group is always available, allowing administrators to create and manage prompts without explicitly organizing them into separate groups. Additional prompt groups can be created automatically by configuring an ACE on the path `/var/dam/brand-aware-metadata` and specifying the desired group name using the `autogen:promptGroup` restriction.
 
-ACEs can be assigned to individual users or Adobe Admin Console user groups. AEM native user groups and nested user groups are currently not supported because prompts are managed by a service outside AEM that cannot resolve these group relationships. A single ACE can also grant access to multiple prompt groups, simplifying permission management when the same users require access to several collections of prompts.
+ACEs can be assigned to individual users or Adobe Admin Console user groups. AEM native user groups and nested user groups are not supported because prompts are managed by a service outside AEM that cannot resolve these group relationships. A single ACE can also grant access to multiple prompt groups, simplifying permission management when the same users require access to several collections of prompts.
 
 In addition to prompt group ACEs, users must have the appropriate AEM repository permissions to perform prompt-related operations. Access to metadata schemas is required to view and edit prompts, while additional permissions for processing profiles are required to assign prompts to processing profiles or remove those assignments.
 
@@ -85,11 +85,9 @@ AEM native user groups are not supported for prompt group access control. This i
 
 ### Limitations of nested group {#limitations-of-nested-group}
 
-Currently, nested user groups are not supported for prompt group access control. This means that permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from Adobe Admin Console.
+Nested user groups are not supported for prompt group access control. This means that permissions cannot be assigned or inherited through nested group relationships, even when the groups originate from Adobe Admin Console.
 
 To ensure that permissions are evaluated correctly, administrators must assign ACEs directly to individual users or Adobe Admin Console user groups, without relying on the nested group memberships.
-
-The support for nested user groups is planned for a future release.
 
 ## Additional permissions required for managing prompts {#additional-permissions}
 
