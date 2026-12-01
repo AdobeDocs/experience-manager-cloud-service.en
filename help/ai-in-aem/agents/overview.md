@@ -61,7 +61,6 @@ From agents to skills, for more information see:
 
 The [Brand Experience Agent](/help/ai-in-aem/agents/brand-experience/overview.md) automates high effort and high-volume tasks through the following agents, each specializing in a specific set of jobs.
 
-* **[Experience Modernization Agent](/help/ai-in-aem/agents/brand-experience/modernization/overview.md)** - Migrates websites to cloud-ready formats
 * **[Experience Production Agent](/help/ai-in-aem/agents/brand-experience/experience-production/overview.md)** - Reduces time-to-market with content updates, form creation, and communications
 * **[Development Agent](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md)** - Provides AI-assisted troubleshooting and build automation
 
