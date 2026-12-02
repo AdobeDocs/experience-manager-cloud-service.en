@@ -133,7 +133,7 @@ Repeat for every SCSS file under `adaptiveform/` that references images (button,
 Create **`theme/src/components/adaptiveform/_adaptiveform.scss`** in the site theme. This file must:
 
 1. Import the shared variables and mixins.
-2. Import each Adaptive Form component’s main SCSS file.
+1. Import each Adaptive Form component’s main SCSS file.
 
 Use the following as the full entry point (matches the standard integration with all Core Components–based form components):
 
