@@ -857,8 +857,7 @@ user-guide-title: AEM as a Cloud Service
   + Content Hub {#content-hub}
     + [Overview](/help/assets/product-overview.md)
     + [What's new in Content Hub](/help/assets/whats-new.md)
-    + {hide-from-toc} [What's new in Content Hub (2026)](/help/assets/whats-new-content-hub-2026.md)
-    + {hide-from-toc} [What's new in Content Hub (2025)](/help/assets/whats-new-content-hub-2025.md)
+    + [What's new in Content Hub 2025](/help/assets/whats-new-content-hub-2025.md)
     + [Deploy Content Hub](/help/assets/deploy-content-hub.md)
     + [Upload or Import brand-approved assets to Content Hub](/help/assets/upload-brand-approved-assets.md)
     + [Configure Content Hub user interface](/help/assets/configure-content-hub-ui-options.md)
@@ -1213,7 +1212,7 @@ user-guide-title: AEM as a Cloud Service
   + [Restarting AEM SDK](/help/forms/restart-aem-sdk.md)
   + [Resolving Forms creation failures](/help/forms/form-creation-failing.md)
   + [502 Error Page in Custom Submit Action](/help/forms/custom-submit-action-troubleshooting.md)
-  + {hide-from-toc} [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
+  + [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}

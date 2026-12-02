@@ -17,22 +17,81 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
 ---
-# Text Box Component in Interactive Communication Editor 
+# Text Box Component in Interactive Communication Editor
 
+## 1. Overview
 
-## 1. Introduction 
+The **Text Box** component in the Interactive Communication Editor of Adobe Experience Manager (AEM) Forms allows authors to input and display text content within a communication. It is one of the most fundamental and widely used components, commonly used to collect names, comments, feedback, or custom data when designing interactive communications or communication fragments.
 
-The **Text Box** component in the Interactive Communication Editor allows authors to input and display text content within a communication. It is one of the most fundamental and widely used components, commonly used to collect names, comments, feedback, or custom data when designing interactive communications or communication fragments.  
+The Text Box supports **data binding**, which lets authors combine static and dynamic content seamlessly. For example, `User's name: @name`, where `@name` is a bound data field that is populated dynamically when the document is saved as a PDF. The component also supports rich text formatting and flexible positioning for precise layout control.
 
-The Text Box supports **data binding**, enabling authors to combine static and dynamic content seamlessly, for example: ***"User's name: @name"***, where @name is a bound data field that dynamically populates when the document is saved as a PDF. Additionally, it supports rich text formatting and flexible positioning for precise layout control. 
+![Text Box component in the Interactive Communication Editor](/help/forms/interactive-communication/assets/textbox.png)
 
-![Find IC Doc](/help/forms/interactive-communication/assets/textbox.png)
+## 2. Properties
 
-## 2. Display Pattern
+The Text Box component provides a wide set of properties that help you configure its look, feel, and behavior.
 
-You can assign a **display pattern** to a Text Box field from the **Properties** panel. Display patterns control how field values are presented to end users in the canvas preview and in generated output — for example, masking a text entry as a phone number: **(555) 123-4567**.
+### 2.1 Name
 
-The configured pattern is immediately reflected in the canvas preview and is preserved across save and reload cycles. For advanced use cases, you can define a **custom XFA picture clause** to achieve any desired output format.
+- **Name:** A unique identifier for the text box, such as `Text1`. The name references the component in data models, rules, and scripts, so keep it unique and avoid spaces and special characters.
+
+### 2.2 Typography
+
+- **Font Family:** Select a font style, such as Arial, Helvetica, or Times New Roman.
+- **Font Validation:** Apply optional input constraints so that only text, numeric, or specific custom formats are accepted.
+- **Text Alignment:** Align text to the left, right, center, or justified.
+- **Text Styling:** Apply formatting such as bold, italic, strikethrough, and underline.
+- **Lists:** Insert ordered (numbered) or unordered (bulleted) lists.
+
+### 2.3 Position
+
+- **Width and Height:** Set the dimensions of the text box in pixels or as a percentage relative to the container.
+
+### 2.4 Margin
+
+Define the spacing around the text box:
+
+- Top
+- Bottom
+- Left
+- Right
+
+### 2.5 Appearance
+
+- **Text Fill:** Customize the color and transparency of the text.
+- **Fill:** Set the background color of the text box.
+- **Stroke:** Add a border with the following customizable properties:
+    - **Width:** The thickness of the border.
+    - **Style:** Solid, dashed, or dotted.
+    - **Edge:** Rounded or sharp corners.
+
+### 2.6 Presence
+
+- **Visible:** The default setting. The text box is displayed to the user.
+- **Hidden:** The text box is included in the communication but is not shown.
+
+## 3. Data Binding
+
+The Text Box can mix static text with one or more dynamic values in the same block. You insert properties from a Form Data Model (FDM) into the rich-text content so that the communication populates recipient-specific data from the associated data source when it is previewed or generated.
+
+Make sure the same form data model is specified for the Text Box content and for the Interactive Communication that includes it. When an FDM is specified, its properties appear in the left pane of the text editor.
+
+To insert a bound property, use either method:
+
+- **From the left pane:** Place the cursor where you want the value, select the property in the left pane, and select **Add Selected**. You can also double-click the property to insert it at the cursor position. Inserted properties are highlighted with a shaded background.
+- **With the `@` symbol:** Place the cursor, type `@` followed by a search string, then select a match from the results. You can insert Form Data Model elements, Data Dictionary elements, and variables this way.
+
+For example, type `Dear ` and then insert the `name` property to produce a personalized greeting that resolves at generation time.
+
+For the full walkthrough, including selecting the FDM and visually mapping fields, see [Configure Data Binding in Interactive Communication Editor](/help/forms/interactive-communication/configure-data-binding.md).
+
+## 4. Display Pattern
+
+<!-- TODO: Confirm with SME that display patterns and XFA picture clauses apply to the rich-text Text Box component. They are commonly used with field components such as Text Field and Numeric Field. -->
+
+You can assign a **display pattern** to a Text Box field from the **Properties** panel. Display patterns control how field values are presented to end users in the canvas preview and in the generated output. For example, you can mask a text entry as a phone number: `(555) 123-4567`.
+
+The configured pattern is reflected immediately in the canvas preview and is preserved across save and reload cycles. For advanced use cases, you can define a custom XFA picture clause to achieve any required output format.
 
 ### Configure a display pattern
 
@@ -41,113 +100,50 @@ The configured pattern is immediately reflected in the canvas preview and is pre
 3. In the **Display Pattern** section, choose a predefined pattern or enter a custom picture clause.
 4. Preview the formatted value on the canvas.
 
-### Custom pattern example (Text)
+### Custom pattern example
 
 | Pattern | Example output | Description |
 |---------|----------------|-------------|
 | `text{(999) 999-9999}` | (555) 123-4567 | Phone number mask |
 
-**Picture clause symbols (Text):**
+**Picture clause symbols:**
 
 | Symbol | Meaning |
 |--------|---------|
-| 9 | Matches a digit |
-| A | Matches a letter |
-| O | Matches alphanumeric |
-| X | Matches any character |
+| `9` | Matches a digit |
+| `A` | Matches a letter |
+| `O` | Matches an alphanumeric character |
+| `X` | Matches any character |
 
-### Best practices
+## 5. Usage
 
-- Choose a pattern that matches how end users expect to read the value (phone, ID, postal code).
-- Validate sample data in canvas preview before publishing.
+Use the Text Box to:
+
+- Collect customer information such as names, comments, or feedback.
+- Enter alphanumeric values.
+- Integrate personalized messages using bound data models.
+- Embed content inside fragments for repeated use across documents.
+
+To add a Text Box, drag it from the component library into the **Design** view or **Master** view, and then configure its behavior in the **Properties** panel.
+
+## 6. Best Practices
+
+- Associate each Text Box with a meaningful field label to improve accessibility.
+- Use appropriate input validation to prevent data-entry errors.
+- Choose a display pattern that matches how end users expect to read the value, such as a phone number, ID, or postal code.
+- Validate sample data in the canvas preview before you publish.
 - Use custom picture clauses only when predefined patterns do not meet your formatting needs.
+- Ensure a responsive layout by setting margins and widths relative to parent containers.
+- Avoid excessive font styles that can hinder readability.
 
-## 3. Properties
-
-The text box component provides a wide set of properties to help configure its look, feel, and behavior. 
-
-2.1 Typography 
-
-**Font Family:** Allows selection of font styles such as Arial, Helvetica, Times New Roman, etc. 
-
-**Font Validation:** Optional input constraints can be applied to ensure only text, numeric, or special formats are accepted. 
-
-**Text Alignment:** Options include left, right, center, or justified alignment. 
-
-**Text Styling:** Enable text formatting with bold, italic, strikethrough and underline features. 
-
-**Lists:** Supports insertion of ordered (numbered) and unordered (bulleted) lists. 
-
-2.2 Position 
-
-**Width & Height:** Set the dimensions of the text box in pixels or percentage relative to the container. 
-
-2.3 Margin 
-
-Define spacing around the text box: 
-
-- Top (Up) 
-
-- Bottom (Down) 
-
-- Left 
-
-- Right 
-
-2.4 Appearance 
-
-- **Text Fill:** Customize color and transparency for text. 
-
-- **Fill:** Set background color of the text box. 
-
-- **Stroke:** Add borders with customizable: 
-
-    - Width (thickness) 
-
-    - Style (solid, dashed, dotted) 
-
-    - Edge (rounded or sharp corners) 
-
-2.5 Presence 
-
-**Visible:** Default setting; text box is displayed to the user. 
-
-**Hidden:** Text box is included in the form but not shown. 
-
- 
-
-## 4. Usage 
-
-The Text Box is used for: 
-
-- Collecting customer information like names, comments, or feedback. 
-
-- Entering alphanumeric values. 
-
-- Integrating personalized messages using bound data models. 
-
-- Embedding inside fragments for repeated use across documents. 
-
-Authors can drag the Text Box from the component Library into the Design View, or master view and configure its behavior using the Properties Panel. 
-
-## 5. Best Practices 
-
-- Always associate Text Boxes with meaningful field labels to improve accessibility. 
-
-- Use appropriate input validations to prevent data entry errors. 
-
-- Ensure responsive layout by setting margins and widths relative to parent containers. 
-
-- Avoid excessive font styles that could hinder readability. 
-
-By configuring the Text Box properties thoughtfully, authors can create interactive, responsive, and user-friendly communication experiences within AEM's Interactive Communication Editor.
+By configuring the Text Box properties thoughtfully, authors can create interactive, responsive, and user-friendly communication experiences within the Interactive Communication Editor.
 
 ## See also
 
+- [Text Field Component](/help/forms/interactive-communication/text-field.md)
 - [Numeric Field Component](/help/forms/interactive-communication/numeric-field.md)
 - [Date Field Component](/help/forms/interactive-communication/date-field.md)
 - [Date/Time Field Component](/help/forms/interactive-communication/date-time-field.md)
 - [Unbound Variable Component](/help/forms/interactive-communication/unbound-variable.md)
 - [Configure Data Binding in Interactive Communication Editor](/help/forms/interactive-communication/configure-data-binding.md)
 - [Use the Rule Editor in Interactive Communication Editor](/help/forms/interactive-communication/use-the-rule-editor.md)
-
