@@ -1212,7 +1212,7 @@ user-guide-title: AEM as a Cloud Service
   + [Restarting AEM SDK](/help/forms/restart-aem-sdk.md)
   + [Resolving Forms creation failures](/help/forms/form-creation-failing.md)
   + [502 Error Page in Custom Submit Action](/help/forms/custom-submit-action-troubleshooting.md)
-  + {hide-from-toc} [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
+  + [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}
