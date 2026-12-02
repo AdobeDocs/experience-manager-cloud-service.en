@@ -856,8 +856,7 @@ user-guide-title: AEM as a Cloud Service
   + Content Hub {#content-hub}
     + [Overview](/help/assets/product-overview.md)
     + [What's new in Content Hub](/help/assets/whats-new.md)
-    + {hide-from-toc} [What's new in Content Hub (2026)](/help/assets/whats-new-content-hub-2026.md)
-    + {hide-from-toc} [What's new in Content Hub (2025)](/help/assets/whats-new-content-hub-2025.md)
+    + [What's new in Content Hub 2025](/help/assets/whats-new-content-hub-2025.md)
     + [Deploy Content Hub](/help/assets/deploy-content-hub.md)
     + [Upload or Import brand-approved assets to Content Hub](/help/assets/upload-brand-approved-assets.md)
     + [Configure Content Hub user interface](/help/assets/configure-content-hub-ui-options.md)
