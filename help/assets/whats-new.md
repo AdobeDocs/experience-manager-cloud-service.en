@@ -26,7 +26,7 @@ Watch a demo, or read the documentation for a deeper dive.
 <table>
 <tr>
 <th style="text-align:left">
-   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d0eb8765-12a2-4094-8b8f-6fecd2cde9c7/play?isletterboxed=true">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:01766262-ef00-40e9-8934-e49ef9b9a94b/play?isletterboxed=true">
    <img alt="Watch the Download &amp; Link Sharing Insights demo" src="./assets/whats-new-ch-insights.jpg" />
    </a>
    <p>[GA · November 2026]{class="badge positive"}</p>
