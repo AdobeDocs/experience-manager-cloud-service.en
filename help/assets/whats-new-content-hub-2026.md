@@ -15,12 +15,6 @@ role_v2:
 
 Discover the latest Content Hub capabilities. Watch a quick demo, explore what's changed, and find the documentation you need to get started.
 
-Looking for earlier releases? [Explore what's new in 2025 →](/help/assets/whats-new-content-hub-2025.md)
-
->[!NOTE]
->
->**Included with your plan.** [Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50.
-
 **2026 RELEASES**
 
 ## Generally available features {#generally-available-features}
@@ -129,6 +123,12 @@ Watch a demo, or read the documentation for a deeper dive.
 </td>
 </tr>
 </table>
+
+Looking for earlier releases? [Explore what's new in 2025 →](/help/assets/whats-new-content-hub-2025.md)
+
+>[!NOTE]
+>
+>**Included with your plan.** [Assets Ultimate](/help/assets/assets-ultimate-overview.md) and Assets as a Cloud Service include 250 Content Hub Limited users. [Assets Prime](/help/assets/assets-prime.md) includes 50.
 
 **See also**
 
