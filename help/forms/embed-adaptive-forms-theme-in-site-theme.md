@@ -18,7 +18,7 @@ role_v2:
 
 >[!IMPORTANT]
 >
->This article is being updated. Do not use its instructions until the update is complete.
+>This feature is being updated. Do not use this feature until the update is complete.
 
 <!--
 
