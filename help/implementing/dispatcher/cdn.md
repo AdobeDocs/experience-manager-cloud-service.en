@@ -4,6 +4,15 @@ description: Learn how to use the AEM-managed CDN and how to point your own CDN 
 feature: Dispatcher
 exl-id: a3f66d99-1b9a-4f74-90e5-2cad50dc345a
 role: Admin
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+feature_v2:
+  - id: 2741637d-a621-529a-b21b-bfe9be07a9c8
+    internal-label: Dispatcher
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 ---
 
 # CDN in AEM as a Cloud Service {#cdn}
@@ -77,6 +86,20 @@ Learn more in the [AEM Edge Functions article](/help/implementing/developing/int
 ### Basic authentication at the CDN {#basic-auth}
 
 For light authentication use cases including business stakeholders reviewing content, protect content by displaying a basic auth dialog requiring a username and password. [Learn more](/help/implementing/dispatcher/cdn-credentials-authentication.md).
+
+### CDN egress IP addresses {#cdn-egress-ips}
+
+Traffic that the AEM-managed CDN itself sends to destinations outside of AEM comes from the CDN's egress IP addresses, not from your AEM environment or its [dedicated egress IP address](/help/security/configuring-advanced-networking.md#dedicated-egress-ip-address). You may need to allowlist these IP addresses on systems that restrict inbound connections by source IP and receive traffic from the CDN, for example:
+
+* Destinations receiving [CDN log forwarding](/help/implementing/developing/introduction/log-forwarding.md#cdn-ip-allowlist) that you host or control, such as a self-hosted Splunk HTTP Event Collector, Elasticsearch or OpenSearch cluster, or HTTPS endpoint, an Amazon S3 bucket whose policy uses an `aws:SourceIp` condition, or an Azure Storage account with firewall IP rules.
+* Any external service that your [AEM Edge Functions](/help/implementing/developing/introduction/edge-functions.md) call, for example APIs, authentication providers, or data services.
+* Any non-AEM backend reached through [origin selectors](/help/implementing/dispatcher/cdn-configuring-traffic.md#origin-selectors).
+
+The AEM-managed CDN's egress IP addresses may change over time. Monitor the [public IP list](https://api.fastly.com/public-ip-list) for changes; see the [Public IP List documentation](https://www.fastly.com/documentation/reference/api/utils/public-ip-list/) for details.
+
+>[!CAUTION]
+>
+>These IP ranges are shared and are not owned by Adobe. Do not rely on them as a primary security enforcement mechanism.
 
 ## Customer managed CDN points to AEM managed CDN {#point-to-point-cdn}
 

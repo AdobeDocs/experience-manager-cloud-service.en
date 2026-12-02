@@ -6,6 +6,18 @@ exl-id: db17eff1-4252-48d5-bb67-5e476e93ef7e
 feature: Content Fragments
 role: User
 solution: Experience Manager Sites
+product_v2:
+  - id: c45915cf-e157-4af7-a80d-97b905bcb3a5
+    internal-label: Experience Manager Sites
+feature_v2:
+  - id: a642c50e-80eb-4fc1-a5d2-f3762d1f841d
+    internal-label: Administration
+subfeature_v2:
+  - id: e9db7c79-8f65-4281-a439-c9049296d903
+    internal-label: Content Fragments
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 # Working with Content Fragments {#working-with-content-fragments}
 
@@ -332,11 +344,11 @@ Create as many content models as needed, but no more.
 
 Too many models complicate governance and can slow down GraphQL queries. A small set of models, maximum of low tens, is usually sufficient. If you approach the high tens or more, reconsider your modeling strategy.
 
-### Nesting Models and Fragments (very important) {#nesting-models-and-fragments}
+### Nesting Content (very important) {#nesting-content}
 
-Avoid deep or excessive nesting of content fragments using Content Fragment References, which allow fragments to reference other fragments, sometimes across multiple levels. 
+Avoid deep or excessive nesting of content fragments using either Content Fragment References or Composite data, both of which allow fragments to reference structures, sometimes across multiple levels. 
 
-Heavy use of Content Fragment references can significantly impact system performance, UI responsiveness, and GraphQL query execution. Aim to keep nesting to no more than ten levels.
+Heavy use of Content Fragment references and Composite data can significantly impact system performance, UI responsiveness, and GraphQL query execution. Aim to keep nesting to no more than ten levels.
 
 ### Number of Data Fields and Types per Model {#number-of-data-fields-and-types-per-model}
 
@@ -350,7 +362,7 @@ Use Rich Text fields (the **Multi line text** Data Type) with consideration:
 
 * Fields
 
-  Limit the number of Rich Text fields per model. For performance reasons it is not recommended to have more than ten Rich Text fields in one model. If needed, it is recommended that you use [nested Content Fragments](/help/assets/content-fragments/content-fragments-models.md#using-references-to-form-nested-content).
+  Limit the number of Rich Text fields per model. For performance reasons it is not recommended to have more than ten Rich Text fields in one model. If needed, it is recommended that you use [nested content in Content Fragments](/help/assets/content-fragments/content-fragments-models.md#nested-content).
 
 * Content
 

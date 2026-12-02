@@ -4,6 +4,14 @@ description: Learn about fields and the component types that the Universal Edito
 exl-id: cb4567b8-ebec-477c-b7b9-53f25b533192
 feature: Developing
 role: Admin, Developer
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 ---
 
 # Model Definitions, Fields, and Component Types {#field-types}
@@ -371,17 +379,20 @@ A container component type allows the grouping of components including multifiel
 
 #### Content Fragment {#content-fragment}
 
-The Content Fragment picker can be used to select a [Content Fragment](/help/sites-cloud/authoring/fragments/content-fragments.md) and its variations (if required). It offers an additional configuration.
+The Content Fragment picker can be used to select a [Content Fragment](/help/sites-cloud/administering/content-fragments/overview.md) and its variations (if required) or create a new Content Fragment. If you create a new Content Fragment, only [Content Fragment models](/help/sites-cloud/administering/content-fragments/content-fragment-models.md) marked as **Allow fragment creation** are available. The picker offers additional configurations.
 
 |Configuration|Value Type|Description|Required|
 |---|---|---|---|
 |`variationName`|`string`|Variable name to store the selected variation. If undefined, no variation picker is displayed|No|
+|`allowFragmentCreation`|Boolean|Allows author to create a new Content Fragment from the field|No|
 
-It also offers an additional validation type.
+It also offers additional validation types.
 
 |Validation Type|Value Type|Description|Required|
 |---|---|---|---|
 |`rootPath`|`string`|Path that the content picker will open for the user to select the Content Fragment, limiting selection to that directory and subdirectories|No|
+|`allowedModels`|`[string]`|Paths of the Content Fragment models that can be selected or used to create a new Content Fragment|No|
+|`allowedModelTagIds`|`[string]`|Tag IDs that limit the Content Fragment models to those tagged with them, both when selecting a Content Fragment and in the model list of the Create Content Fragment dialog||
 
 >[!NOTE]
 >
@@ -405,7 +416,9 @@ It also offers an additional validation type.
         "valueType": "string",
         "variationName": "contentFragmentVariation",
         "validation": {
-            "rootPath": "/content/refresh"
+            "rootPath": "/content/refresh",
+            "allowedModels": ["/conf/wknd/settings/dam/cfm/models/article"],
+            "allowedModelTagIds": ["content-fragment-models:wknd"]
         }
       }
     ]
@@ -415,11 +428,15 @@ It also offers an additional validation type.
 
 >[!TAB Screenshot (AEMaaCS)]
 
-![Screenshot of Content Fragment picker](assets/component-types/content_fragment.png)
+![Screenshot of Content Fragment picker](assets/component-types/cf_1.png)
+
+If `variationName` is set, you can choose a variation after selecting the Content Fragment.
+
+![Screenshot of Content Fragment picker](assets/component-types/cf_2.png)
 
 Mousing over a populated field reveals details.
 
-![Screenshot of Content Fragment picker](assets/component-types/content_fragment_detailed.png)
+![Screenshot of Content Fragment picker](assets/component-types/cf_3.png)
 
 >[!TAB Screenshot (AEM 6.5 and LTS)]
 
@@ -558,11 +575,15 @@ It also offers an additional validation type.
 
 >[!TAB Screenshot (AEMaaCS)]
 
-![Screenshot of Experience Fragment picker](assets/component-types/experience_fragment.png)
+![Screenshot of Experience Fragment picker](assets/component-types/xf_1.png)
+
+If `variationName` is set, you can choose a variation after selecting the Experience Fragment.
+
+![Screenshot of Experience Fragment picker](assets/component-types/xf_2.png)
 
 Mousing over a populated field reveals details.
 
-![Screenshot of Experience Fragment picker](assets/component-types/experience_fragment_detailed.png)
+![Screenshot of Experience Fragment picker](assets/component-types/xf_3.png)
 
 >[!TAB Screenshot (AEM 6.5 and LTS)]
 
@@ -884,14 +905,40 @@ If you wish to have items that appear above all tabs, they must be defined befor
 
 #### Text {#text}
 
-Text allows for a single line of text input.  It includes additional validation types.
+Text allows for a single line of text input, or a multi-line text area when
+`valueFormat` is `string-multiline`.  
+
+It offers additional configurations.
+
+| Configuration | Value Type | Description | Required |
+|---|---|---|---|
+| `valueFormat` | string | Selects the format validator and, for `string-multiline`, the input type | No |
+
+Text includes additional effects for `valueFormat`.
+
+| `valueFormat` | Effect |
+|---|---|
+| *(omitted)* | No format validation |
+| `string` | No format validation |
+| `string-multiline` | No format validation; renders a text area instead of a text input |
+| `email` | Value must be a valid email address |
+| `url` | Value must be a valid URL |
+| `regexp` | Value must match `validation.regExp` |
+
+Text includes additional validation types.
 
 |Validation Type|Value Type|Description|Required|
 |---|---|---|---|
-|`minLength`|`number`|Minimum number of characters allowed|No|
-|`maxLength`|`number`|Maximum number of characters allowed|No|
-|`regExp`|`string`|Regular expression which the input text must match|No|
-|`customErrorMsg`|`string`|Message that will display if `minLength`, `maxLength`, and/or `regExp` is/are violated|No|
+|`minLength`|`number`|Minimum number of characters allowed; skipped on multi-value fields and when the value is empty |No|
+|`maxLength`|`number`|Maximum number of characters allowed; skipped on multi-value fields and when the value is empty |No|
+|`regExp`|`string`|Regular expression which the input text must match<br>Only applied when `valueFormat` is `"regexp"`|No|
+|`customErrorMsg`|`string`| Replaces the built-in message when required, or the `regexp` format check fails. Has no effect on `minLength`, `maxLength`, or the email/url format checks, which always show their built-in message. |No|
+
+Validators run in the following order. The *first failure wins*, later validators are not evaluated:
+
+1. required (`required: true`)
+2. the `valueFormat` validator
+3. length range (when `minLength` or `maxLength` is set)
 
 >[!BEGINTABS]
 

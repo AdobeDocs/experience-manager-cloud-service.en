@@ -5,6 +5,12 @@ badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 feature: Collaboration
 role: User
 exl-id: fa737a57-d346-4e6d-a9cd-99bcb6b344fe
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 # Use Content Advisor to access AEM content in Adobe and non-Adobe applications{#content-advisor-aem-assets-adobe-non-Adobe-applications}
 
@@ -16,10 +22,11 @@ Content Advisor brings intelligent, context-aware discovery directly into the au
 
 Adobe Experience Manager (AEM) Assets also integrates natively with Adobe Express, allowing you to discover, access, and use assets from AEM Assets directly within the Express interface using Content Advisor. For more information, see [Use Content Advisor to access AEM Assets in Adobe Express](/help/assets/native-integration-adobe-express.md).
 
-
 ## Prerequisites {#prerequisites}
 
 * Access to an AEM Assets as a Cloud Service environment.
+
+* You must be a Collaborator user, Power user, or Administrator to access Content Advisor. Limited users cannot access Content Advisor. See [Available user types and privileges](/help/assets/assets-ultimate-overview.md#available-user-types).
 
 * Access to an AEM Sites environment with authored Content Fragments (required only for working with Content Fragments). This is not required for accessing binary assets or AEM Assets.
 
@@ -218,7 +225,6 @@ For more information about the integrations, properties, and customizations, ref
 * [Content Advisor properties](/help/assets/content-advisor-properties.md)
 
 * [Content Advisor customizations](/help/assets/content-advisor-customization.md)
-
 
 **See also**
 

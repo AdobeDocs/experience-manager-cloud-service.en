@@ -5,6 +5,12 @@ role: User
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: cfc4c7b7-da8c-4902-9935-0e3d4388b975
 feature: Best Practices, Interactive Images, Smart Crop, Smart Imaging
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 # Edit images in [!DNL Assets view] {#edit-images-in-assets-view}
 
@@ -15,6 +21,10 @@ After editing an image, you can save the new image as a new version. Versioning 
 >[!NOTE]
 >
 >You can edit images of PNG and JPEG file types using [!DNL Adobe Express].
+
+>[!NOTE]
+>
+>Image Quick Actions and Open in Adobe Express also support assets with read-only access. The **Save as New Version** option is disabled if you do not have write access to the asset or permission to update its history. In this case, you can save the edited result only as a new asset.
 
 <!--The editing actions that are available are Spot healing, Crop and straighten, Resize image, and Adjust image.-->
 

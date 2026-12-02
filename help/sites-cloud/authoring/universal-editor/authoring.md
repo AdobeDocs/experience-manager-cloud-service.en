@@ -6,6 +6,15 @@ exl-id: 15fbf5bc-2e30-4ae7-9e7f-5891442228dd
 solution: Experience Manager Sites
 feature: Authoring
 role: User
+product_v2:
+  - id: c45915cf-e157-4af7-a80d-97b905bcb3a5
+    internal-label: Experience Manager Sites
+feature_v2:
+  - id: e2c1b6d3-bb7e-4fe8-8c72-f7b403298e91
+    internal-label: Authoring
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 
 # Authoring Content with the Universal Editor {#authoring}
@@ -159,6 +168,142 @@ You can view its details in the [properties panel.](/help/sites-cloud/authoring/
 1. Select **Select** to return to the properties panel where the asset was replaced.
 
 Changes are saved to your content automatically.
+
+## Update images with Coworker
+
+On Edge Delivery Services (EDS) sites using the Crosswalk integration and AEM Assets, you can use Coworker in the Universal Editor side panel to find and replace an image in a selected component. Coworker updates the selected component with the AEM Assets delivery URL.
+
+Before using this functionality, update the site's client-side scripts as described below. These changes are required for AEM Assets delivery URLs to render as images on the EDS site.
+
+### Configure the site scripts
+
+EDS sites use client-side scripts to control how page content is rendered. Add the following changes to the site's scripts so that AEM Assets delivery URLs are rendered as images, including when Coworker updates an image.
+
+#### Render linked images in `scripts/scripts.js`
+
+Add the following function to `scripts/scripts.js`:
+
+```js
+const IMAGE_HREF_RE = /\.(?:avif|webp|png|jpe?g|gif|svg)$/i;
+
+export function decorateLinkedPictures(container) {
+  container.querySelectorAll('a[href]').forEach((link) => {
+    const href = link.getAttribute('href');
+    const url = new URL(href, window.location.href);
+    if (!IMAGE_HREF_RE.test(url.pathname)) return;
+    const text = link.textContent.trim();
+    const picture = document.createElement('picture');
+    const img = document.createElement('img');
+    img.src = url.href;
+    img.alt = text === href || text === url.href ? '' : text;
+    img.loading = 'lazy';
+    picture.append(img);
+    moveInstrumentation(link, img);
+    link.replaceWith(picture);
+  });
+}
+```
+
+Call `decorateLinkedPictures` as the first line of `decorateMain()`:
+
+```js
+export function decorateMain(main) {
+  decorateLinkedPictures(main);
+  decorateIcons(main);
+  buildAutoBlocks(main);
+  decorateSections(main);
+  decorateBlocks(main);
+  decorateButtons(main);
+}
+```
+
+#### Handle image updates in `scripts/editor-support.js`
+
+Import `decorateLinkedPictures` from `scripts.js`:
+
+```js
+import { decorateButtons, decorateMain, decorateLinkedPictures } from './scripts.js';
+```
+
+In `applyChanges()`, call `decorateLinkedPictures` on the updated content before decorating it.
+
+- **Block branch:** Call `decorateLinkedPictures(newBlock)` before `decorateButtons(newBlock)`.
+- **Section branch:** Call `decorateLinkedPictures(newSection)` before `decorateButtons(newSection)`.
+- **Default-content branch:** Call `newElements.forEach((el) => decorateLinkedPictures(el))` before `element.replaceWith(...newElements)`.
+
+#### Preserve AEM Assets delivery URLs
+
+Blocks that pass images through `createOptimizedPicture` must skip images served from another origin. The site cannot resize AEM Assets delivery-tier URLs.
+
+For example, in `blocks/cards/cards.js`, update the image processing code as follows:
+
+```js
+ul.querySelectorAll('picture > img').forEach((img) => {
+  if (new URL(img.src, window.location.href).origin !== window.location.origin) return;
+  const optimizedPic = createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }]);
+  moveInstrumentation(img, optimizedPic.querySelector('img'));
+  img.closest('picture').replaceWith(optimizedPic);
+});
+```
+
+Apply the same origin check to any custom block that calls `createOptimizedPicture` on authored images.
+
+### Replace and transform an image using Coworker
+
+After the required site script changes are in place, use Coworker from the Universal Editor side panel to find and replace images or request a different rendition of an image.
+
+1. Open the EDS page in the Universal Editor.
+1. Select the image component you want to update.
+1. Open the Coworker side panel.
+       ![Screenshot of an image component selected in the Universal Editor](/help/assets/assets/coworker-image-update-01.png)
+
+1. Ask Coworker to find suitable images. For example:
+
+   `get me some approved coffee images`
+
+   You can also search for unapproved assets. For example:
+
+   `get me some unapproved coffee images`
+
+   For more information, see [Content Discovery Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases).
+
+      ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
+
+      >[!NOTE]
+      >
+      >When Coworker replaces an image with an unapproved asset, it uses the asset's author DAM path instead of a delivery URL. The image appears in the Universal Editor, but you must approve the asset in AEM before it appears on the published page.
+
+1. Review the images returned by Coworker and ask it to replace the selected image using the chosen asset. For example:
+
+   `Replace the selected image with this approved asset using its delivery URL`
+
+   ![Screenshot of Coworker finding and selecting an AEM Assets image](/help/assets/assets/coworker-image-update-03.png)
+
+   Alternatively, select the folder icon to browse assets in AEM Assets and choose an image. The selected asset's URL is added to the image field.
+
+1. Request a different rendition of the selected image from Coworker. For example:
+
+    `Create a square rendition of it.`
+
+   For more information, see [Content Optimization Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases).
+
+1. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
+
+   ![Screenshot of the updateContent permission prompt](/help/assets/assets/coworker-image-update-04.png)
+
+1. Confirm that the new image appears in the selected component in the Universal Editor.
+
+   ![Screenshot of the updated image in the Universal Editor](/help/assets/assets/coworker-image-update-05.png)
+
+1. Select Publish in the Universal Editor to publish the updated page.
+
+### Verify the image update
+
+Confirm that:
+
+* The selected component displays the replacement image in the Universal Editor.
+* The component uses the AEM Assets delivery URL for approved assets or the author DAM path for unapproved assets.
+* The change is saved in the Universal Editor before publishing the page.
 
 ### Editing Content Fragments {#edit-content-fragment}
 
@@ -345,23 +490,17 @@ When you are finished editing content, you often want to navigate it to see how 
 
 In preview mode, tapping or clicking on content reacts as it would to a reader of the content. If you want to select the content for editing, toggle out of [preview mode.](/help/sites-cloud/authoring/universal-editor/navigation.md#preview-mode)
 
-## Editing Component Inheritance {#inheritance}
-
-Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
-
-Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
-
-If the **AEM Multi-Site-Management (MSM) Extension** is enabled for your program, you have [additional toolbar options](#inheritance-extension) to view and change the inheritance status of an individual component within the Universal Editor.
-
-For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
-
 ## Optional Toolbar Features {#toolbar-options}
 
 Additional features are available as extensions to the Universal Editor to help you further manage your pages and content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor toolbar.](/help/sites-cloud/authoring/universal-editor/navigation.md#universal-editor-toolbar)
 
 ### Inheritance {#inheritance-extension}
 
-The **AEM Multi-Site-Management (MSM) Extension** displays the current inheritance status of the selected component and allows you to [break or reinstate inheritance.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
+Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
+
+Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
+
+For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
 
 The **Inheritance Installed** icon in the Universal Editor toolbar shows that inheritance is still active for the selected component.
 
@@ -375,15 +514,13 @@ The **Inheritance Broken** icon shows that inheritance has been broken for the s
 
 Tap or click the icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
 
-For information on how to enable this extension, [please see the Extension Manager documentation.](https://developer.adobe.com/uix/docs/extension-manager/feature-highlights/#enablingdisabling-extensions)
-
 >[!NOTE]
 >
 >The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
 
 >[!NOTE]
 >
->The **AEM Multi-Site-Management (MSM) Extension** only works for pages, not Content Fragments.
+>Inheritance only works for pages, not Content Fragments.
 
 ### Accessing Page Properties {#page-properties}
 
@@ -430,7 +567,7 @@ If you are the user who locked the page, you can tap or click the icon to unlock
 
 ### Workflows {#workflows}
 
-The **AEM Workflows Extension** allows you to [start a workflow](/help/sites-cloud/authoring/workflows/overview.md) on the page currently in the editor.
+The **Workflows** icon allows you to [start a workflow](/help/sites-cloud/authoring/workflows/overview.md) on the page currently in the editor.
 
 ![Workflows icon](assets/workflows-icon.png)
 
@@ -443,33 +580,19 @@ Tap or click the **Workflows** icon in the Universal Editor toolbar to open the 
 1. In the **Content to include in workflow** list, use the checkboxes to define which content to include in the workflow.
 1. Tap or click **Start Workflow** to start the workflow or **Close** to abort.
 
-For information on how to enable this extension, [please see the Extension Manager documentation.](https://developer.adobe.com/uix/docs/extension-manager/feature-highlights/#enablingdisabling-extensions)
+### Local Developer Login {#developer-login}
 
-### Developer Login {#developer-login}
-
-The **AEM Universal Editor Dev Login Extension** is useful for developers who are developing locally, enabling a convenient way to authenticate to a local AEM SDK for testing purposes.
+The **Local Developer Login** icon is useful for developers who are developing locally, enabling a convenient way to authenticate to a local AEM SDK for testing purposes.
 
 ![Developer login icon](assets/developer-login-icon.png)
 
-Tap or click the **Developer Logon** icon in the Universal Editor toolbar to provide your local login credentials to sign into your local AEM SDK.
+Tap or click the **Local Developer Logon** icon in the Universal Editor toolbar to provide your local login credentials to sign into your local AEM SDK.
 
 ![Developer login modal](assets/developer-login.png)
-
-For information on how to enable this extension, [please see the Extension Manager documentation.](https://developer.adobe.com/uix/docs/extension-manager/feature-highlights/#enablingdisabling-extensions)
 
 ## Optional Properties Panel Features {#properties-panel-options}
 
 Additional features are available as extensions to the Universal Editor to help you further manage your page content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
-
-### Generate Variations {#generate-variations}
-
-The **Generate Variations** extension allows you to use generative artificial intelligence (AI) to create variations for your content directly in the properties panel.
-
-![Generate variations icon](assets/generate-variations-icon.png)
-
-Tap or click the **Generate Variations** icon in the Universal Editor properties panel to receive recommendations and create variations. Please see the document [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) for more details on how generating variations works.
-
-For information on how to enable this extension, [please see the Extension Manager documentation.](https://developer.adobe.com/uix/docs/extension-manager/feature-highlights/#enablingdisabling-extensions)
 
 ## Additional Resources {#additional-resources}
 

@@ -5,6 +5,12 @@ role: User
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: 42b25935-e2ff-444f-97c8-b4ed56f3ef9e
 feature: Best Practices, Video, Interactive Videos
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 # Edit videos in [!DNL Assets view] {#edit-videos}
 
@@ -19,6 +25,10 @@ Entitlements to access [!DNL Adobe Express] and at least one environment within 
 ## Edit videos using Adobe Express {#edit-video-using-express}
 
 Transforming a video into a perfect size and orientation is easy using embedded [!DNL Adobe Express] quick actions.
+
+>[!NOTE]
+>
+>Video Quick Actions also support assets with read-only access. The **Save as New Version** option is disabled if you do not have write access to the asset or permission to update its history. In this case, you can save the edited result only as a new asset.
 
 ### Crop video {#crop-video-using-express}
 

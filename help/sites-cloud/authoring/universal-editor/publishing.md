@@ -6,6 +6,15 @@ exl-id: aee34469-37c2-4571-806b-06c439a7524a
 solution: Experience Manager Sites
 feature: Authoring
 role: User
+product_v2:
+  - id: c45915cf-e157-4af7-a80d-97b905bcb3a5
+    internal-label: Experience Manager Sites
+feature_v2:
+  - id: e2c1b6d3-bb7e-4fe8-8c72-f7b403298e91
+    internal-label: Authoring
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 
 # Publishing Content with the Universal Editor {#publishing}
@@ -31,7 +40,7 @@ When you as a content author are ready to publish your content, you simply need 
    * **Modified** content that has been published, but modified since the last publication.
    * **Published** content that has been published and not modified since that publication.
 
-   Tap or click the checkboxes next to those items to include/exclude them from publication as required. Tap or click **Extend** to see individual items included in the totals for the three categories and to be able to in/exclude them individually.
+   Items that are new or modified are automatically selected for publication. Tap or click the checkboxes next to those items to include/exclude them from publication as required. Use the **New**, **Modified**, or **All** tabs to filter the items.
 
    ![Publish items](assets/publish-items.png)
 

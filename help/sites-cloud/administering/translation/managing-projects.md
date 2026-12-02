@@ -6,6 +6,18 @@ role: Admin
 badgeSaas: label="AEM Sites" type="Positive" tooltip="Applies to AEM Sites)."
 exl-id: dc2f3958-72b5-4ae3-a224-93d8b258bc80
 solution: Experience Manager Sites
+product_v2:
+  - id: c45915cf-e157-4af7-a80d-97b905bcb3a5
+    internal-label: Experience Manager Sites
+feature_v2:
+  - id: d9d38edd-df1b-480c-8f5e-72b62576f390
+    internal-label: Site and page features
+subfeature_v2:
+  - id: e15a4109-ae5d-497d-b301-31149e35aed4
+    internal-label: Language Copy Wizard
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 ---
 # Managing Translation Projects {#managing-translation-projects}
 
@@ -319,6 +331,19 @@ When a project is created using the references rail of a page, these properties 
 
 ![Translation project properties](../assets/translation-project-properties.png)
 
+Use **Repeat Translation** when the content in a translation project needs translation on a recurring schedule. For example, a team that regularly updates product information can use a recurring project instead of manually starting each translation cycle.
+
+Leave **Repeat Translation** set to **None** for a one-time translation or when your team must decide when to submit each update. If each submission requires a manual review of its content or scope, use the [manual workflow for starting translation jobs](#starting-translation-jobs) instead of automatic recurring execution.
+
+To configure recurring translation:
+
+1. In the projects console, open the translation project.
+1. Select the ellipsis at the bottom of the translation summary tile, and then select the **Advanced** tab.
+1. In **Repeat Translation**, select the frequency required by your workflow.
+1. Select **Save &amp; Close**.
+
+Repeat Translation controls recurring job creation and execution. It is different from [Update Translation Memory](#updating-translation-memory), which sends edits to translated text back to the translation provider without creating translation jobs. For the separate setting that controls update-only submissions, see **Disable Update-Only Translation** in [Sites Configuration Properties](integration-framework.md#sites-configuration-properties).
+
 ### Monitoring the Status of a Translation Job {#monitoring-the-status-of-a-translation-job}
 
 The translation job tile of a translation project provides the status of a translation job, and the number of pages and assets in the job.
@@ -422,10 +447,14 @@ For human translation workflows, completing a translation indicates to the vendo
 
 Archive a translation job after it is complete and you no longer need to see job status details.
 
+>[!NOTE]
+>
+>AEM as a Cloud Service does not provide a restore action for archived translation jobs.
+
 1. In the projects console, open the translation project.
 1. On the translation job tile, select the commands menu, then select **Archive**.
 
-When you archive the job, the translation job tile is removed from the project.
+When you archive the job, the translation job tile is removed from the project, but the job and its items are not deleted from the repository. They remain stored in the repository with **Archived** status.
 
 ## Reviewing and Using Translated Content {#reviewing-and-promoting-updated-content}
 

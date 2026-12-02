@@ -5,6 +5,17 @@ exl-id: 1adecc69-5f92-4007-8a2a-65bf1e960645
 solution: Experience Manager
 feature: Headless, Content Fragments,GraphQL API
 role: Admin, Developer
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+feature_v2:
+  - id: bfd4bc52-c397-5127-8f86-8953ba9fc0a3
+    internal-label: Headless
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 ---
 # How to Access Your Content via AEM Delivery APIs {#access-your-content}
 
@@ -114,7 +125,10 @@ Content Fragments can be used as a basis for GraphQL for AEM schemas and queries
 
 * They enable you to design, create, curate and publish page-independent content that can be delivered headlessly.
 * They are based on a Content Fragment Model, which pre-defines the structure for the resulting fragment using a selection of data types.
-* Additional layers of structure can be achieved with the Fragment Reference data type, available when defining a model.
+* Nested content (additional layers of structure) can be achieved with the:
+
+  * Fragment Reference data type, available when defining a model
+  * Composite data type, also available when defining a model
 
 ### Content Fragment Models {#content-fragments-models}
 
@@ -133,6 +147,17 @@ These Content Fragment Models:
 * Lets you create, and then retrieve, structured data.
 
   * When defined as a **multifeed**, multiple sub-fragments can be referenced (retrieved) by the prime fragment.
+
+### Composite data {#composite-data}
+
+The **Composite** data type enables Content Fragments to store hierarchical, structured data
+
+* This is achieved by allowing fields to contain nested sub-fields
+* The sub-fields are structured
+* The sub-fields are structured according to Content Fragment Models
+* The sub-field are restricted to the Content Fragment Models that you specify when defining the sub-field
+
+This feature provides a way to model complex data structures within a single fragment, similar to nested objects in JSON or embedded documents in NoSQL databases.
 
 ## Actually Using the AEM GraphQL API {#actually-using-aem-graphiql}
 
@@ -209,7 +234,7 @@ query {
 }
 ```
 
-You can also build up more complex queries. For example, query for all companies that have at least one employee with the name of "Smith". This query illustrates filtering for any person of name "Smith", returning information from across the nested fragments:
+You can also build up more complex queries. For example, query for all companies that have at least one employee with the name of "Smith". This query illustrates filtering for any person of name "Smith", returning information from across the referenced fragments:
 
 ```xml
 query {

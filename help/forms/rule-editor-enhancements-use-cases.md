@@ -6,10 +6,23 @@ role: User, Developer
 level: Beginner, Intermediate
 badgeSaas: label="AEM Forms" type="Positive" tooltip="Applies to AEM Forms)."
 exl-id: 062ed441-6e1f-4279-9542-7c0fedc9b200
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Rule Editor Enhancements and Use Cases
 
-<span class="preview"> These are pre-release features available through our <a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/release-notes/prerelease.html#new-features">pre-release channel</a>. These enhancements are also applicable for Edge Delivery Services Forms.
+The Rule Editor enhancements and related capabilities in the comparison below are generally available in AEM Forms as a Cloud Service. Check the form-type and configuration requirements before using a capability. Cloud GA does not establish availability in the local AEM SDK or AEM 6.5.
 
 This article introduces the latest enhancements to the rule editor in Adaptive Forms. These updates are designed to help you define form behavior more easily, without writing custom code, and to create more dynamic, responsive, and personalized form experiences.
 
@@ -25,9 +38,28 @@ The table below lists recent enhancements to the rule editor in Adaptive Forms, 
 | [Combined When conditions with the File Attachment component](#combined-when-conditions-with-the-file-attachment-component) | Create a When rule for the File Attachment component using Add Condition and AND or OR logic, so the attachment is evaluated together with other validations. | - Actions run only when attachment state and other checks evaluate as intended <br> - Fewer chained rules for upload scenarios <br> - Clearer authoring for forms that require files and validated inputs together |
 | [Support for query string, UTM, and browser parameters](#url-and-browser-parameter-based-rules-in-adaptive-forms) | Create rules that adapt form behavior based on URL parameters or browser-specific values.        | - Enables personalization based on source or environment <br> - Useful for marketing or tracking-specific flows <br> - No need for extra scripting or customization |
 
+The following comparison distinguishes the enhancements covered in this article from related Rule Editor capabilities. **GA on cloud** means generally available in AEM Forms as a Cloud Service without prerelease enrollment or an Early Access request. Use supported AEM Forms and Core Components versions for the capability and form type.
+
+| Enhancement | Availability | Access method |
+|---|---|---|
+| Validate fields, panels, and forms using `validate()` | GA on cloud | Use the **Validate** function to validate a field, panel, or form in a supported cloud environment. |
+| Download Document of Record from the Rule Editor | GA on cloud | Use the **Download DoR** function. The form must also be configured to generate a Document of Record. |
+| Dynamic variables: Set Variable Value and Get Variable Value | GA on cloud | Use a supported cloud environment. No prerelease enrollment, Early Access request, or manual feature-toggle configuration is required. |
+| Custom event-based rules | GA on cloud | Use **Dispatch Event** and **On Trigger Event** to send and respond to custom events. Simplified grammar also supports default events. |
+| Context-aware rule execution for repeatable panels | GA on cloud | Create rules in the context of the repeatable panel instance. Use compatible authoring and runtime versions. |
+| Combined When conditions for the File Attachment component | GA on cloud | Use a supported cloud environment and combine attachment conditions with other checks using **AND** or **OR**. |
+| Rules using query string, UTM, and browser parameters | GA on cloud | Select the supported query, UTM, browser, or URL parameter in the Rule Editor. |
+| Navigate To with `EVENT_PAYLOAD` in Invoke Service handlers | GA on cloud for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required. |
+| Functions and mathematical expressions in Invoke Service input parameters | GA on cloud for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required. |
+| Retrieve values from a JSON array and bind them to fields | GA on cloud for Core Components-based Adaptive Forms | Use a supported regular release containing this capability. Prerelease enrollment is not required. |
+| Direct API integration without a Form Data Model | GA on cloud | Follow the [API Integration Tool instructions](/help/forms/api-integration-in-rule-editor.md). No Early Access request or prerelease enrollment is required on cloud. |
+| Client-side custom-function parsing for ES10+ features, including newer syntax such as optional chaining | GA on cloud for Adaptive Forms v2 (AFv2) and Edge Delivery Services Forms | Use compatible backend and authoring versions. No prerelease enrollment or Early Access request is required on cloud. This is separate from the older ECMAScript 2019 support and does not establish support for foundation-component forms. |
+| Static imports for custom functions in Universal Editor | GA on cloud as part of the client-side parser enhancement | Follow the [Universal Editor static-import instructions](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md). Keep the configured entry script and import reusable modules from it. No prerelease enrollment or Early Access request is required on cloud. |
+| Form-specific custom-function scripts in Edge Delivery Services Forms | GA on cloud for Edge Delivery Services Forms | Set **Custom Function Path** in the [form configuration](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md) to the desired script. Leave it blank to use `/blocks/form/functions.js`. No prerelease enrollment or Early Access request is required on cloud. |
+
 >[!NOTE]
 >
-> The enhancements are also applicable to the [Rule Editor of Edge Delivery Sevices Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md).
+> The enhancements described in this article also apply to the [Rule Editor of Edge Delivery Services Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md). Follow the form-type and configuration requirements in each comparison row. These cloud GA capabilities do not require prerelease enrollment.
 
 Let's now explore each method in detail with specific use cases to help you understand how these features can be used to deliver a personalized experience for users
  
@@ -94,6 +126,20 @@ These variables:
 * Are not submitted with the form data.
 * Can hold intermediate or calculated values.
 * Can be used in conditional logic and actions.
+
+>[!NOTE]
+>
+> Dynamic variables are generally available in AEM Forms as a Cloud Service. Cloud development, sandbox, staging, and production environments do not require prerelease enrollment, an Early Access request, or manual feature-toggle configuration for this capability.
+>
+> Cloud GA does not establish availability in the local AEM SDK or AEM 6.5. For a local SDK, check that your AEM build and Forms add-on support the capability. Use the [local SDK feature-toggle instructions](/help/forms/enable-feature-toggle.md) only if the feature's documentation or Adobe Support confirms that a toggle is required for your SDK setup.
+
+>[!NOTE]
+>
+> The general error pattern `changes to properties.* are not supported` uses `*` to represent the property name. An equivalent template is `changes to properties.<propertyName> are not supported`. An observed example is `changes to properties.dodClick are not supported`.
+>
+> This means the attempted property write is not supported by the runtime in that situation. When it occurs while setting a dynamic variable, check that the property and rule configuration are supported by the deployed AEM Forms runtime and Core Components versions. This error alone does not establish the cause or rule out a product defect.
+>
+> If the error continues, contact Adobe Support with your environment details, AEM build, Forms add-on and Core Components versions, reproduction steps, and console error.
 
 **Scenario**: An online shopping form allows users to select a product, enter quantity, and choose a country for shipping. The product price is a fixed value captured through a form field, while the shipping charge varies dynamically depending on the country selected.
 

@@ -6,6 +6,20 @@ role: User, Developer
 badgeSaas: label="AEM Sites" type="Positive" tooltip="Applies to AEM Sites)."
 exl-id: a2f2b617-3bdf-4a22-ab64-95f2c65adc82
 solution: Experience Manager Sites
+product_v2:
+  - id: c45915cf-e157-4af7-a80d-97b905bcb3a5
+    internal-label: Experience Manager Sites
+feature_v2:
+  - id: a642c50e-80eb-4fc1-a5d2-f3762d1f841d
+    internal-label: Administration
+subfeature_v2:
+  - id: e9db7c79-8f65-4281-a439-c9049296d903
+    internal-label: Content Fragments
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 ---
 # Authoring Content Fragments {#authoring-content-fragments}
 
@@ -19,8 +33,7 @@ There are two editors available for Content Fragments. The editor described in t
 This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
-* [In-line uploading of assets as content references](#reference-images), without having to upload them to the Asset DAM first.
-* [Generate Variations](#generate-variations-ai) to use the Generative AI to accelerate content creation based on prompts.
+* [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
 * Ability to [view, and open, associated language copies](#view-language-copies) in the editor.
@@ -29,11 +42,7 @@ This editor provides:
 * Ability to view details of ongoing and completed [workflows](#view-workflows) that have been applied to the fragment.
 * Ability to [show, and edit, the properties, metadata and tags](#view-and-edit-properties-metadata-and-tags),
 * A hierarchical view of the Content Fragment, and its references, using the [Structure tree](#structure-tree).
-
-<!-- CQDOC-23473 - feature is beta, activate when GA -->
-<!--
 * Ability to [cancel, and revert to, inheritance](#cancel-and-revert-to-inheritance), when the fragment is part of a [Live Copy](/help/sites-cloud/administering/content-fragments/msm-for-content-fragments.md)
---> 
 
 >[!NOTE]
 >
@@ -98,7 +107,6 @@ In the left panel you can see:
 
 * the list of **[Variations](#variations)** that have been created for this fragment:
   * **Main** is the Variation that is present when the Content Fragment is first created, you can add others later
-  * you can use [Generate Variations](#generate-variations-ai) to use a prompt based template that Adobe has created for a specific use case.
   * you can also [create a Variation](#create-variation)
 * the **Fields** within the fragment, and its variations:
   * the icon indicates the [Data Type](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)
@@ -143,13 +151,15 @@ From the editor you can:
 
 * [Create variations](#create-variation) of the **Main** content
 
-* [Use Generate Variations AI](#generate-variations-ai) to use Generative AI to use a prompt based template that Adobe has created for a specific use case.
-
 * Select the required variation for editing the content
 
 * [Rename your variation](#rename-variation)
 
 * [Delete a Variation](#delete-variation)
+
+>[!NOTE]
+>
+>See also [Composite data](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#composite-data).
 
 ### Create a Variation {#create-variation}
 
@@ -181,14 +191,6 @@ To rename a **Variation**:
 
 1. Either press **Return** or move to another field to auto-save the change. The title is updated in the **Variations** panel on the left.
 
-### Create variations using GenAI with Generate Variations {#generate-variations-ai}
-
-Use Generative Variations to leverage Generative AI to accelerate content creation.
-
-Open the Content Fragment Editor to find the entry point to Generate Variations.
-
-See [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) to learn more.
-
 ### Delete a variation {#delete-variation}
 
 To delete a Variation of your Content Fragment:
@@ -219,22 +221,9 @@ Fields that are defined as either Plain Text or Markdown have a simple text box,
 
 ## Edit Multi line text fields - Rich Text {#edit-multi-line-text-fields-rich-text}
 
-For **[Multi line text](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)** fields that are defined as **Rich Text**, various features are available:
+For **[Multi line text](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)** fields that are defined as **Rich Text**, a comprehensive range of features is available:
 
-* Edit the content:
-  * Undo/Redo
-  * Paste/Paste as Text
-  * Copy
-  * Select paragraph format
-  * Create/manage table
-  * Format text; bold, italic, underline, color
-  * Set paragraph alignment
-  * Create/manage lists; bulleted, numbered
-  * Indent text; decrease, increase
-  * Clear current formatting
-  * Insert links
-  * Select and insert references to image assets
-  * Add special characters
+* Edit the content; including format the text, select paragraph format, set paragraph alignment, insert links, select and insert references to image assets, add special characters and others
 * [Full-screen editor](#full-screen-editor-rich-text) - toggle between full-screen and in-flow
 * [Statistics](#statistics-rich-text)
 * [Compare and Synchronize](#compare-and-synchronize-rich-text)
@@ -296,68 +285,122 @@ For example, a scenario where the variation content had been completely rewritte
 
 ### Fragment References {#fragment-references}
 
-[Fragment References](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#fragment-reference-nested-fragments) can be used to:
+[Fragment References](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#fragment-reference) can be used to:
 
-* [create a reference to an existing Content Fragment](#create-reference-existing-content-fragment)
-* [create a Content Fragment, and then reference it](#create-reference-content-fragment)
+* create a reference to an existing Content Fragment
+* create a Content Fragment, and then reference it
 
-#### Create a reference to an existing Content Fragment {#create-reference-existing-content-fragment}
+#### Add a Fragment Reference {#add-a-fragment-reference}
 
-To create a reference to an existing Content Fragment:
+Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
 
-1. Select the field.
-1. Select **Add existing fragment**. 
-1. Select your required fragment from the fragment selector.
+![Content Fragment Editor - Add Fragment Reference options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-references.png)
 
-   >[!NOTE]
-   >
-   >You are allowed to select only one fragment at a time.
+* when the minimum requirements are not fulfilled a message is shown
+* add additional entries with both the **Add entry** and **Select existing** actions
 
-#### Create a Content Fragment, and reference {#create-reference-content-fragment}
+  * **Select existing** opens the Fragment Advisor directly
+  * **Add entry** allows you to directly enter a path to the fragment, to open the Fragment Advisor via **Browse content**, or to **[Create Content Fragment](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment)** and reference the new fragment
 
-Alternatively you can [select **Create new fragment** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+  The Fragment Advisor allows you to browse and select a Content Fragment:
+
+  ![Content Fragment Editor - Fragment Advisor](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-reference-advisor.png)
+
+  >[!NOTE]
+  >
+  >You are allowed to select only one fragment at a time.
+
+* [select **Create new** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+
+* once the maximum number of references for a field is reached, the options are disabled
 
 ### Content References {#content-references}
 
 [Content References](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#content-reference) are used to reference other AEM content types, such as images, pages, and Experience Fragments.
 
-#### Reference Images {#reference-images}
-
 In **Content Reference** fields you can:
 
-* reference assets that already exist in your local repository
-* reference assets that reside in a remote repository
-* upload assets directly to the field; this avoids the need to use the **Assets** console to upload
+* reference assets (such as [images](#reference-images), videos and others) that:
 
-  >[!NOTE]
-  >
-  >To directly upload an image to the **Content Reference** field, it **must**:
-  >
-  >* have a **Root Path** defined (in the [Content Fragment Model](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#content-reference)). This specifies where the image will be stored.
-  >* include **Image** in the list of accepted content types
+  * already exist in your local repository
+  * reside in a remote repository
 
-##### Reference Local Assets {#reference-local-assets}
+* reference [AEM Pages and Experience Fragments](#reference-pages-and-experience-fragments)
+* reference either [local](#reference-local-assets) or [remote](#reference-remote-assets) repositories
+* Use:
 
-To reference a local asset, you can either:
-
-* drag and drop the new asset file directly (for example, from your file system) into the **Content Reference** field
-* use the **Add asset** action, then select either **Browse Assets** or **Upload** to open the appropriate selector for you to use:
-
-  ![Content Fragment Editor - Add asset options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-add-asset-options.png)
-
-##### Reference Remote Assets {#reference-remote-assets}
-
-To reference remote assets: 
-
-1. Specify the remote **Repository** when browsing for assets:
-
-   ![Content Fragment Editor - Select Asset from remote](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-remote-asset-01.png)
-
-2. After selection the location can be seen in the asset information: 
+  * **Select existing**, 
+  * or **Add entry** followed by **Browse content**, 
   
-   ![Content Fragment Editor - Asset from remote repository](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-remote-asset-02.png)
+  to open the [Content Advisor](/help/assets/search-assets.md#asset-picker) to:
 
-###### Remote Assets - Limitations {#remote-assets-limitations}
+  * select the required content,
+
+  * **Search with keywords**, 
+
+  * **Upload** assets directly to the field; this avoids the need to use the **Assets** console to upload
+
+  * Select the repository to use, either local or remote
+
+  * Specify **Accept only specified content types**, to select the appropriate picker for **Assets**, **Content Fragments**, **Content Reference**. 
+
+>[!NOTE]
+>
+>The content you select must be validated against the [field definition of the model](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#content-reference) of the current fragment. If the content selected does not validate, then an error message will be shown for the current field.
+
+#### Add a Content Reference {#add-a-content-reference}
+
+Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
+
+![Content Fragment Editor - Add Content Fragment options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-references.png)
+
+* when the minimum requirements are not fulfilled a message is shown
+* add additional entries with both the **Add entry** and **Select existing** actions
+
+  * **Select existing** opens the Content Advisor directly
+  * **Add entry** allows you to directly enter a path to the content, or to open the Content Advisor via **Browse content**
+
+* once the maximum number of references for a field is reached, the options are disabled
+
+#### Reference Local Assets {#reference-local-assets}
+
+To reference a local asset, you can:
+
+* use the **Add entry** to specify your content path directly
+* Open the Content Advisor from either **Select existing**, or **Add entry** followed by **Browse content**:
+
+  ![Content Fragment Editor - browse](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-reference-browse.png)
+
+  From the [Content Advisor](/help/assets/search-assets.md#asset-picker), you can:
+
+  * select the assets you need
+  * **Search with keywords**
+  * **Upload** a new (local) asset; you can either browse or drag and drop the new asset file directly
+
+  ![Content Fragment Editor - browse local content](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-reference-browse-local.png)
+
+#### Reference Remote Assets {#reference-remote-assets}
+
+To reference remote assets:
+
+1. Open the Content Advisor from either **Select existing**, or **Add entry** followed by **Browse content**:
+
+   ![Content Fragment Editor - browse](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-reference-browse.png)
+
+1. From the [Content Advisor](/help/assets/search-assets.md#asset-picker) you can specify the remote **Repository** when browsing for assets:
+
+   ![Content Fragment Editor - Select Asset from remote](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-reference-remote-select.png)
+
+1. You can then:
+
+   * select the assets you need, 
+   * **Search with keywords**. 
+
+1. After selecting the content, the **Repository** location can be seen in the information provided in the Content Reference field itself:
+
+   ![Content Fragment Editor - Select Asset from remote](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-reference-remote-details.png)
+
+##### Remote Assets - Limitations {#remote-assets-limitations}
 
 There are some limitations when referencing remote assets:
 
@@ -379,11 +422,28 @@ There are some limitations when referencing remote assets:
 >
 >See also [AEM GraphQL API for use with Content Fragments - Dynamic Media for OpenAPI asset support (Remote Assets)](/help/headless/graphql-api/content-fragments.md#dynamic-media-for-openapi-asset-support)
 
-#### Reference Pages {#reference-pages}
+#### Reference Images {#reference-images}
+
+In **Content Reference** fields you can:
+
+* reference image assets that already exist in your local repository
+
+* reference image assets that reside in a remote repository
+
+* use the Content Advisor to upload a new (local) asset, this avoids the need to use the Assets console to upload; you can either browse or drag and drop the new asset file directly
+
+>[!NOTE]
+>
+>To directly upload an image to the **Content Reference** field, it must:
+>
+>* have a **Root Path** defined (in the [Content Fragment Model](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#content-reference)). This specifies where the image will be stored.
+> * include **Image** in the list of accepted content types
+
+#### Reference Pages and Experience Fragments {#reference-pages-and-experience-fragments}
 
 To add references to AEM pages, Experience Fragments, or other such content types:
 
-1. Select **Add content path**.
+1. Select **Add entry**.
 
 1. Add the required path in the input field.
 
@@ -410,9 +470,11 @@ For example:
 
 ![Content Fragment Editor - Show References](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-show-references.png)
 
-<!-- CQDOC-23473 - feature is beta, activate when GA -->
-<!--
-## Cancel, and revert to, inheritance {#cancel-and-revert-to-inheritance}
+## MSM in the editor {#msm-in-the-editor}
+
+You can [reuse Content Fragments using MSM](/help/sites-cloud/administering/content-fragments/msm-for-content-fragments.md). Several features in the editor help with this.
+
+### Cancel, and revert to, inheritance {#cancel-and-revert-to-inheritance}
 
 Inheritance is the mechanism where content can be automatically pushed from one fragment to another. Inherited fields, and variations, can be the product of [Multi-Site Management](/help/sites-cloud/administering/content-fragments/msm-for-content-fragments.md).
 
@@ -427,7 +489,50 @@ For example:
 * Revert to inheritance (if inheritance is already canceled)
 
   ![Revert to inheritance icon](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-revert-to-inheritance.png)
--->
+
+>[!CAUTION] 
+>
+> For Composite fields inheritance can only be broken for top-level fields. 
+>
+>* Inheritance for an entire composite field can be broken.
+>* Breaking inheritance for individual fields within composite items is not supported.
+
+### Live Copy details and actions {#live-copy-details-and-actions}
+
+From the right hand information panel you can select the **Live Copy** tab to show details of any live copies the fragment is involved in.
+
+You can also trigger various actions for either the source or the live copy. See [reuse Content Fragments using MSM](/help/sites-cloud/administering/content-fragments/msm-for-content-fragments.md) for further details.
+
+![Information panel - Live Copy details](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-live-copy-details.png)
+
+## Edit a Composite field {#edit-a-composite-field}
+  
+When you open a fragment that contains a Composite field you see a panel-style rendering for the Composite field, not an inline form. 
+
+Use:
+
+* Remove and Reorder controls for multi-value Composites.
+* The **Create Composite** option to create a new instance for multi fields. 
+* The variation selector at the top level. Once a variation is chosen, the entire nested Composite tree reflects that variation. Items can differ in count and content between variations.
+
+![Content Fragments editor - Composite field](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-composite.png)
+
+Selecting the **Open Composite** (link) icon in the Composite item opens its fields in a dedicated editor area within the same browser session. 
+
+Use:
+
+* The breadcrumb icons in the top toolbar to navigate back to the fragment content.
+* The right panel to view information about the Composite field.
+
+  >[!NOTE]
+  >
+  >If you select other tabs from the right panel you return to the fragment content.
+
+![Content Fragments editor - edit Composite field](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-composite-edit.png)
+
+>[!NOTE]
+>
+>The original Touch UI Fragment Editor will block editing of Composite fields.
 
 ## View Workflows {#view-workflows}
 
@@ -489,8 +594,6 @@ In the properties tab (right panel) you can also edit:
 * **Description**
 * **Tags**: using the drop-down list, or the selection dialog
 
-  <!-- CQDOC-23473 - new screenshot? -->
-
   ![Content Fragment Editor - Manage Tags](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-edit-tags.png) 
 
 ### Open the Content Fragment Model {#open-content-fragment-model}
@@ -503,7 +606,7 @@ For example:
 
 ## Version History {#version-history}
 
-Each Content Fragment has a history as new versions are created over time. New versions are created for various reasons; including:
+Each Content Fragment has a history as new versions are created over time. New versions are created:
 
 * when you publish your fragment
 * when you manually create a new version
@@ -513,8 +616,6 @@ In the **Version history** tab of the editor you can view the history, together 
 ### View the Version History {#view-version-history}
 
 When you select the **Version history** tab of the right panel, details of the current, and previous, versions are shown. Select a specific version to show the details.
-
-<!-- CQDOC-23473 - new screenshot? -->
 
 ![Content Fragment Editor - Version History Overview](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-version-history-overview.png)
 
@@ -536,8 +637,6 @@ To compare a previous version to the current:
 
 1. Select **Compare**. 
 
-<!-- CQDOC-23473 - new screenshot? -->
-
 ![Content Fragment Editor - Version History Compare](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-version-history-compare.png)
 
 This opens up a view that displays differences between the current version of the content, and the selected previous version of the content fragment. From the **Variations with changes** drop-down, you can select to see differences from the Main content and/or content from a Variation. 
@@ -549,13 +648,9 @@ Differences are indicated by color:
 
 You can also select to **Revert** to the older version, or **Close** the dialog.
 
-<!-- CQDOC-23473 - new screenshot? -->
-
 ![Content Fragment Editor - Version History Compare Versions](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-version-history-compare-versions.png)
 
 ### Revert to a Version {#revert-version}
-
-<!-- CQDOC-23473 - new screenshot? -->
 
 You can revert to any version. 
 
@@ -577,8 +672,6 @@ In the **Language properties** tab details of any related language copies are sh
 
 For example:
 
-<!-- CQDOC-23473 - new screenshot? -->
-
 ![Content Fragment Editor - open Language Copy](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-open-language-copies.png)
 
 >[!NOTE]
@@ -597,9 +690,8 @@ To enable you to collaborate in-product and in-context, the **Comments** tab in 
 * Format your comments; basic formatting is available
 * Perform a text search through existing comments
 * Edit an existing comment
+* Copy the body text
 * Delete comments
-
-<!-- CQDOC-23473 - new screenshot? -->
 
 ![Content Fragment Editor - Comments tab](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-comments.png)
 

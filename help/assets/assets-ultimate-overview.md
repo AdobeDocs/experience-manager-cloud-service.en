@@ -5,6 +5,14 @@ feature: Asset Management
 role: User, Admin
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 exl-id: 3ae96cd2-e0ac-43a5-a0bf-bebb1a028b10
+product_v2:
+  - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 ---
 # [!DNL Assets] as a Cloud Service Ultimate {#assets-ultimate-user-types-privileges}
 
@@ -52,7 +60,6 @@ Assets as a Cloud Service Ultimate includes the following key capabilities:
 
 The operations that you can perform within Assets as a Cloud Service depends on your user type. See [Available user types](#available-user-types) for more information.
 
-
 ## What are available user types and privileges? {#available-user-types}
 
 Assets as a Cloud Service offers four user types. Each user type provides a different set of privileges. The user types include:
@@ -90,6 +97,7 @@ The following table summarizes the available AEM Assets user types, the privileg
 | Access brand approved assets on the Content Hub portal |&#10003; | &#10003;|   &#10003;  |&#10003;|
 | Create and edit assets using built-in Adobe Express and Firefly    | &minus; |  &#10003; | &#10003;   |&#10003;|
 | Integration of assets within your organization with Adobe and non-Adobe applications     |  &minus; |   &#10003; |     &#10003;   | &#10003;|
+| Access AEM Content Advisor | &minus; | &#10003; | &#10003; | &#10003;|
 | Access all AEM Assets capabilities, such as, managing assets, metadata and the overall governance and automation        | &minus; | &minus; |    &#10003;   |&#10003;|
 | Manage permissions on content in AEM Assets author environment        | &minus; | &minus; |    &minus;   |&#10003;|
 | **User needs to be in these product profiles (Admin Console)**|||||
