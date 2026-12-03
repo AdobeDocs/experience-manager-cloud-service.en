@@ -130,22 +130,38 @@ The location bar shows you the address of the page you are editing. Select to en
 >
 >Any page that you want to edit with the Universal Editor must be [instrumented to support he Universal Editor](/help/implementing/universal-editor/getting-started.md).
 
-#### Undo and Redo {#undo-redo}
+#### Accessing Page Properties {#page-properties}
 
-Select the Undo or Redo buttons to undo or redo the last edit in the editor. Please see the document [Authoring Content with the Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md#undo-redo) for more information.
+The **Page Properties** button allows quick access to the [AEM Page Properties window](/help/sites-cloud/authoring/sites-console/page-properties.md) for the page currently being edited.
 
-![Undo icon](assets/undo.png)
-![Redo icon](assets/redo.png)
+![Page properties icon](assets/page-properties-icon.png)
 
->[!TIP]
+Tap or click the **Page Properties** icon in the Universal Editor toolbar to open the page properties for the page in a new browser tab.
+
+>[!NOTE]
 >
->Use the hot key `Command-Z` or `Shift-Command-Z` to undo or redo, respectively.
+>* The **AEM Page Properties** button only works for pages, not Content Fragments.
+>* The button is shown only when the remote page has a [connection with protocol](/help/implementing/universal-editor/component-definition.md#plugins) `aem` or `xwalk` and a unique page path can be resolved from the current editable.
 
-#### Local Developer Login {#local-developer-login}
+#### Open in Site Admin {#sites-console}
 
-Select the local developer login icon if you need to easily authenticate to your local AEM SDK [when developing locally.](/help/implementing/universal-editor/local-dev.md)
+The **Open in Site Admin** button allows quick access to the [Sites Console of AEM](/help/sites-cloud/authoring/sites-console/introduction.md) (or the [Experience Fragments console](/help/sites-cloud/authoring/fragments/experience-fragments.md) for `/content/experience-fragments` paths) to show you where the page you are currently editing exists in your content structure. This allows you to navigate the site tree or perform page-level actions in the console.
 
-![Local developer login button](assets/local-developer-login.png)
+![Open in site admin icon](assets/open-in-site-admin-icon.png)
+
+Tap or click the icon to open the Sites Console in a new browser tab, navigated to the page currently in the editor.
+
+The button is hidden for DAM paths (`/content/dam`) and when no unique AEM page can be determined from the current editables.
+
+#### Local Developer Login {#local-login}
+
+The Local Developer Login icon is useful for developers who are developing locally, enabling a convenient way to authenticate to a local AEM SDK for testing purposes.
+
+![Developer login icon](assets/local-developer-login.png)
+
+Tap or click the Local Developer Logon icon in the Universal Editor toolbar to provide your local login credentials to sign into your local AEM SDK.
+
+![Developer login](assets/developer-login.png)
 
 #### Responsive Mode {#emulator}
 
@@ -187,7 +203,7 @@ Select the open page icon to open the page you are currently editing in its own 
 
 >[!TIP]
 >
->The preview URL for your app [can be customized](/help/implementing/universal-editor/customizing.md#custom-preview-urls).
+>The preview URL for your app [can be customized.](/help/implementing/universal-editor/customizing.md#custom-preview-urls)
 
 >[!NOTE]
 >
@@ -215,9 +231,13 @@ Additional, standard options are accessible using the ellipsis button.
 
 For example, the ability to unpublish a page (i.e. reverse the action of the [**Publish** button](#publish)) is accessible via the ellipsis button.
 
+#### Editing Buttons {#editing-buttons}
+
+Additional buttons are available for authoring your content including undo and redo, access to your page properties, inheritance, etc. Please see the document [Authoring Content with the Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md) for more information.
+
 #### Additional Buttons {#additional-toolbar-buttons}
 
-The Universal Editor offers a customizable and extensible authoring experience. If you see additional buttons in the toolbar, your Universal Editor has been extended.
+The Universal Editor offers a customizable and extensible authoring experience. You may see additional buttons in the toolbar, your Universal Editor has been extended.
 
 * For details on how an individual extension works, [please see the Universal Editor authoring documentation.](/help/sites-cloud/authoring/universal-editor/authoring.md#toolbar-options)
 * For details on extension possibilities, please see the [Extending the Universal Editor.](/help/implementing/universal-editor/extending.md)
