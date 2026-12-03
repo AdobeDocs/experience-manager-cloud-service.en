@@ -303,7 +303,7 @@ Depending on the needs of your workflow, you may want to edit the Content Fragme
 >
 >Use the hot key `e` to open a selected Content Fragment in the Content Fragment editor.
 
-#### Editing Buttons {#editing-buttons}
+#### Editing Buttons {#editing-buttons-panel}
 
 The properties panel offers access to additional options to author your content including adding new components, copying components, and deleting components.
 
