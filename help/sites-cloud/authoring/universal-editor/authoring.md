@@ -545,13 +545,12 @@ The **Inheritance installed** icon in the Universal Editor toolbar shows that in
 
 ![Inheritance installed icon](assets/inheritance-installed-icon.png)
 
-Tap or click the icon to explicitly break inheritance for the selected component. 
+Tap or click the icon to explicitly break inheritance for the selected component. Inheritance is automatically broken if you edit the component directly, without clicking the **Inheritance installed** icon.
 
-![Inheritance broken icon](assets/inheritance-broken-manual.png)
+The **Inheritance broken** icon reflects if the inheritance was broken for the component itself or the component and all of its subcomponents.
 
-Inheritance is automatically broken if you edit the component directly, without clicking the **Inheritance installed** icon.
-
-![Inheritance implicitly broken icon](assets/inheritance-broken-implicit.png)
+![Inheritance broken shallow](assets/inheritance-broken-shallow.png)
+![Inheritance broken deep](assets/inheritance-broken-deep.png)
 
 Tap or click the **Inheritance broken** icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
 
