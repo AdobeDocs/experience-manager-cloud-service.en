@@ -31,12 +31,13 @@ These are the release notes for the 3 December 2026 release of the Universal Edi
 
 ## What's New {#what-is-new}
 
+* The Universal Editor Service now supports Multi Site Management (MSM) lock and unlock for pages and Content Fragments, at component and field level.
+  * Details now report lock status and implicit lock changes from add, move, remove and patch can be undone.
 * Content fragment validation now supports uniqueness checks.
-* The properties renderer now supports editable grid lists behind the `ftSites57398` feature flag, which is disabled by default.
+* The properties renderer now supports editable grid lists behind a feature flag, which is disabled by default.
 
 ## Other Improvements {#other-improvements}
 
 * Remote assets returned as plain delivery URLs now display correctly in the properties rail.
 * A neutral notification now appears when content changes break MSM inheritance for a component.
-* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms & Documents instead of an invalid page in the Sites console.
-* The extensible modal now correctly throttles resize events.
+* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms &amp; Documents instead of an invalid page in the Sites console.

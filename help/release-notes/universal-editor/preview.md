@@ -34,7 +34,12 @@ These **preview** release notes are provided as a convenience so you know what c
 
 ## Upcoming Features {#upcoming-features}
 
-
+* Select fields can now load their options from a remote data source.
+  * They show a loading state while options load and a load error no longer clears the stored value.
 
 ## Upcoming Changes {#upcoming-improvements}
 
+* Three issues in the properties panel rich text editor are fixed.
+  * Nested spans keep their styles, such as font family and size, instead of being flattened.
+  * Colored links keep their color.
+  * Plain-text paste now turns blank lines into paragraphs and single line breaks into line breaks.
