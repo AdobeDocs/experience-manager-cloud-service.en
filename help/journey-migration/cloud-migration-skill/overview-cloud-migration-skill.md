@@ -29,6 +29,10 @@ The solution consists of two components:
 | **Migration Skill** | Orchestrates the migration workflow, it sources Best Practices Analyzer (BPA) findings, identifies affected files in your project, and applies code transformations pattern by pattern. Works with a local BPA CSV export or with the AEM MCP Server (recommended). |
 | **AEM MCP Server** | Connects your IDE agent to Cloud Acceleration Manager (CAM), enabling it to fetch BPA findings directly without a CSV export. Recommended over a local CSV for the most up-to-date findings. |
 
+>[!IMPORTANT]
+>
+>The domain-specific **Cloud Migration MCP** server is deprecated. Its capabilities are now part of the [AEM MCP Server](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#aem-mcp-server), and new features and fixes are shipped only to the AEM MCP Server. See [Moving from the Deprecated Cloud Migration MCP](/help/journey-migration/cloud-migration-skill/using-cloud-migration-mcp.md#migrate-from-cloud-migration-mcp).
+
 ## Prerequisites {#prerequisites}
 
 - An AEM project (Maven or Gradle) open in your IDE
@@ -115,7 +119,7 @@ The skill delegates all code transformation steps to the companion `code-assessm
    **CAM via MCP:**
 
    ```
-   Fix replictaion findings from project <projectname>/<projectId>.
+   Fix replication findings from project <projectname>/<projectId>.
    ```
 
    **Manual (no BPA):**
@@ -175,14 +179,17 @@ For full pattern reference and session management guidance, see [Using the Cloud
 
 AEM Cloud Migration capabilities are available through the [AEM MCP Server](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#aem-mcp-server), a [Model Context Protocol](https://modelcontextprotocol.io) server that connects your IDE agent to Cloud Acceleration Manager. When configured, the migration skill can fetch BPA findings directly from your CAM project without requiring a CSV download.
 
+These capabilities replace the deprecated Cloud Migration MCP server (`https://mcp.adobeaemcloud.com/adobe/mcp/cloud-migration`). New features and fixes are shipped only to the AEM MCP Server.
+
 ### What the MCP Provides {#mcp-tools}
 
-| Tool | Description |
-|------|-------------|
-| `fetch-cam-bpa-findings-by-pattern` | Returns BPA findings for a specific code migration pattern from the latest BPA report in a CAM project. |
-| `fetch-cam-bpa-findings-by-importance` | Returns all BPA findings at a given severity (`CRITICAL`, `MAJOR`, `ADVISORY`, `INFO`), sorted by count. Useful for prioritizing which patterns to work on first. |
+| Operation | Description |
+|-----------|-------------|
+| `list-cam-projects` | Returns the CAM projects of your Adobe organization, so you can confirm which project the agent uses. |
+| `list-bpa-findings-by-pattern` | Returns BPA findings for a specific code migration pattern from the latest BPA report in a CAM project. |
+| `list-bpa-findings-by-severity` | Returns all BPA findings at a given severity (`CRITICAL`, `MAJOR`, `ADVISORY`, `INFO`), sorted by count. Useful for prioritizing which patterns to work on first. |
 
-These tools are invoked automatically by the migration skill; you do not call them directly.
+These operations are invoked automatically by the migration skill; you do not call them directly.
 
 ### Getting Started {#getting-started-mcp}
 
@@ -190,7 +197,7 @@ These tools are invoked automatically by the migration skill; you do not call th
 2. When prompted, sign in with your Adobe ID to authenticate against Cloud Acceleration Manager.
 3. The migration skill can now fetch BPA findings directly from your CAM projects.
 
-For detailed setup and troubleshooting, see [Using AEM MCP Server Cloud Migration Capabilities](/help/journey-migration/cloud-migration-skill/using-cloud-migration-mcp.md).
+If your IDE is still configured with the deprecated Cloud Migration MCP server, replace its URL with the AEM MCP Server URL. For detailed setup, moving from the deprecated server, and troubleshooting, see [Using AEM MCP Server Cloud Migration Capabilities](/help/journey-migration/cloud-migration-skill/using-cloud-migration-mcp.md).
 
 ## How They Fit Into the Migration Journey {#migration-journey}
 
