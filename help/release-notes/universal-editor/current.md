@@ -31,7 +31,7 @@ These are the release notes for the 3 December 2026 release of the Universal Edi
 
 ## What's New {#what-is-new}
 
-* The Universal Editor Service now supports Multi Site Management (MSM) lock and unlock for pages and Content Fragments, at component and field level.
+* The Universal Editor Service now supports [Multi Site Management (MSM) lock and unlock](/help/sites-cloud/authoring/universal-editor/authoring.md#inheritance) for pages and Content Fragments at the component and field level.
   * Details now report lock status and implicit lock changes from add, move, remove and patch can be undone.
 * Content fragment validation now supports uniqueness checks.
 * The properties renderer now supports editable grid lists behind a feature flag, which is disabled by default.
