@@ -476,7 +476,7 @@ When you are finished editing content, you often want to navigate it to see how 
 
 In preview mode, tapping or clicking on content reacts as it would to a reader of the content. If you want to select the content for editing, toggle out of [preview mode.](/help/sites-cloud/authoring/universal-editor/navigation.md#preview-mode)
 
-## Toolbar Editing Options {toolbar-features}
+## Toolbar Editing Options {#toolbar-features}
 
 The toolbar gives you quick access to commonly used edit actions for the selected component or at the page level.
 
