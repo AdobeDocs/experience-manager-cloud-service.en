@@ -20,7 +20,7 @@ role_v2:
 
 # Universal Editor Preview Release Notes {#preview}
 
-These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 3 December 2026.
+These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 10 December 2026.
 
 These **preview** release notes are provided as a convenience so you know what changes to the Universal Editor are upcoming and you can test them by [switching to your preview version.](/help/sites-cloud/authoring/universal-editor/navigation.md#user-properties)
 
@@ -34,12 +34,12 @@ These **preview** release notes are provided as a convenience so you know what c
 
 ## Upcoming Features {#upcoming-features}
 
-* Content fragment validation now supports uniqueness checks.
-* The properties renderer now supports editable grid lists behind the `ftSites57398` feature flag, which is disabled by default.
+* Select fields can now load their options from a remote data source.
+  * They show a loading state while options load and a load error no longer clears the stored value.
 
 ## Upcoming Changes {#upcoming-improvements}
 
-* Remote assets returned as plain delivery URLs now display correctly in the properties rail.
-* A neutral notification now appears when content changes break MSM inheritance for a component.
-* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms & Documents instead of an invalid page in the Sites console.
-* The extensible modal now correctly throttles resize events.
+* Three issues in the properties panel rich text editor are fixed.
+  * Nested spans keep their styles, such as font family and size, instead of being flattened.
+  * Colored links keep their color.
+  * Plain-text paste now turns blank lines into paragraphs and single line breaks into line breaks.
