@@ -125,6 +125,10 @@ Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select t
 
 You must have a valid AEM Dynamic Media license to view the Dynamic Media tab.
 
+>[!NOTE]
+>
+>The Dynamic Media tab is also available when you select a **delivery** repository, but it displays only Dynamic Media with OpenAPI renditions. Dynamic Media Scene7 renditions are available only for **author** repositories.
+
 ![View Dynamic Media renditions](assets/content-advisor-dm-renditions.png)
 
 Click the ![preview icon](assets/do-not-localize/preview-icon.svg) icon to preview the rendition or click the rendition name and click **[!UICONTROL Select]** to make the rendition available in your host application.
