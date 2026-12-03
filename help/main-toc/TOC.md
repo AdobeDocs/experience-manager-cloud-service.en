@@ -1285,6 +1285,7 @@ user-guide-title: AEM as a Cloud Service
       + [Overview](/help/ai-in-aem/agents/content-advisor/overview.md)
       + [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md)
       + [Content Optimization Agent](/help/ai-in-aem/agents/content-advisor/content-optimization.md)
+  <!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
   + AI Assistant {#ai-assistant}
     + [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
   + Forms Experience Builder {#forms-experience-builder}

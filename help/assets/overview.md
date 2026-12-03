@@ -1080,7 +1080,11 @@ For information on how to access the Assets View and some of the simplifications
 
 ## AI Assistant in [!DNL AEM]
 
+<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
+
 The **AI Assistant in [!DNL AEM]** becomes available to all users within an organization once that organization has [completed the pre-requisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access) for access. Adobe Experience Manager ([!DNL AEM]) is Adobe's enterprise content and digital asset management platform, and the **AI Assistant** is a generative, conversational feature embedded within it. Access is gated behind these prerequisites, ensuring that only properly provisioned and configured organizations enable the assistant for their teams.
+
+<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
 
 Once enabled, the AI Assistant provides users with a guided, question-and-answer experience directly inside [!DNL AEM]. This lets teams surface product knowledge, locate relevant capabilities, and get contextual help without leaving their workflow — reducing the time spent searching documentation and increasing productivity for content and asset teams. For complete setup requirements, eligibility details, and usage guidance, see [AI Assistant in [!DNL AEM]](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
 
