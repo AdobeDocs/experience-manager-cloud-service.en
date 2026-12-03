@@ -25,7 +25,6 @@ Learn about the different options to extend the capabilities of Universal Editor
 
 As an Adobe Experience Cloud service, the Universal Editor's UI can be extended using the App Builder and Experience Manager. Adobe offers many ready-made extensions available through the [Extension Manager](https://experience.adobe.com/aem/extension-manager) that you can use for your project.
 
-* **[Generate Variations](/help/generative-ai/generate-variations-integrated-editor.md)**: Use generative artificial intelligence (AI) to create variations for your content directly in the properties panel.
 * **[AEM Product Picker for Universal Editor](https://developer.adobe.com/uix/docs/extension-manager/extension-developed-by-adobe/ue-product-picker/)**: Integrate Adobe Commerce data by selecting or removing product data from the editor.
 * **[Universal Editor Content Drafts](https://developer.adobe.com/uix/docs/extension-manager/extension-developed-by-adobe/universal-editor-content-drafts/)**: Create, edit, and manage multiple drafts of content.
 * **[Configurable Asset Picker](https://developer.adobe.com/uix/docs/extension-manager/extension-developed-by-adobe/configurable-asset-picker/)**: Enable asset selection from repositories other than the one used by the edited page.

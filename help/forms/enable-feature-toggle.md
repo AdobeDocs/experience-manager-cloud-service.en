@@ -63,7 +63,7 @@ Follow these steps to enable feature toggles in your AEM SDK instance:
 
 >[!NOTE] 
 >
-> You can find the feature toggle id in the document specific to the early adopter features.    
+> Find the applicable feature-toggle ID in the feature's documentation. If the ID is not provided, contact Adobe Support to confirm whether a toggle is required and obtain the applicable ID. These Configuration Manager steps apply to the local AEM SDK, not to hosted cloud environments.
 
 
 ### Disable Feature Toggle

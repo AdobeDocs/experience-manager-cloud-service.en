@@ -34,7 +34,6 @@ The Brand Experience Agent accelerates the modernization and evolution of digita
 
 The Brand Experience Agent delivers its outcomes through the following agents, each specializing in a specific set of jobs:
 
-* [Experience Modernization Agent](#experience-modernization) - Migrates websites to cloud-ready formats
 * [Experience Production Agent](#experience-production) - Reduces time-to-market with content updates, content creation, Figma to Visual Content Fragment imports, form creation, and communications
 * [Development Agent](#development) - Provides AI-assisted troubleshooting and build automation
 
@@ -45,16 +44,6 @@ Through these agents, the Brand Experience Agent absorbs the heavy operational w
 >AI-generated responses may be inaccurate or misleading. Be sure you double-check suggested fixes and responses. 
 >
 >See also [Adobe Experience Cloud Generative AI User Guidelines](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html)
-
-## Experience Modernization Agent {#experience-modernization}
-
-[The Experience Modernization Agent](/help/ai-in-aem/agents/brand-experience/modernization/overview.md) unlocks the full value of Edge Delivery Services (including AEM authoring) by making website migrations and ongoing evolution fast and frictionless.
-
-### Experience Modernization Job {#modernization-job}
-
-Experience Modernization removes the friction from large-scale site migrations by automatically modernizing existing experiences, helping teams transition faster while maintaining continuity, quality, and trust.
-
-Migrations can be driven from a live source website, from Figma designs, or a combination of both. The agent supports [redesign migrations that map source content into Figma-derived blocks](/help/ai-in-aem/agents/brand-experience/modernization/restyling.md#during-migration) and [generating new pages directly from Figma frames.](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
 
 ## Experience Production Agent {#experience-production}
 

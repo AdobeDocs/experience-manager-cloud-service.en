@@ -36,7 +36,7 @@ Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as 
 
 From agents to skills, for more information see:
 
-* [Adobe Experience Manager skills in Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview)
+* [Adobe Experience Manager skills in Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows)
 
 * [Agentic Capabilities in AEM](/help/ai-in-aem/agentic-capabilities/overview.md)
 
