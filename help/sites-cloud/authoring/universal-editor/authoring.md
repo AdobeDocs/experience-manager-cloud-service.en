@@ -476,9 +476,9 @@ When you are finished editing content, you often want to navigate it to see how 
 
 In preview mode, tapping or clicking on content reacts as it would to a reader of the content. If you want to select the content for editing, toggle out of [preview mode.](/help/sites-cloud/authoring/universal-editor/navigation.md#preview-mode)
 
-## Toolbar Features {toolbar-features}
+## Toolbar Editing Options {toolbar-features}
 
-The toolbar gives you quick access to commonly used actions for the selected component or at the page level.
+The toolbar gives you quick access to commonly used edit actions for the selected component or at the page level.
 
 ### Undo and Redo {#undo-redo}
 
@@ -529,7 +529,7 @@ Tap or click the **Workflows** icon in the Universal Editor toolbar to open the 
 1. In the **Content to include in workflow** list, use the checkboxes to define which content to include in the workflow.
 1. Tap or click **Start Workflow** to start the workflow or **Close** to abort.
 
-## Optional Toolbar Features {#toolbar-options}
+## Optional Toolbar Options {#toolbar-options}
 
 Additional features are shown in the toolbar depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
 
@@ -561,7 +561,25 @@ Tap or click the **Inheritance broken** icon to reinstate inheritance for the se
 
 ## Optional Properties Panel Features {#properties-panel-options}
 
-Additional features are available as extensions to the Universal Editor to help you further manage your page content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
+Additional features are shown in the properties panel depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
+
+### Multi Site Management Overview {#msm-overview}
+
+If the page you are editing is based on a blueprint, the **Multi Site Management** mode is available.
+
+![Multi Site Management Overview icon](assets/multi-site-management-overview.png)
+
+**Multi Site Management Mode** provides and overview of the state of inheritance on the page including how many components have had their inheritance broken or deleted with an option to restore inheritance for those. You will need to reload the page to refresh the content in order to show the restored inherited content.
+
+![Multi Site Management Overview example](assets/multi-site-management-overview-detail.png)
+
+>[!NOTE]
+>
+>The **Multi Site Management Overview** option only display when the page is based on a blueprint.
+
+>[!TIP]
+>
+>See the document [Content Inheritance in the Universal Editor](/help/sites-cloud/authoring/universal-editor/inheritance.md) for details about inheritance, MSM, and language copies.
 
 ## Additional Resources {#additional-resources}
 

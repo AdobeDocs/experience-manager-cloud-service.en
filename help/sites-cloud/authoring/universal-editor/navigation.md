@@ -267,10 +267,6 @@ In properties mode, the panel shows the properties of the component currently se
 
 ![Properties mode](assets/properties-mode.png)
 
-Depending on the type of component you select, details can be displayed and modified in the properties panel.
-
-![Component details](assets/component-details.png)
-
 Not all components have details that can be shown and/or edited.
 
 >[!TIP]
@@ -307,56 +303,11 @@ Depending on the needs of your workflow, you may want to edit the Content Fragme
 >
 >Use the hot key `e` to open a selected Content Fragment in the Content Fragment editor.
 
-##### Add {#add}
+#### Editing Buttons {#editing-buttons}
 
-If you select a container component either in the content tree or in the editor, the add option appears on the properties panel.
+The properties panel offers access to additional options to author your content including adding new components, copying components, and deleting components.
 
-![Add icon](assets/ue-add-component-icon.png)
-
-Tapping or clicking the add button opens a drop-down menu of components that are available to [add to the selected container](/help/sites-cloud/authoring/universal-editor/authoring.md#adding-components).
-
-![Add context menu](assets/add-context-menu.png)
-
->[!TIP]
->
->Use the hot key `a` to add a component to a selected container component.
-
-##### Duplicate {#duplicate}
-
-If you select a component within a container component either in the content tree or in the editor, the duplicate option appears on the properties panel.
-
-![Duplicate icon](assets/duplicate.png)
-
-Tapping or clicking the duplicate button [duplicates the selected component](/help/sites-cloud/authoring/universal-editor/authoring.md#duplicating-components).
-
->[!TIP]
->
->Use the hot key `Command+d` to delete a selected component from a container.
-
-##### Delete {#delete}
-
-If you select a component within a container component either in the content tree or in the editor, the delete option appears on the properties panel.
-
-![Delete icon](assets/ue-delete-component-icon.png)
-
-Tapping or clicking the delete button [deletes the component](/help/sites-cloud/authoring/universal-editor/authoring.md#deleting-components).
-
->[!TIP]
->
->Use the hot key `Shift+Backspace` to delete a selected component from a container.
-
-##### Copy and Paste {#copy-paste}
-
-You can copy and paste components that are within [containers.](/help/implementing/universal-editor/field-types.md#container)
-
-![Copy icon](assets/copy.png)
-![Paste icon](assets/paste.png)
-
->[!TIP]
->
->Use the hot key `Command-C` or `Command-V` to copy or paste, respectively.
-
-Please see the document [Authoring Content with the Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md#copy-paste) for more information.
+Please see the document [Authoring Content with the Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md) for details.
 
 #### Additional Buttons {#additional-properties-panel-buttons}
 
