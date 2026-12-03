@@ -140,6 +140,7 @@ To reprocess existing assets, select **[!UICONTROL Reprocess]** option, and then
 
 >[!MORELIKETHIS]
 >
+>* [Developing with Content Automation by Firefly Services](/help/assets/developing-with-content-automation-by-firefly-services.md).
 >* [Configure and use asset microservices via processing profiles](/help/assets/asset-microservices-configure-and-use.md).
 >* [Integrate [!DNL Experience Manager] with [!DNL Creative Cloud]](/help/assets/aem-cc-integration-best-practices.md).
 >* [Asset ingestion and processing with asset microservices: An overview](/help/assets/asset-microservices-overview.md).
