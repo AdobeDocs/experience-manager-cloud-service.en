@@ -169,6 +169,10 @@ You can view its details in the [properties panel.](/help/sites-cloud/authoring/
 
 Changes are saved to your content automatically.
 
+>[!TIP]
+>
+>If configured, you can [use Coworker to help you find and replace an image in a selected component.](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
+
 ### Editing Content Fragments {#edit-content-fragment}
 
 If you select a [Content Fragment](/help/sites-cloud/administering/content-fragments/overview.md), you can edit its details in the [properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
