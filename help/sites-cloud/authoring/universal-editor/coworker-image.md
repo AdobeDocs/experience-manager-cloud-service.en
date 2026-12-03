@@ -16,7 +16,7 @@ Use Coworker to find and replace images or request a different rendition of an i
 1. Open a page in the Universal Editor.
 1. Select the image component you want to update.
 1. Open the Coworker side panel.
-       ![Screenshot of an image component selected in the Universal Editor](/help/assets/assets/coworker-image-update-01.png)
+       ![Screenshot of an image component selected in the Universal Editor](assets/coworker-image-update-01.png)
 
 1. Ask Coworker to find suitable images. For example:
 
@@ -28,7 +28,7 @@ Use Coworker to find and replace images or request a different rendition of an i
 
    For more information, see [Content Discovery Agentic Capabilities.](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md)
 
-      ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
+      ![Screenshot of the Coworker side panel in the Universal Editor](assets/coworker-image-update-02.png)
 
       >[!NOTE]
       >
@@ -38,7 +38,7 @@ Use Coworker to find and replace images or request a different rendition of an i
 
    `Replace the selected image with this approved asset using its delivery URL`
 
-   ![Screenshot of Coworker finding and selecting an AEM Assets image](/help/assets/assets/coworker-image-update-03.png)
+   ![Screenshot of Coworker finding and selecting an AEM Assets image](assets/coworker-image-update-03.png)
 
    Alternatively, select the folder icon to browse assets in AEM Assets and choose an image. The selected asset's URL is added to the image field.
 
@@ -50,11 +50,11 @@ Use Coworker to find and replace images or request a different rendition of an i
 
 1. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
 
-   ![Screenshot of the updateContent permission prompt](/help/assets/assets/coworker-image-update-04.png)
+   ![Screenshot of the updateContent permission prompt](assets/coworker-image-update-04.png)
 
 1. Confirm that the new image appears in the selected component in the Universal Editor.
 
-   ![Screenshot of the updated image in the Universal Editor](/help/assets/assets/coworker-image-update-05.png)
+   ![Screenshot of the updated image in the Universal Editor](assets/coworker-image-update-05.png)
 
 1. Select Publish in the Universal Editor to publish the updated page.
 
