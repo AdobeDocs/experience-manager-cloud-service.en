@@ -36,7 +36,7 @@ Content Advisor helps you discover relevant content using intelligent, context-a
 
 >[!IMPORTANT]
 > 
->Ensure that you select an **author** repository from the **Repository** drop-down list. A **delivery** repository does not display Content Advisor features. 
+>Ensure that you select an **author** repository from the **Repository** drop-down list. A **delivery** repository does not display all Content Advisor features. 
 >
 > In addition, the **delivery** repository does not have content organized in folders and collections. The content is displayed at the root level in a flat structure.
 
