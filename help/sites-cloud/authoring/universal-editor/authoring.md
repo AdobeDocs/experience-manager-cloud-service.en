@@ -533,7 +533,7 @@ Tap or click the **Workflows** icon in the Universal Editor toolbar to open the 
 
 Additional features are shown in the toolbar depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
 
-### Inheritance {#inheritance-extension}
+### Inheritance {#inheritance}
 
 Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
 
@@ -557,6 +557,10 @@ Tap or click the **Inheritance broken** icon to reinstate inheritance for the se
 >[!NOTE]
 >
 >The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
+
+>[!TIP]
+>
+>[Use the Multi Site Management Overview in the properties panel](#msm-overview) for an overview of the inheritance status of components on the entire page.
 
 ## Optional Properties Panel Features {#properties-panel-options}
 
