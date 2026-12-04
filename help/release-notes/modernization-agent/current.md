@@ -23,7 +23,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 >[!TIP]
 >
->The console also summarizes the highlights of the latest release in a **What's new** notice at the top of the page. To learn what the agent does and how to start, see the [Experience Modernization Agent overview.](/help/ai-in-aem/agents/brand-experience/modernization/overview.md)
+>The console also summarizes the highlights of the latest release in a **What's new** notice at the top of the page. To learn what the agent does and how to start, see the [Experience Modernization Agent overview.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/overview.md)
 
 >[!TIP]
 >
@@ -33,14 +33,14 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-11-02-what-is-new}
 
-* **Guided review of your migration plan:** When planning finishes, the agent offers to **Review scoping results**. It first fixes clear issues itself, such as moving outliers, merging look-alike block variants, and correcting names, and tells you what it changed. It then walks you through the remaining decisions one at a time. Choose **Autopilot** at the start, or **Finish for me** on any step, to let it complete the review alone. Items it is still unsure about are left unchanged and flagged in its report. See [Review the catalog.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#review-catalog)
-* **Page limits for Auto mode migrations:** Before you start an Auto mode migration, the page shows how many pages each migration can include for your account. If your account allows it, you can choose how many pages a full-site migration includes. See [Auto mode limits.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#auto-mode-limits)
+* **Guided review of your migration plan:** When planning finishes, the agent offers to **Review scoping results**. It first fixes clear issues itself, such as moving outliers, merging look-alike block variants, and correcting names, and tells you what it changed. It then walks you through the remaining decisions one at a time. Choose **Autopilot** at the start, or **Finish for me** on any step, to let it complete the review alone. Items it is still unsure about are left unchanged and flagged in its report. See [Review the catalog.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#review-catalog)
+* **Page limits for Auto mode migrations:** Before you start an Auto mode migration, the page shows how many pages each migration can include for your account. If your account allows it, you can choose how many pages a full-site migration includes. See [Auto mode limits.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#auto-mode-limits)
 
 ### Other Improvements {#release-2026-11-02-other-improvements}
 
 * Chat, Home, and Settings now fit phone and tablet screens.
 * The chat input has been updated and keeps its existing features.
-* A **Demo site** button in the header now explains, before you start working, that work in the demo site isn't saved. See [Demo mode.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#demo-mode)
+* A **Demo site** button in the header now explains, before you start working, that work in the demo site isn't saved. See [Demo mode.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#demo-mode)
 * Planning progress now shows the current step.
 * Site discovery is more reliable.
 * Prompt hints no longer flag suggested prompts that you send unchanged or only extend. Rewording a suggestion triggers the usual checks.
@@ -55,9 +55,9 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-10-28-what-is-new}
 
-* **Plan your migration:** Planning is available to all console users, with a new start screen, live discovery progress, and controls to stop and resume without starting over. See [Site catalog.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md)
-* **Live page import status:** Track each page's import progress, open its preview from your migration plan, and generate code for only the blocks you select. See [Bulk import.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#bulk-import)
-* **Prompt hints and prompt recall:** The console can suggest a clearer prompt before you send it, and you decide whether to use the hint. In an empty prompt input, use the up and down arrow keys to recall previous prompts. See [Prompt input.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#prompt-input)
+* **Plan your migration:** Planning is available to all console users, with a new start screen, live discovery progress, and controls to stop and resume without starting over. See [Site catalog.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md)
+* **Live page import status:** Track each page's import progress, open its preview from your migration plan, and generate code for only the blocks you select. See [Bulk import.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#bulk-import)
+* **Prompt hints and prompt recall:** The console can suggest a clearer prompt before you send it, and you decide whether to use the hint. In an empty prompt input, use the up and down arrow keys to recall previous prompts. See [Prompt input.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#prompt-input)
 
 ### Other Improvements {#release-2026-10-28-other-improvements}
 
@@ -65,14 +65,14 @@ This page lists the user-facing changes in each release of the Experience Modern
 * Page imports are more reliable and no longer save an access-error screen as the content of a page.
 * Sites that send large response headers now load in the preview.
 * Browser actions that stop responding now time out after ten minutes, so the agent can continue.
-* When you [request support,](/help/ai-in-aem/agents/brand-experience/modernization/console.md#request-support) you can include selected excerpts of the conversation.
+* When you [request support,](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#request-support) you can include selected excerpts of the conversation.
 
 ## 2026.10.23 Release {#release-2026-10-23}
 
 ### What's New {#release-2026-10-23-what-is-new}
 
-* **Improved site catalog:** Cataloging breaks pages into the blocks that an author actually edits, groups pages with the same layout into one template, and checks the results after scoping. Block mapping uses visual analysis, which produces fewer variants, cleaner templates, and cleaner screenshots. Your manual splits and moves are kept when you run it again. See [Site catalog.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md)
-* **Pull content from Experience Workspace:** The **Sync** menu has a **Pull** section. **Pull** > **Content** downloads your pages from Experience Workspace (which replaces Document Authoring) over the workspace copies and keeps pages that exist only in the workspace. **Pull** > **Code** replaces the **Pull** button of the code view. See [Sync menu.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#sync-menu)
+* **Improved site catalog:** Cataloging breaks pages into the blocks that an author actually edits, groups pages with the same layout into one template, and checks the results after scoping. Block mapping uses visual analysis, which produces fewer variants, cleaner templates, and cleaner screenshots. Your manual splits and moves are kept when you run it again. See [Site catalog.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md)
+* **Pull content from Experience Workspace:** The **Sync** menu has a **Pull** section. **Pull** > **Content** downloads your pages from Experience Workspace (which replaces Document Authoring) over the workspace copies and keeps pages that exist only in the workspace. **Pull** > **Code** replaces the **Pull** button of the code view. See [Sync menu.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#sync-menu)
 
 ### Other Improvements {#release-2026-10-23-other-improvements}
 
@@ -86,8 +86,8 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-10-21-what-is-new}
 
-* **Support for the latest Edge Delivery Services content backend:** You can upload, download, preview, and publish content on sites that use the latest content backend, and transfer Auto mode projects to them with **Make it yours**. See [Make it yours.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#make-it-yours)
-* **Block confidence:** The **Blocks** view of planning has a sortable **Confidence** column that shows which blocks need your review, and marks the blocks that you have confirmed. See [Blocks table.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#blocks-table)
+* **Support for the latest Edge Delivery Services content backend:** You can upload, download, preview, and publish content on sites that use the latest content backend, and transfer Auto mode projects to them with **Make it yours**. See [Make it yours.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#make-it-yours)
+* **Block confidence:** The **Blocks** view of planning has a sortable **Confidence** column that shows which blocks need your review, and marks the blocks that you have confirmed. See [Blocks table.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#blocks-table)
 
 ### Other Improvements {#release-2026-10-21-other-improvements}
 
@@ -95,13 +95,13 @@ This page lists the user-facing changes in each release of the Experience Modern
 * While the agent works, the chat shows an animated indicator with an elapsed time.
 * Work in progress resumes automatically after a service restart, and stopped tasks stay stopped.
 * Content edits stay in your workspace until you upload them or explicitly ask the agent to update Experience Workspace.
-* Saving agent permissions, site authentication, or credentials in [Settings](/help/ai-in-aem/agents/brand-experience/modernization/console.md#settings-page) shows **Applying...** until the change takes effect. Signing out of GitHub fully revokes the agent's access.
+* Saving agent permissions, site authentication, or credentials in [Settings](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#settings-page) shows **Applying...** until the change takes effect. Signing out of GitHub fully revokes the agent's access.
 
 ## 2026.10.16 Release {#release-2026-10-16}
 
 ### What's New {#release-2026-10-16-what-is-new}
 
-* **Auto mode for sites that require sign-in:** Auto mode can migrate sites that require sign-in, using a user name and password, a bearer token, or a custom header. The credentials are sent only to that site and are not stored. See [Start with Auto mode.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#brand-trial)
+* **Auto mode for sites that require sign-in:** Auto mode can migrate sites that require sign-in, using a user name and password, a bearer token, or a custom header. The credentials are sent only to that site and are not stored. See [Start with Auto mode.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#brand-trial)
 
 ### Other Improvements {#release-2026-10-16-other-improvements}
 
@@ -114,8 +114,8 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-10-08-what-is-new}
 
-* **Block variant instances:** Planning shows the instances of each block variant. See [Variant instances.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#variant-instances)
-* **Transfers overwrite existing pages by default:** When you transfer an Auto mode site, existing pages are overwritten by default. You can change this before you start the transfer. See [Make it yours.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#make-it-yours)
+* **Block variant instances:** Planning shows the instances of each block variant. See [Variant instances.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#variant-instances)
+* **Transfers overwrite existing pages by default:** When you transfer an Auto mode site, existing pages are overwritten by default. You can change this before you start the transfer. See [Make it yours.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#make-it-yours)
 * **Feedback on Auto mode runs:** Give feedback on an Auto mode run directly in the console.
 
 ### Other Improvements {#release-2026-10-08-other-improvements}
@@ -128,7 +128,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-10-05-what-is-new}
 
-* **Block sample content:** EMA generates sample content for blocks so that you can preview them with realistic content. See [Block deliverables.](/help/ai-in-aem/agents/brand-experience/modernization/block-development.md#block-deliverables)
+* **Block sample content:** EMA generates sample content for blocks so that you can preview them with realistic content. See [Block deliverables.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/block-development.md#block-deliverables)
 
 ### Other Improvements {#release-2026-10-05-other-improvements}
 
@@ -141,7 +141,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-09-29-what-is-new}
 
-* **Blocks view in planning:** Switch the planning dashboard, templates, and pages to a **Blocks** view that groups every variant under its block, with its code status and actions to generate, classify, rename, or regroup blocks. See [Blocks table.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#blocks-table)
+* **Blocks view in planning:** Switch the planning dashboard, templates, and pages to a **Blocks** view that groups every variant under its block, with its code status and actions to generate, classify, rename, or regroup blocks. See [Blocks table.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#blocks-table)
 * **Live progress for long-running tasks:** Tasks such as block code generation show a live progress summary in the chat task card.
 
 ### Other Improvements {#release-2026-09-29-other-improvements}
@@ -156,7 +156,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 ### What's New {#release-2026-09-28-what-is-new}
 
 * **Early access to auto migration:** You can sign up with your Adobe account to request early access to auto migration.
-* **Review failed URLs:** See which pages failed during site scope, why they failed, and when. See [Failed URLs.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#failed-urls)
+* **Review failed URLs:** See which pages failed during site scope, why they failed, and when. See [Failed URLs.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#failed-urls)
 
 ### Other Improvements {#release-2026-09-28-other-improvements}
 
@@ -188,10 +188,10 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-09-17-what-is-new}
 
-* **Rename block variants:** Block variants keep a stable identity when the catalog is regenerated, so a renamed variant keeps its name and type. See [Planning actions.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#planning-actions)
-* **Act on several items at once:** Select multiple templates or pages and apply an AI action to all of them at once. See [Planning actions.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md#planning-actions)
-* **Create a page from a Figma design:** A suggested prompt on the **Home** page starts building a page from a Figma design. See [Create a new page from Figma.](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
-* **Optional design skills:** Guided redesign is available as an optional add-on, so projects that don't need it stay lighter. See [Optional capabilities.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#optional-capabilities)
+* **Rename block variants:** Block variants keep a stable identity when the catalog is regenerated, so a renamed variant keeps its name and type. See [Planning actions.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#planning-actions)
+* **Act on several items at once:** Select multiple templates or pages and apply an AI action to all of them at once. See [Planning actions.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md#planning-actions)
+* **Create a page from a Figma design:** A suggested prompt on the **Home** page starts building a page from a Figma design. See [Create a new page from Figma.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
+* **Optional design skills:** Guided redesign is available as an optional add-on, so projects that don't need it stay lighter. See [Optional capabilities.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#optional-capabilities)
 
 ### Other Improvements {#release-2026-09-17-other-improvements}
 
@@ -211,9 +211,9 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-09-09-what-is-new}
 
-* **Planning fills in as it runs:** When you run a site scope, the planning view shows templates and pages as they are produced. You can sort the tables, attach a template or page to the chat as context, and run an action from a row. See [Site catalog.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md)
+* **Planning fills in as it runs:** When you run a site scope, the planning view shows templates and pages as they are produced. You can sort the tables, attach a template or page to the chat as context, and run an action from a row. See [Site catalog.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md)
 * **Page screenshots in template views:** Template tables show a screenshot and title for each page, so you can check template groupings at a glance.
-* **Purpose-built block code:** Migration generates each block from the content model discovered for your pages, and delivers a README and an authoring guide with every block it creates. See [Block deliverables.](/help/ai-in-aem/agents/brand-experience/modernization/block-development.md#block-deliverables)
+* **Purpose-built block code:** Migration generates each block from the content model discovered for your pages, and delivers a README and an authoring guide with every block it creates. See [Block deliverables.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/block-development.md#block-deliverables)
 
 ### Other Improvements {#release-2026-09-09-other-improvements}
 
@@ -223,7 +223,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-09-01-what-is-new}
 
-* **Bring Your Own Git:** Connect a site whose code is hosted on GitLab, Bitbucket, or Azure DevOps through Cloud Manager, in addition to GitHub. See [Connect your site.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#connect-repo)
+* **Bring Your Own Git:** Connect a site whose code is hosted on GitLab, Bitbucket, or Azure DevOps through Cloud Manager, in addition to GitHub. See [Connect your site.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#connect-repo)
 
 ### Other Improvements {#release-2026-09-01-other-improvements}
 
@@ -239,7 +239,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-08-26-what-is-new}
 
-* **Bulk preview and publish:** Preview and publish many pages at once with live progress. The job continues and reports the status of each page if you navigate away. See [Content views.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#content-view)
+* **Bulk preview and publish:** Preview and publish many pages at once with live progress. The job continues and reports the status of each page if you navigate away. See [Content views.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#content-view)
 * **Automatic template grouping:** Migration analyzes your pages and groups them into templates automatically.
 * **Branch status before pulling:** See how many commits your branch is ahead of or behind the remote before you pull.
 
@@ -252,7 +252,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-08-20-what-is-new}
 
-* **Protected site authentication:** In Settings, add basic, bearer, or custom-header credentials so that the agent can reach password-protected source sites. The credentials are never exposed to the AI model. See [Protected Site Authentication.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#protected-site-authentication)
+* **Protected site authentication:** In Settings, add basic, bearer, or custom-header credentials so that the agent can reach password-protected source sites. The credentials are never exposed to the AI model. See [Protected Site Authentication.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#protected-site-authentication)
 * **Transfer to an existing site:** Site transfer can target an existing Edge Delivery Services site instead of always creating a new one.
 
 ### Other Improvements {#release-2026-08-20-other-improvements}
@@ -264,7 +264,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-08-13-what-is-new}
 
-* **Custom block library from chat:** Ask the agent to generate a block library for your custom blocks, including sample content and library configuration, for Experience Workspace (which replaces Document Authoring) or AEM authoring. See [Block deliverables.](/help/ai-in-aem/agents/brand-experience/modernization/block-development.md#block-deliverables)
+* **Custom block library from chat:** Ask the agent to generate a block library for your custom blocks, including sample content and library configuration, for Experience Workspace (which replaces Document Authoring) or AEM authoring. See [Block deliverables.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/block-development.md#block-deliverables)
 
 ### Other Improvements {#release-2026-08-13-other-improvements}
 
@@ -277,8 +277,8 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-08-06-what-is-new}
 
-* **Office documents in chat:** Attach Word, PowerPoint, and Excel files to the chat. The agent receives their text and embedded images. See [Prompt input.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#prompt-input)
-* **Better Figma page migration:** Card artwork, hidden carousel and tab slides, and large hero images migrate from Figma more accurately. See [Create a new page from Figma.](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
+* **Office documents in chat:** Attach Word, PowerPoint, and Excel files to the chat. The agent receives their text and embedded images. See [Prompt input.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#prompt-input)
+* **Better Figma page migration:** Card artwork, hidden carousel and tab slides, and large hero images migrate from Figma more accurately. See [Create a new page from Figma.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/prompting-guide.md#figma-new-page-from-figma)
 * **Import completeness check:** Imports are checked for missing or extra content, flagging pages that need attention before and after a bulk import.
 
 ### Other Improvements {#release-2026-08-06-other-improvements}
@@ -293,7 +293,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 ### What's New {#release-2026-07-29-what-is-new}
 
 * **Modern web best practices:** The agent applies Google's Modern Web Guidance when it writes or edits CSS and client-side JavaScript.
-* **Media copied during transfer:** Transferring content to Experience Workspace also copies the images and media that the pages reference. See [Make it yours.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#make-it-yours)
+* **Media copied during transfer:** Transferring content to Experience Workspace also copies the images and media that the pages reference. See [Make it yours.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#make-it-yours)
 
 ### Other Improvements {#release-2026-07-29-other-improvements}
 
@@ -307,9 +307,9 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-07-20-what-is-new}
 
-* **One Sync button:** Push code and upload content from one global **Sync** button. See [Sync menu.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#sync-menu)
+* **One Sync button:** Push code and upload content from one global **Sync** button. See [Sync menu.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#sync-menu)
 * **Background Experience Workspace uploads:** Uploads run in the background with live progress, so the console stays responsive.
-* **Faster inspect mode:** Turn the inspect mode of the preview on and off without reloading the preview. See [Content views.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#content-view)
+* **Faster inspect mode:** Turn the inspect mode of the preview on and off without reloading the preview. See [Content views.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#content-view)
 
 ### Other Improvements {#release-2026-07-20-other-improvements}
 
@@ -321,10 +321,10 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-07-14-what-is-new}
 
-* **Transfer page:** Use the new **Transfer** page to move a project's code and content to another Edge Delivery Services site. See [Make it yours.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#make-it-yours)
+* **Transfer page:** Use the new **Transfer** page to move a project's code and content to another Edge Delivery Services site. See [Make it yours.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#make-it-yours)
 * **Automatic preview and publish for AEM authoring:** AEM authoring projects can be previewed and published automatically after upload.
-* **Guided AEM Code Connector setup:** If the AEM Code Connector GitHub app isn't installed, the console detects it and walks you through installing it. See [Connect your site.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#connect-repo)
-* **Editable suggested prompts:** Suggested prompts on the **Home** page fill the prompt input so that you can edit them before sending, and Figma prompts are easier to find. See [Home page.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#home-page)
+* **Guided AEM Code Connector setup:** If the AEM Code Connector GitHub app isn't installed, the console detects it and walks you through installing it. See [Connect your site.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#connect-repo)
+* **Editable suggested prompts:** Suggested prompts on the **Home** page fill the prompt input so that you can edit them before sending, and Figma prompts are easier to find. See [Home page.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#home-page)
 
 ### Other Improvements {#release-2026-07-14-other-improvements}
 
@@ -335,23 +335,23 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-07-09-what-is-new}
 
-* **Responsive preview:** The preview defaults to a **Responsive** viewport that fills the panel and reflows as you resize it. **Desktop**, **Tablet**, and **Mobile** remain available. See [Content views.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#content-view)
-* **Agent uploads to Experience Workspace (opt-in):** The option in Settings that lets the agent use your Adobe credentials also covers Experience Workspace, so the agent can upload pages without you pasting a token into the chat. See [Settings.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#settings-page)
-* **Edit in Experience Workspace:** An **Edit** button opens the current page in Experience Workspace in a new tab. See [Content views.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#content-view)
+* **Responsive preview:** The preview defaults to a **Responsive** viewport that fills the panel and reflows as you resize it. **Desktop**, **Tablet**, and **Mobile** remain available. See [Content views.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#content-view)
+* **Agent uploads to Experience Workspace (opt-in):** The option in Settings that lets the agent use your Adobe credentials also covers Experience Workspace, so the agent can upload pages without you pasting a token into the chat. See [Settings.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#settings-page)
+* **Edit in Experience Workspace:** An **Edit** button opens the current page in Experience Workspace in a new tab. See [Content views.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#content-view)
 * **Next-step suggestions:** The chat suggests next steps below the latest answer of the agent.
 
 ### Other Improvements {#release-2026-07-09-other-improvements}
 
 * Images render on pages synced from Experience Workspace.
-* [**Request support**](/help/ai-in-aem/agents/brand-experience/modernization/console.md#request-support) works even when your workspace is unavailable.
+* [**Request support**](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#request-support) works even when your workspace is unavailable.
 * The conversation context is preserved if the agent restarts during a conversation.
 
 ## 2026.07.03 Release {#release-2026-07-03}
 
 ### What's New {#release-2026-07-03-what-is-new}
 
-* **Agent use of your Git credentials (opt-in):** An option in Settings lets the agent use your Git credentials. A warning explains the access that this grants before you turn it on. See [Settings.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#settings-page)
-* **Optional plugins:** Core skills are always available, and extended skills are optional plugins. The agent suggests a plugin when it is relevant and asks before enabling it, which keeps the assistant lighter and faster. See [Optional capabilities.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#optional-capabilities)
+* **Agent use of your Git credentials (opt-in):** An option in Settings lets the agent use your Git credentials. A warning explains the access that this grants before you turn it on. See [Settings.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#settings-page)
+* **Optional plugins:** Core skills are always available, and extended skills are optional plugins. The agent suggests a plugin when it is relevant and asks before enabling it, which keeps the assistant lighter and faster. See [Optional capabilities.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#optional-capabilities)
 
 ### Other Improvements {#release-2026-07-03-other-improvements}
 
@@ -364,7 +364,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 * **Next-step prompt suggestions:** After a few chat turns, the agent suggests follow-up prompts. Skills also suggest next steps at transitions, such as starting design migration after content import.
 * **Branch-aware Experience Workspace links:** Preview and publish links use your active branch instead of always `main`.
-* **Figma migration for AEM authoring:** Figma block migration supports AEM authoring projects and generates the required block definitions. See [Figma block migration.](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md#figma-block-migration)
+* **Figma migration for AEM authoring:** Figma block migration supports AEM authoring projects and generates the required block definitions. See [Figma block migration.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/prompting-guide.md#figma-block-migration)
 
 ### Other Improvements {#release-2026-06-23-other-improvements}
 
@@ -376,15 +376,15 @@ This page lists the user-facing changes in each release of the Experience Modern
 ### What's New {#release-2026-06-15-what-is-new}
 
 * **More faithful design migration:** Improved content import and block detection identify, reuse, and structure content as reusable blocks, and design migration matches the layout and styling of source pages more closely.
-* **GitHub Enterprise and personal access tokens:** Connect to GitHub Enterprise and authenticate with a personal access token. See [Connect your site.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#connect-repo)
+* **GitHub Enterprise and personal access tokens:** Connect to GitHub Enterprise and authenticate with a personal access token. See [Connect your site.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#connect-repo)
 * **Separate chat sessions per repository:** Each connected repository has its own agent session, so context no longer carries over when you switch repositories.
 
 ## 2026.06.03 Release {#release-2026-06-03}
 
 ### What's New {#release-2026-06-03-what-is-new}
 
-* **Redesigned console:** Resizable chat and content panels, redesigned toolbars, an HTML view, simpler chat messages, and a tour of the console that you can request in the chat. See [Experience Modernization Console.](/help/ai-in-aem/agents/brand-experience/modernization/console.md)
-* **Demo site for new users:** First-time users start with a preloaded demo site. Pushing code and uploading content are unavailable in the demo site. Use **Switch site** to work on your own site. See [Demo mode.](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md#demo-mode)
+* **Redesigned console:** Resizable chat and content panels, redesigned toolbars, an HTML view, simpler chat messages, and a tour of the console that you can request in the chat. See [Experience Modernization Console.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md)
+* **Demo site for new users:** First-time users start with a preloaded demo site. Pushing code and uploading content are unavailable in the demo site. Use **Switch site** to work on your own site. See [Demo mode.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md#demo-mode)
 
 ### Other Improvements {#release-2026-06-03-other-improvements}
 
@@ -401,7 +401,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-05-20-what-is-new}
 
-* **Site catalog and scoping:** Generate page templates and a scoping report for a site, covering URL discovery, page grouping, template clustering, and block cataloging. See [Site catalog.](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md)
+* **Site catalog and scoping:** Generate page templates and a scoping report for a site, covering URL discovery, page grouping, template clustering, and block cataloging. See [Site catalog.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md)
 
 ## 2026.05.12 Release {#release-2026-05-12}
 
@@ -409,7 +409,7 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 * **Work kept across branches:** Your conversation and working content are saved when you switch branches, and restored when you return to the same repository.
 * **Download existing content:** Download content from Experience Workspace and AEM authoring sources to work on it in the console.
-* **Improved design migration:** Design migration sets up global brand styles and reuses CSS variables across global and block styles. See [Restyling.](/help/ai-in-aem/agents/brand-experience/modernization/restyling.md)
+* **Improved design migration:** Design migration sets up global brand styles and reuses CSS variables across global and block styles. See [Restyling.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/restyling.md)
 
 ### Other Improvements {#release-2026-05-12-other-improvements}
 
@@ -420,5 +420,5 @@ This page lists the user-facing changes in each release of the Experience Modern
 
 ### What's New {#release-2026-03-26-what-is-new}
 
-* **Plan mode:** The agent can outline an approach without changing files. Review the plan, then execute it or start a new plan. See [Prompt input.](/help/ai-in-aem/agents/brand-experience/modernization/console.md#prompt-input)
-* **Project knowledge skills:** New skills help with project handover, administration, authoring guides, and development guides. See [Project documentation.](/help/ai-in-aem/agents/brand-experience/modernization/project-documentation.md)
+* **Plan mode:** The agent can outline an approach without changing files. Review the plan, then execute it or start a new plan. See [Prompt input.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md#prompt-input)
+* **Project knowledge skills:** New skills help with project handover, administration, authoring guides, and development guides. See [Project documentation.](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/project-documentation.md)

@@ -33,6 +33,8 @@ Use the power of AEM Content Advisor for AEM Assets, in the application of your 
 
 * You must sign in with an Adobe ID that has access to the required AEM Assets repository.
 
+* You must be a Collaborator user, Power user, or Administrator to access Content Advisor through the browser extension. Limited users cannot access Content Advisor. See [Available user types and privileges](/help/assets/assets-ultimate-overview.md#available-user-types).
+
 * A valid Dynamic Media license to view Dynamic Media renditions.
 
 ## Install and use the extension {#content-advisor-browser-extension-install}
@@ -60,6 +62,10 @@ Dynamic Media renditions available within AEM Content Advisor browser extension 
 You can also apply Dynamic Media modifiers to preview adjustments in real-time before selecting the rendition for the host Adobe application, enabling faster selection of the most appropriate rendition while maintaining asset consistency and quality.
 
 Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select the  **[!UICONTROL Dynamic Media]** tab to view the available renditions for an asset. You can select to view [Dynamic Media Scene7](/help/assets/dynamic-media/dynamic-media.md) renditions or [Dynamic Media with OpenAPI](/help/assets/dynamic-media-open-apis-overview.md) renditions. When you select **[!UICONTROL OpenAPI]** for an asset, the available renditions display only if the asset is approved and available to Dynamic Media with OpenAPI.
+
+>[!NOTE]
+>
+>The Dynamic Media tab is also available when you select a **delivery** repository, but it displays only Dynamic Media with OpenAPI renditions. Dynamic Media Scene7 renditions are available only for **author** repositories.
 
 Select the rendition to open its preview and you can drag the asset from the preview to the editor. You can also click the Link icon to copy the Dynamic Media rendition to the clipboard. 
 
@@ -107,7 +113,6 @@ To configure the extension, select the **Settings** icon in the AEM Content Advi
 
 <!--
 | **Asset reference** | Specifies how an asset is referenced when it is used in supported applications. Select **Local (DAM path)** to use the asset's AEM Assets path, or **Remote (delivery)** to use the asset's delivery URL. |
-
 -->
 
 ### Disable AEM Content Advisor on specific websites {#content-advisor-browser-extension-exclusion-rules}
