@@ -55,6 +55,8 @@ The [Experience Hub](/help/experience-hub.md) is your centralized starting point
 
 ## AI Assistant in AEM {#AI-assistant}
 
+<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
+
 The [AI Assistant](/help/implementing/cloud-manager/ai-assistant-in-aem.md) for AEM offers a conversational interface designed to get you instant answers to your AEM product-related questions (*available to all users*) and automate support ticket creation (*available to Support Admins*). It is directly embedded in AEM and accessible from AEM Experience Hub, Cloud Manager, and Author UI.
 
 ## [!DNL Experience Manager Sites] as a [!DNL Cloud Service] {#sites}

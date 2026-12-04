@@ -279,6 +279,7 @@ user-guide-title: AEM as a Cloud Service
     + [Current Release Notes for Universal Editor](/help/release-notes/universal-editor/current.md)
     + [Preview Release Notes for the Universal Editor](/help/release-notes/universal-editor/preview.md)
     + 2026 {#2026}
+      + [2026.11.26 Release Notes](/help/release-notes/universal-editor/2026/2026-11-26.md)
       + [2026.11.19 Release Notes](/help/release-notes/universal-editor/2026/2026-11-19.md)
       + [2026.11.12 Release Notes](/help/release-notes/universal-editor/2026/2026-11-12.md)
       + [2026.11.05 Release Notes](/help/release-notes/universal-editor/2026/2026-11-05.md)
@@ -530,6 +531,7 @@ user-guide-title: AEM as a Cloud Service
       + [Navigation](/help/sites-cloud/authoring/universal-editor/navigation.md)
       + [Authoring](/help/sites-cloud/authoring/universal-editor/authoring.md)
       + [Publishing Pages from the Universal Editor](/help/sites-cloud/authoring/universal-editor/publishing.md)
+      + [Updating images with Coworker](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
       + [Inheritance](/help/sites-cloud/authoring/universal-editor/inheritance.md)
       + [Page Templates](/help/sites-cloud/authoring/universal-editor/templates.md)
     + Fragments {#fragments}
@@ -901,7 +903,7 @@ user-guide-title: AEM as a Cloud Service
     + {hide-from-toc} [Introduction3](/help/forms/home3.md)
     + [Top Adobe Experience Manager Forms innovations](/help/forms/latest-innovations.md)
     + [Early Access (EA) capabilities](/help/forms/early-access-ea-features.md)
-    + {hide-from-toc} [Agentic Form Filling for Adaptive Forms](/help/forms/agentic-form-filling.md)
+    + [Intent-based Form Filling for Adaptive Forms](/help/forms/agentic-form-filling.md)
     + [Notable changes](/help/forms/notable-changes.md)
     + [Architecture](/help/forms/aem-forms-cloud-service-architecture.md)
     + [Frequently asked questions](/help/forms/faq.md)
@@ -981,7 +983,7 @@ user-guide-title: AEM as a Cloud Service
         + [Create an Adaptive Form fragment](/help/forms/adaptive-form-fragments-core-components.md)
         + [Create themes for an Adaptive Form - Core Components](/help/forms/using-themes-in-core-components.md)
         + {hide-from-toc} [Customizing Adaptive Form themes using the Theme Editor](/help/forms/customizing-themes-using-theme-editor.md)
-        + [Embed an Adaptive Forms theme in an AEM Sites theme](/help/forms/embed-adaptive-forms-theme-in-site-theme.md)
+        + {hide-from-toc} [Embed an Adaptive Forms theme in an AEM Sites theme](/help/forms/embed-adaptive-forms-theme-in-site-theme.md)
         + [Create an Adaptive Form template based on Core Components](/help/forms/template-editor-core-components.md)
         + [Create an Adaptive Form (Core Components) based on XFA Form templates](/help/forms/create-adaptive-form-using-xfa-templates.md)
         + [Generate Submission PDF (formerly Document of Record) for Adaptive Forms](/help/forms/generate-document-of-record-core-components.md)
@@ -1153,6 +1155,7 @@ user-guide-title: AEM as a Cloud Service
     + [Use the Rule Editor](/help/forms/interactive-communication/use-the-rule-editor.md)
     + [Import and Export the Interactive Communication](/help/forms/interactive-communication/import-and-export-the-interactive-communication.md)
     + [Add Custom Fonts](/help/forms/interactive-communication/add-custom-fonts.md)
+    + [Format field captions with rich text](/help/forms/interactive-communication/format-field-captions-with-rich-text.md)
     + [Generate PDF Preview](/help/forms/interactive-communication/generate-pdf-preview.md)
     + [Enable Template Lock](/help/forms/interactive-communication/enable-template-lock.md)
     + [Implement Dynamic Page Numbering](/help/forms/interactive-communication/implement-dynamic-page-numbering.md)
@@ -1286,6 +1289,7 @@ user-guide-title: AEM as a Cloud Service
       + [Overview](/help/ai-in-aem/agents/content-advisor/overview.md)
       + [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md)
       + [Content Optimization Agent](/help/ai-in-aem/agents/content-advisor/content-optimization.md)
+  <!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
   + AI Assistant {#ai-assistant}
     + [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
   + Forms Experience Builder {#forms-experience-builder}
@@ -1671,6 +1675,7 @@ user-guide-title: AEM as a Cloud Service
       + [Component Definition](/help/implementing/universal-editor/component-definition.md)
       + [Model Definitions, Fields, and Component Types](/help/implementing/universal-editor/field-types.md)
       + [Publishing](/help/implementing/universal-editor/publishing.md)
+      + [Configure site scripts to allow image updates with Coworker](/help/implementing/universal-editor/coworker-image.md)
       + [Events](/help/implementing/universal-editor/events-universal-editor.md)
       + [Filters](/help/implementing/universal-editor/filtering.md)
       + [Configuring the RTE](/help/implementing/universal-editor/configure-rte.md)

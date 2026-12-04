@@ -11,7 +11,7 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# Use AEM Content Advisor with the browser extension (Beta) {#content-advisor-browser-extension}
+# Use AEM Content Advisor with the browser extension {#content-advisor-browser-extension}
 
 Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension.
 
@@ -62,6 +62,10 @@ Dynamic Media renditions available within AEM Content Advisor browser extension 
 You can also apply Dynamic Media modifiers to preview adjustments in real-time before selecting the rendition for the host Adobe application, enabling faster selection of the most appropriate rendition while maintaining asset consistency and quality.
 
 Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select the  **[!UICONTROL Dynamic Media]** tab to view the available renditions for an asset. You can select to view [Dynamic Media Scene7](/help/assets/dynamic-media/dynamic-media.md) renditions or [Dynamic Media with OpenAPI](/help/assets/dynamic-media-open-apis-overview.md) renditions. When you select **[!UICONTROL OpenAPI]** for an asset, the available renditions display only if the asset is approved and available to Dynamic Media with OpenAPI.
+
+>[!NOTE]
+>
+>The Dynamic Media tab is also available when you select a **delivery** repository, but it displays only Dynamic Media with OpenAPI renditions. Dynamic Media Scene7 renditions are available only for **author** repositories.
 
 Select the rendition to open its preview and you can drag the asset from the preview to the editor. You can also click the Link icon to copy the Dynamic Media rendition to the clipboard. 
 
