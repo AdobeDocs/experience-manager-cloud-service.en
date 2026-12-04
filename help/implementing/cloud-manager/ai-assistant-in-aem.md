@@ -4,6 +4,8 @@ description: Use AI Assistant to help you find answers, and troubleshoot for the
 solution: Experience Manager
 feature: Authoring, AI Assistant, AI Tools
 role: Admin, Developer, User
+hide: true
+index: false
 exl-id: 81e7b1ac-50d0-4547-8622-bf145ebc3dc0
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
