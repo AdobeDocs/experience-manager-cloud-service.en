@@ -278,6 +278,7 @@ user-guide-title: AEM as a Cloud Service
     + [Current Release Notes for Universal Editor](/help/release-notes/universal-editor/current.md)
     + [Preview Release Notes for the Universal Editor](/help/release-notes/universal-editor/preview.md)
     + 2026 {#2026}
+      + [2026.11.26 Release Notes](/help/release-notes/universal-editor/2026/2026-11-26.md)
       + [2026.11.19 Release Notes](/help/release-notes/universal-editor/2026/2026-11-19.md)
       + [2026.11.12 Release Notes](/help/release-notes/universal-editor/2026/2026-11-12.md)
       + [2026.11.05 Release Notes](/help/release-notes/universal-editor/2026/2026-11-05.md)
@@ -529,6 +530,7 @@ user-guide-title: AEM as a Cloud Service
       + [Navigation](/help/sites-cloud/authoring/universal-editor/navigation.md)
       + [Authoring](/help/sites-cloud/authoring/universal-editor/authoring.md)
       + [Publishing Pages from the Universal Editor](/help/sites-cloud/authoring/universal-editor/publishing.md)
+      + [Updating images with Coworker](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
       + [Inheritance](/help/sites-cloud/authoring/universal-editor/inheritance.md)
       + [Page Templates](/help/sites-cloud/authoring/universal-editor/templates.md)
     + Fragments {#fragments}
@@ -1670,6 +1672,7 @@ user-guide-title: AEM as a Cloud Service
       + [Component Definition](/help/implementing/universal-editor/component-definition.md)
       + [Model Definitions, Fields, and Component Types](/help/implementing/universal-editor/field-types.md)
       + [Publishing](/help/implementing/universal-editor/publishing.md)
+      + [Configure site scripts to allow image updates with Coworker](/help/implementing/universal-editor/coworker-image.md)
       + [Events](/help/implementing/universal-editor/events-universal-editor.md)
       + [Filters](/help/implementing/universal-editor/filtering.md)
       + [Configuring the RTE](/help/implementing/universal-editor/configure-rte.md)

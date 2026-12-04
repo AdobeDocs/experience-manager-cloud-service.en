@@ -169,141 +169,9 @@ You can view its details in the [properties panel.](/help/sites-cloud/authoring/
 
 Changes are saved to your content automatically.
 
-## Update images with Coworker
-
-On Edge Delivery Services (EDS) sites using the Crosswalk integration and AEM Assets, you can use Coworker in the Universal Editor side panel to find and replace an image in a selected component. Coworker updates the selected component with the AEM Assets delivery URL.
-
-Before using this functionality, update the site's client-side scripts as described below. These changes are required for AEM Assets delivery URLs to render as images on the EDS site.
-
-### Configure the site scripts
-
-EDS sites use client-side scripts to control how page content is rendered. Add the following changes to the site's scripts so that AEM Assets delivery URLs are rendered as images, including when Coworker updates an image.
-
-#### Render linked images in `scripts/scripts.js`
-
-Add the following function to `scripts/scripts.js`:
-
-```js
-const IMAGE_HREF_RE = /\.(?:avif|webp|png|jpe?g|gif|svg)$/i;
-
-export function decorateLinkedPictures(container) {
-  container.querySelectorAll('a[href]').forEach((link) => {
-    const href = link.getAttribute('href');
-    const url = new URL(href, window.location.href);
-    if (!IMAGE_HREF_RE.test(url.pathname)) return;
-    const text = link.textContent.trim();
-    const picture = document.createElement('picture');
-    const img = document.createElement('img');
-    img.src = url.href;
-    img.alt = text === href || text === url.href ? '' : text;
-    img.loading = 'lazy';
-    picture.append(img);
-    moveInstrumentation(link, img);
-    link.replaceWith(picture);
-  });
-}
-```
-
-Call `decorateLinkedPictures` as the first line of `decorateMain()`:
-
-```js
-export function decorateMain(main) {
-  decorateLinkedPictures(main);
-  decorateIcons(main);
-  buildAutoBlocks(main);
-  decorateSections(main);
-  decorateBlocks(main);
-  decorateButtons(main);
-}
-```
-
-#### Handle image updates in `scripts/editor-support.js`
-
-Import `decorateLinkedPictures` from `scripts.js`:
-
-```js
-import { decorateButtons, decorateMain, decorateLinkedPictures } from './scripts.js';
-```
-
-In `applyChanges()`, call `decorateLinkedPictures` on the updated content before decorating it.
-
-- **Block branch:** Call `decorateLinkedPictures(newBlock)` before `decorateButtons(newBlock)`.
-- **Section branch:** Call `decorateLinkedPictures(newSection)` before `decorateButtons(newSection)`.
-- **Default-content branch:** Call `newElements.forEach((el) => decorateLinkedPictures(el))` before `element.replaceWith(...newElements)`.
-
-#### Preserve AEM Assets delivery URLs
-
-Blocks that pass images through `createOptimizedPicture` must skip images served from another origin. The site cannot resize AEM Assets delivery-tier URLs.
-
-For example, in `blocks/cards/cards.js`, update the image processing code as follows:
-
-```js
-ul.querySelectorAll('picture > img').forEach((img) => {
-  if (new URL(img.src, window.location.href).origin !== window.location.origin) return;
-  const optimizedPic = createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }]);
-  moveInstrumentation(img, optimizedPic.querySelector('img'));
-  img.closest('picture').replaceWith(optimizedPic);
-});
-```
-
-Apply the same origin check to any custom block that calls `createOptimizedPicture` on authored images.
-
-### Replace and transform an image using Coworker
-
-After the required site script changes are in place, use Coworker from the Universal Editor side panel to find and replace images or request a different rendition of an image.
-
-1. Open the EDS page in the Universal Editor.
-1. Select the image component you want to update.
-1. Open the Coworker side panel.
-       ![Screenshot of an image component selected in the Universal Editor](/help/assets/assets/coworker-image-update-01.png)
-
-1. Ask Coworker to find suitable images. For example:
-
-   `get me some approved coffee images`
-
-   You can also search for unapproved assets. For example:
-
-   `get me some unapproved coffee images`
-
-   For more information, see [Content Discovery Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases).
-
-      ![Screenshot of the Coworker side panel in the Universal Editor](/help/assets/assets/coworker-image-update-02.png)
-
-      >[!NOTE]
-      >
-      >When Coworker replaces an image with an unapproved asset, it uses the asset's author DAM path instead of a delivery URL. The image appears in the Universal Editor, but you must approve the asset in AEM before it appears on the published page.
-
-1. Review the images returned by Coworker and ask it to replace the selected image using the chosen asset. For example:
-
-   `Replace the selected image with this approved asset using its delivery URL`
-
-   ![Screenshot of Coworker finding and selecting an AEM Assets image](/help/assets/assets/coworker-image-update-03.png)
-
-   Alternatively, select the folder icon to browse assets in AEM Assets and choose an image. The selected asset's URL is added to the image field.
-
-1. Request a different rendition of the selected image from Coworker. For example:
-
-    `Create a square rendition of it.`
-
-   For more information, see [Content Optimization Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases).
-
-1. If prompted, allow Coworker to use the `updateContent` tool to update the selected component.
-
-   ![Screenshot of the updateContent permission prompt](/help/assets/assets/coworker-image-update-04.png)
-
-1. Confirm that the new image appears in the selected component in the Universal Editor.
-
-   ![Screenshot of the updated image in the Universal Editor](/help/assets/assets/coworker-image-update-05.png)
-
-1. Select Publish in the Universal Editor to publish the updated page.
-
-### Verify the image update
-
-Confirm that:
-
-* The selected component displays the replacement image in the Universal Editor.
-* The component uses the AEM Assets delivery URL for approved assets or the author DAM path for unapproved assets.
-* The change is saved in the Universal Editor before publishing the page.
+>[!TIP]
+>
+>If configured, you can [use Coworker to help you find and replace an image in a selected component.](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
 
 ### Editing Content Fragments {#edit-content-fragment}
 
@@ -442,20 +310,6 @@ The component is moved in both the editor and the content tree.
 
 The components are reordered in both the content tree and in the editor.
 
-### Undo and Redo {#undo-redo}
-
-Select the Undo or Redo buttons to undo or redo the last edit in the editor.
-
-![Undo icon](assets/undo.png)
-![Redo icon](assets/redo.png)
-
-* Undoing and redoing can be performed for edits done in context, edits done via the Properties panel, as well as adding, duplicating, moving, and deleting blocks.
-* Undo and redo is limited to the current browser session.
-
->[!TIP]
->
->Use the hot key `Command-Z` or `Shift-Command-Z` to undo or redo, respectively.
-
 ### Copy and Paste {#copy-paste}
 
 You can copy and paste components that are within [containers.](/help/implementing/universal-editor/field-types.md#container) This is possible only if the target container has no [filters configured](/help/implementing/universal-editor/filtering.md) or has filters that allow the component to be pasted.
@@ -490,60 +344,23 @@ When you are finished editing content, you often want to navigate it to see how 
 
 In preview mode, tapping or clicking on content reacts as it would to a reader of the content. If you want to select the content for editing, toggle out of [preview mode.](/help/sites-cloud/authoring/universal-editor/navigation.md#preview-mode)
 
-## Optional Toolbar Features {#toolbar-options}
+## Toolbar Editing Options {#toolbar-features}
 
-Additional features are available as extensions to the Universal Editor to help you further manage your pages and content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor toolbar.](/help/sites-cloud/authoring/universal-editor/navigation.md#universal-editor-toolbar)
+The toolbar gives you quick access to commonly used edit actions for the selected component or at the page level.
 
-### Inheritance {#inheritance-extension}
+### Undo and Redo {#undo-redo}
 
-Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
+Select the **Undo** or **Redo** buttons to undo or redo the last edit in the editor.
 
-Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
+![Undo icon](assets/undo.png)
+![Redo icon](assets/redo.png)
 
-For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
+* Undoing and redoing can be performed for edits done in context, edits done via the Properties panel, as well as adding, duplicating, moving, and deleting blocks.
+* Undo and redo is limited to the current browser session.
 
-The **Inheritance Installed** icon in the Universal Editor toolbar shows that inheritance is still active for the selected component.
-
-![Inheritance installed icon](assets/inheritance-installed-icon.png)
-
-Tap or click the icon to break inheritance for the selected component. Inheritance is automatically broken if you edit the component.
-
-The **Inheritance Broken** icon shows that inheritance has been broken for the selected component.
-
-![Inheritance broken icon](assets/inheritance-broken-icon.png)
-
-Tap or click the icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
-
->[!NOTE]
+>[!TIP]
 >
->The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
-
->[!NOTE]
->
->Inheritance only works for pages, not Content Fragments.
-
-### Accessing Page Properties {#page-properties}
-
-The **Page Properties** button allows quick access to the [AEM Page Properties window](/help/sites-cloud/authoring/sites-console/page-properties.md) for the page currently being edited.
-
-![Page properties icon](assets/page-properties-icon.png)
-
-Tap or click the **Page Properties** icon in the Universal Editor toolbar to open the page properties for the page in a new browser tab.
-
->[!NOTE]
->
->* The **AEM Page Properties** button only works for pages, not Content Fragments.
->* The button is shown only when the remote page has a [connection with protocol](/help/implementing/universal-editor/component-definition.md#plugins) `aem` or `xwalk` and a unique page path can be resolved from the current editable.
-
-### Open in Site Admin {#sites-console}
-
-The **Open in Site Admin** button allows quick access to the [Sites Console of AEM](/help/sites-cloud/authoring/sites-console/introduction.md) (or the [Experience Fragments console](/help/sites-cloud/authoring/fragments/experience-fragments.md) for `/content/experience-fragments` paths) to show you where the page you are currently editing exists in your content structure. This allows you to navigate the site tree or perform page-level actions in the console.
-
-![Open in site admin icon](assets/open-in-site-admin-icon.png)
-
-Tap or click the icon to open the Sites Console in a new browser tab, navigated to the page currently in the editor.
-
-The button is hidden for DAM paths (`/content/dam`) and when no unique AEM page can be determined from the current editables.
+>Use the hot key `Command-Z` or `Shift-Command-Z` to undo or redo, respectively.
 
 ### Locking and Unlocking Pages {#locking-pages}
 
@@ -580,19 +397,60 @@ Tap or click the **Workflows** icon in the Universal Editor toolbar to open the 
 1. In the **Content to include in workflow** list, use the checkboxes to define which content to include in the workflow.
 1. Tap or click **Start Workflow** to start the workflow or **Close** to abort.
 
-### Local Developer Login {#developer-login}
+## Optional Toolbar Options {#toolbar-options}
 
-The **Local Developer Login** icon is useful for developers who are developing locally, enabling a convenient way to authenticate to a local AEM SDK for testing purposes.
+Additional features are shown in the toolbar depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
 
-![Developer login icon](assets/developer-login-icon.png)
+### Inheritance {#inheritance}
 
-Tap or click the **Local Developer Logon** icon in the Universal Editor toolbar to provide your local login credentials to sign into your local AEM SDK.
+Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
 
-![Developer login modal](assets/developer-login.png)
+Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
+
+For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
+
+The **Inheritance installed** icon in the Universal Editor toolbar shows that inheritance is still active for the selected component.
+
+![Inheritance installed icon](assets/inheritance-installed-icon.png)
+
+Tap or click the icon to explicitly break inheritance for the selected component. Inheritance is automatically broken if you edit the component directly, without clicking the **Inheritance installed** icon.
+
+The **Inheritance broken** icon reflects if the inheritance was broken for the component itself or the component and all of its subcomponents.
+
+![Inheritance broken shallow](assets/inheritance-broken-shallow.png)
+![Inheritance broken deep](assets/inheritance-broken-deep.png)
+
+Tap or click the **Inheritance broken** icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
+
+>[!NOTE]
+>
+>The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
+
+>[!TIP]
+>
+>[Use the Multi Site Management Overview in the properties panel](#msm-overview) for an overview of the inheritance status of components on the entire page.
 
 ## Optional Properties Panel Features {#properties-panel-options}
 
-Additional features are available as extensions to the Universal Editor to help you further manage your page content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
+Additional features are shown in the properties panel depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
+
+### Multi Site Management Overview {#msm-overview}
+
+If the page you are editing is based on a blueprint, the **Multi Site Management** mode is available.
+
+![Multi Site Management Overview icon](assets/multi-site-management-overview.png)
+
+**Multi Site Management Mode** provides and overview of the state of inheritance on the page including how many components have had their inheritance broken or deleted with an option to restore inheritance for those. You will need to reload the page to refresh the content in order to show the restored inherited content.
+
+![Multi Site Management Overview example](assets/multi-site-management-overview-detail.png)
+
+>[!NOTE]
+>
+>The **Multi Site Management Overview** option only display when the page is based on a blueprint.
+
+>[!TIP]
+>
+>See the document [Content Inheritance in the Universal Editor](/help/sites-cloud/authoring/universal-editor/inheritance.md) for details about inheritance, MSM, and language copies.
 
 ## Additional Resources {#additional-resources}
 
