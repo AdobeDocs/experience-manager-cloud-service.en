@@ -189,7 +189,7 @@ Content Advisor provides the same filtering capabilities within your host Adobe 
 
 If you do not have filters set up in Assets view via filter schema, Content Advisor displays out-of-the-box filters including File Type, File Format, Asset Status, File Size, Image Width, Image Height, Modified Date, and Created Date.
 
-Custom filterschema is supported for Assets (Files) but not yet supported for Folders and Collections.
+Custom filter schema is supported for Assets (Files) but not yet supported for Folders and Collections.
 
 ### Access and reuse recent and saved searches {#saved-searches-content-advisor}
 
