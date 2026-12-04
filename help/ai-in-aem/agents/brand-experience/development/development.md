@@ -142,7 +142,7 @@ You access the Development Agent through the AI Assistant found in user interfac
 
     ![AI Assistant icon on the toolbar](/help/implementing/cloud-manager/assets/ai-assistant-icon.png)
 
-    See also [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+    See also [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md). <!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
 
 1. In the **AI Assistant** panel text box near the bottom, type your question or prompt, then press `Enter` or click ![Send icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Send_18_N.svg).
 
