@@ -11,7 +11,7 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# Use AEM Content Advisor with the browser extension {#content-advisor-browser-extension}
+# Use AEM Content Advisor with the browser extension (Beta) {#content-advisor-browser-extension}
 
 Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension.
 
