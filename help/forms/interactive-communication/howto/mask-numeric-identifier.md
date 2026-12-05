@@ -9,9 +9,9 @@ badgeSaas: label="AEM Forms" type="Positive" tooltip="Applies to AEM Forms."
 
 # Mask numeric values in AEM Forms {#mask-numeric-values}
 
->[!NOTE]
+>[!TIP]
 >
->Configure how numeric values are masked using plain language. Describe the digits to keep visible and the masking format you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=mask-numeric-identifier) to get started.
+>**Configure how numeric values are masked with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the digits to keep visible and the masking format you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=mask-numeric-identifier) to get started.
 
 Numeric display masking in the Interactive Communication Editor in Adobe Experience Manager (AEM) Forms replaces selected digits with asterisks (`*`) on the design canvas. It changes the displayed presentation, not the underlying numeric value. Apply a display pattern to a Numeric Field to keep selected trailing digits visible or mask all significant digits.
 

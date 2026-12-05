@@ -19,9 +19,9 @@ role_v2:
 ---
 # Text Box Component in Interactive Communication Editor
 
->[!NOTE]
+>[!TIP]
 >
->Add and refine text boxes in plain language. Describe the wording, placement, and formatting you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=text-box) to get started.
+>**Add and refine text boxes with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the wording, placement, and formatting you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=text-box) to get started.
 
 ## 1. Overview
 

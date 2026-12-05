@@ -19,9 +19,9 @@ role_v2:
 ---
 # Getting Started with Interactive Communication (IC) Editor
 
->[!NOTE]
+>[!TIP]
 >
->Start creating and refining Interactive Communications in plain language. Describe the document you need, then refine its content and layout through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=getting-started) to get started.
+>**Start creating and refining Interactive Communications with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the document you need, then refine its content and layout through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=getting-started) to get started.
 
 
 The **Interactive Communication (IC) Editor** in Adobe Experience Manager (AEM) Forms allows organizations to design and deliver personalized, data-driven communications such as statements, invoices, and letters across digital and print channels. This guide provides an overview of how to get started — from onboarding to navigating the IC Editor interface.
