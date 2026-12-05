@@ -9,6 +9,10 @@ badgeSaas: label="AEM Forms" type="Positive" tooltip="Applies to AEM Forms."
 
 # Format field captions with rich text in AEM Forms
 
+>[!NOTE]
+>
+>Format field captions in plain language. Describe the caption text and font styles you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=format-field-captions-with-rich-text) to get started.
+
 Rich-text caption formatting in the Adobe Experience Manager (AEM) Forms Interactive Communication Editor lets you style an entire field label or selected words independently of the field value. A caption identifies the information a field contains, such as an account number or a payment amount. The field value is the corresponding information, which can be entered directly or supplied through [data binding](/help/forms/interactive-communication/configure-data-binding.md).
 
 For example:

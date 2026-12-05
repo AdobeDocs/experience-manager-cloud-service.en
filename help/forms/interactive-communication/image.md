@@ -19,6 +19,10 @@ role_v2:
 ---
 # Image Component in Interactive Communication Editor 
 
+>[!NOTE]
+>
+>Add and arrange images in your Interactive Communication using plain language. Describe the image, size, and placement you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=image) to get started.
+
 
 ## 1. Introduction 
 

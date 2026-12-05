@@ -20,6 +20,10 @@ role_v2:
 
 # Configure Accessibility in Interactive Communication Editor
 
+>[!NOTE]
+>
+>Configure Interactive Communication accessibility using plain language. Describe the reading roles, screen reader text, and tab order you need, then refine the settings through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=accessibility-ic-editor) to get started.
+
 ## Overview
 
 IC Editor (short for [Interactive Communication Editor](/help/forms/interactive-communication/introduction.md)) lets you configure how assistive technologies, such as screen readers (for example, NVDA or JAWS), interpret a document, so interactive communications comply with accessibility standards such as WCAG 2.2 (web accessibility), PDF/UA (PDF-specific accessibility), and Section 508 (U.S. federal accessibility requirements).

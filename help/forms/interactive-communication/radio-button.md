@@ -19,6 +19,10 @@ role_v2:
 ---
 # Radio Button Component in Interactive Communication Editor 
 
+>[!NOTE]
+>
+>Create single-choice groups in plain language. Describe the radio button options and layout you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=radio-button) to get started.
+
 
 ## 1. Introduction 
 
