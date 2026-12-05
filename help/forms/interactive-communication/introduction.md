@@ -20,6 +20,10 @@ role_v2:
 
 # Introduction to Interactive Communication Editor
 
+>[!NOTE]
+>
+>Create and refine Interactive Communications in plain language. Describe the content or changes you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=introduction) to get started.
+
 | Version | Article link |
 | -------- | ---------------------------- |
 | AEM as a Cloud Service |   This article                |

@@ -20,6 +20,10 @@ role_v2:
 
 # Create an Interactive Communication
 
+>[!NOTE]
+>
+>Create an Interactive Communication from a plain-language description, a brief, an enabled template, a PDF, or an image. Describe the document you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=create-interactive-communication) to get started.
+
 
 Interactive communication enables you to create, manage, and deliver personalized and interactive communications, including customer service, billing, onboarding documents, offer letters, account updates, and more. It is designed to support any scenario where dynamic, user-specific content enhances the communication experience across industries.
 

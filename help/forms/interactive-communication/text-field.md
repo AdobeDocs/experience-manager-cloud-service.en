@@ -19,6 +19,10 @@ role_v2:
 ---
 # Text Field component in Interactive Communication Editor 
 
+>[!NOTE]
+>
+>Add and update text fields in plain language. Describe the labels, values, formatting, or bindings you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=text-field) to get started.
+
 
 ## 1. Introduction 
 
