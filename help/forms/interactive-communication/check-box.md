@@ -19,9 +19,9 @@ role_v2:
 ---
 # Check Box Component in Interactive Communication Editor 
 
->[!NOTE]
+>[!TIP]
 >
->Add and configure check boxes in plain language. Describe the labels, selection behavior, and layout you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=check-box) to get started.
+>**Add and configure check boxes with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the labels, selection behavior, and layout you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=check-box) to get started.
 
 
 ## 1. Introduction 

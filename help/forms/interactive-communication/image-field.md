@@ -19,9 +19,9 @@ role_v2:
 ---
 # Image Field Component in Interactive Communication Editor 
 
->[!NOTE]
+>[!TIP]
 >
->Add and configure image fields in plain language. Describe the image field's label, layout, and data binding in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=image-field) to get started.
+>**Add and configure image fields with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the image field's label, layout, and data binding in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=image-field) to get started.
 
 
 ## 1. Introduction 

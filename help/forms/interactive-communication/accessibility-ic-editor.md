@@ -20,9 +20,9 @@ role_v2:
 
 # Configure Accessibility in Interactive Communication Editor
 
->[!NOTE]
+>[!TIP]
 >
->Configure Interactive Communication accessibility using plain language. Describe the reading roles, screen reader text, and tab order you need, then refine the settings through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=accessibility-ic-editor) to get started.
+>**Configure Interactive Communication accessibility with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the reading roles, screen reader text, and tab order you need, then refine the settings through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=accessibility-ic-editor) to get started.
 
 ## Overview
 

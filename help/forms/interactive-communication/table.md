@@ -19,9 +19,9 @@ role_v2:
 ---
 # Table Component in Interactive Communication Editor 
 
->[!NOTE]
+>[!TIP]
 >
->Create and edit Interactive Communication tables in plain language. Describe the columns, rows, content, and styling you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=table) to get started.
+>**Create and edit Interactive Communication tables with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the columns, rows, content, and styling you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=table) to get started.
 
 
 ## 1. Introduction 
