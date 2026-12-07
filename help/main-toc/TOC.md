@@ -1283,7 +1283,7 @@ user-guide-title: AEM as a Cloud Service
         + {hide-from-toc} [Content Create](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-create)
         + {hide-from-toc} [Figma to Visual Content Fragments](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/figma-to-visual-content-fragments)
         + {hide-from-toc} [Communication Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/communication-creation.md)
-        + [{hide-from-toc} Form Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/form-creation.md)
+        + {hide-from-toc} [Form Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/form-creation.md)
     + {hide-from-toc} Content Advisor Agent {#content-advisor}
       + {hide-from-toc} [Overview](/help/ai-in-aem/agents/content-advisor/overview.md)
       + {hide-from-toc} [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md)
