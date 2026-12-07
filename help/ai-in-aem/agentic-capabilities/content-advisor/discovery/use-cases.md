@@ -432,18 +432,6 @@ Asset metadata includes asset path, Format, Size, Dimensions, Description, Creat
 >
 >The [Dynamic Media URL](/help/assets/dynamic-media/dynamic-media.md) field displays in the search results only if the asset is published and you have a valid Dynamic Media license. Similarly, [Dynamic Media with OpenAPI URL](/help/assets/dynamic-media-open-apis-overview.md) field displays only if the asset is approved, you have a valid Dynamic Media license, and Dynamic Media with OpenAPI is enabled for your AEM as a Cloud Service instance.
 
-<!--
-
-### Content Fragments {#discovery-agent-search-results-content-fragments}
-
-The content discovery agent provides full-text search capabilities for Content Fragments, returning the top results that best match the specified prompt. Each result includes Content Fragment name along with key metadata fields such as Content Fragment path, creator, creation date, variations, last modifier, and last modified date fields.
-
-![Search Content Fragments using content discovery agent](/help/ai-in-aem/agents/content-advisor/assets/search-content-fragments-discovery-agent.png)
-
-You can click the Content Fragment path to seamlessly navigate to the Content Fragment location within AEM.
-
--->
-
 ## Content Discovery Agentic Capability for Content Hub assets {#content-discovery-agentic-capability-availability-within-content-hub}
 
 You can use the Content Discovery Agentic Capability in [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to discover approved assets available in Content Hub. The capability retrieves these assets from the delivery repository. To use the Content Discovery Agentic Capability with Content Hub assets, your Content Hub environment must use the latest search stack, which also provides AI Search and sorting capabilities. Adobe is rolling out the latest search stack to Content Hub customers in phases. If AI Search is available in your Content Hub interface, you can use the Content Discovery Agentic Capability in Coworker to discover approved assets available in Content Hub.
