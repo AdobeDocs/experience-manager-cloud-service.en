@@ -67,7 +67,7 @@ Generative AI is used throughout AEM:
 
 ## AI in AEM as a Cloud Service
 
-Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md). 
 
 ## Further Information {#further-information}
 
