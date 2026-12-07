@@ -27,7 +27,7 @@ See also the [current release notes for Adobe Experience Manager as a Cloud Serv
 
 The release date for Cloud Manager 2026.12.0 in AEM as a Cloud Service is Thursday, December 3, 2026. 
 
-The next planned release is Thursday, January 22, 2027.
+The next planned release is Thursday, January 21, 2027.
 
 
 ## New features - Cloud Manager {#cloud-manager-whats-new}
