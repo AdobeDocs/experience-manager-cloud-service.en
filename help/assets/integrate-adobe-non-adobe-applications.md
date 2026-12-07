@@ -22,10 +22,11 @@ Content Advisor brings intelligent, context-aware discovery directly into the au
 
 Adobe Experience Manager (AEM) Assets also integrates natively with Adobe Express, allowing you to discover, access, and use assets from AEM Assets directly within the Express interface using Content Advisor. For more information, see [Use Content Advisor to access AEM Assets in Adobe Express](/help/assets/native-integration-adobe-express.md).
 
-
 ## Prerequisites {#prerequisites}
 
 * Access to an AEM Assets as a Cloud Service environment.
+
+* You must be a Collaborator user, Power user, or Administrator to access Content Advisor. Limited users cannot access Content Advisor. See [Available user types and privileges](/help/assets/assets-ultimate-overview.md#available-user-types).
 
 * Access to an AEM Sites environment with authored Content Fragments (required only for working with Content Fragments). This is not required for accessing binary assets or AEM Assets.
 
@@ -35,7 +36,7 @@ Content Advisor helps you discover relevant content using intelligent, context-a
 
 >[!IMPORTANT]
 > 
->Ensure that you select an **author** repository from the **Repository** drop-down list. A **delivery** repository does not display Content Advisor features. 
+>Ensure that you select an **author** repository from the **Repository** drop-down list. A **delivery** repository does not display all Content Advisor features. 
 >
 > In addition, the **delivery** repository does not have content organized in folders and collections. The content is displayed at the root level in a flat structure.
 
@@ -124,6 +125,10 @@ Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select t
 
 You must have a valid AEM Dynamic Media license to view the Dynamic Media tab.
 
+>[!NOTE]
+>
+>The Dynamic Media tab is also available when you select a **delivery** repository, but it displays only Dynamic Media with OpenAPI renditions. Dynamic Media Scene7 renditions are available only for **author** repositories.
+
 ![View Dynamic Media renditions](assets/content-advisor-dm-renditions.png)
 
 Click the ![preview icon](assets/do-not-localize/preview-icon.svg) icon to preview the rendition or click the rendition name and click **[!UICONTROL Select]** to make the rendition available in your host application.
@@ -156,13 +161,35 @@ Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select t
 
 Content Advisor displays properties (metadata) for files in a read-only view. The properties are not displayed for collections and folders.
 
+### View asset relations consistent with Assets view {#asset-relations-content-advisor}
+
+Content Advisor displays the asset relations defined in Assets view, so you can see which assets are the source of an asset, which assets are derived from it, and which other assets are related to it. This helps you find the right version or companion asset, such as a high-resolution source file or an approved derivative, without leaving your host Adobe application or searching for each asset separately.
+
+![Asset relations in Content Advisor for Adobe Express](assets/content-advisor-asset-relations.png)
+
+To view asset relations in [Adobe Express](/help/assets/native-integration-adobe-express.md):
+
+1. In Adobe Express, click **[!UICONTROL Assets]** in the left rail to open Content Advisor.
+
+1. Browse or search for an asset, and click the asset card to open its details.
+
+1. Select **[!UICONTROL Asset Relations]** from the **[!UICONTROL Info]** drop-down list. Content Advisor displays the related assets grouped under **[!UICONTROL Source]**, **[!UICONTROL Derived]**, and **[!UICONTROL Other]**. If no relations exist for the asset, Content Advisor displays the **Asset has no relations yet** message.
+
+1. Click a related asset to add it to your design.
+
+Asset relations display in a read-only view in Content Advisor. To relate or unrelate assets, use Assets view. For more information, see [Asset relations](/help/assets/asset-relations-for-assets-view.md).
+
+>[!IMPORTANT]
+>
+>Asset relations in Content Advisor are currently available only in Adobe Express.
+
 ### Access filters consistent with Assets view {#filters-content-advisor}
 
 Content Advisor provides the same filtering capabilities within your host Adobe application that are  available in the Assets view, enabling you to refine assets using predefined filters. Same filtering capabilities as available in Assets view also apply to the filters specific to content types, such as files, folders, and collections. This ensures a consistent asset discovery experience and helps you efficiently locate relevant assets within your host Adobe application.
 
 If you do not have filters set up in Assets view via filter schema, Content Advisor displays out-of-the-box filters including File Type, File Format, Asset Status, File Size, Image Width, Image Height, Modified Date, and Created Date.
 
-Custom filterschema is supported for Assets (Files) but not yet supported for Folders and Collections.
+Custom filter schema is supported for Assets (Files) but not yet supported for Folders and Collections.
 
 ### Access and reuse recent and saved searches {#saved-searches-content-advisor}
 

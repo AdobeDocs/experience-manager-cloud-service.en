@@ -34,7 +34,6 @@ This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
 * [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
-* [Generate Variations](#generate-variations-ai) to use the Generative AI to accelerate content creation based on prompts.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
 * Ability to [view, and open, associated language copies](#view-language-copies) in the editor.
@@ -108,7 +107,6 @@ In the left panel you can see:
 
 * the list of **[Variations](#variations)** that have been created for this fragment:
   * **Main** is the Variation that is present when the Content Fragment is first created, you can add others later
-  * you can use [Generate Variations](#generate-variations-ai) to use a prompt based template that Adobe has created for a specific use case.
   * you can also [create a Variation](#create-variation)
 * the **Fields** within the fragment, and its variations:
   * the icon indicates the [Data Type](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)
@@ -153,8 +151,6 @@ From the editor you can:
 
 * [Create variations](#create-variation) of the **Main** content
 
-* [Use Generate Variations AI](#generate-variations-ai) to use Generative AI to use a prompt based template that Adobe has created for a specific use case.
-
 * Select the required variation for editing the content
 
 * [Rename your variation](#rename-variation)
@@ -194,14 +190,6 @@ To rename a **Variation**:
 1. Update the variation **Title**.
 
 1. Either press **Return** or move to another field to auto-save the change. The title is updated in the **Variations** panel on the left.
-
-### Create variations using GenAI with Generate Variations {#generate-variations-ai}
-
-Use Generative Variations to leverage Generative AI to accelerate content creation.
-
-Open the Content Fragment Editor to find the entry point to Generate Variations.
-
-See [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) to learn more.
 
 ### Delete a variation {#delete-variation}
 
@@ -299,24 +287,32 @@ For example, a scenario where the variation content had been completely rewritte
 
 [Fragment References](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#fragment-reference) can be used to:
 
-* [create a reference to an existing Content Fragment](#create-reference-existing-content-fragment)
-* [create a Content Fragment, and then reference it](#create-reference-content-fragment)
+* create a reference to an existing Content Fragment
+* create a Content Fragment, and then reference it
 
-#### Create a reference to an existing Content Fragment {#create-reference-existing-content-fragment}
+#### Add a Fragment Reference {#add-a-fragment-reference}
 
-To create a reference to an existing Content Fragment:
+Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
 
-1. Select the field.
-1. Select **Add existing fragment**. 
-1. Select your required fragment from the fragment selector.
+![Content Fragment Editor - Add Fragment Reference options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-references.png)
 
-   >[!NOTE]
-   >
-   >You are allowed to select only one fragment at a time.
+* when the minimum requirements are not fulfilled a message is shown
+* add additional entries with both the **Add entry** and **Select existing** actions
 
-#### Create a Content Fragment, and reference {#create-reference-content-fragment}
+  * **Select existing** opens the Fragment Advisor directly
+  * **Add entry** allows you to directly enter a path to the fragment, to open the Fragment Advisor via **Browse content**, or to **[Create Content Fragment](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment)** and reference the new fragment
 
-Alternatively you can [select **Create new fragment** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+  The Fragment Advisor allows you to browse and select a Content Fragment:
+
+  ![Content Fragment Editor - Fragment Advisor](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-reference-advisor.png)
+
+  >[!NOTE]
+  >
+  >You are allowed to select only one fragment at a time.
+
+* [select **Create new** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+
+* once the maximum number of references for a field is reached, the options are disabled
 
 ### Content References {#content-references}
 
@@ -356,8 +352,9 @@ In **Content Reference** fields you can:
 
 Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
 
-![Content Fragment Editor - Add asset options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-references.png)
+![Content Fragment Editor - Add Content Fragment options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-references.png)
 
+* when the minimum requirements are not fulfilled a message is shown
 * add additional entries with both the **Add entry** and **Select existing** actions
 
   * **Select existing** opens the Content Advisor directly
