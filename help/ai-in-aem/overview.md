@@ -30,29 +30,13 @@ role_v2:
 
 Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences.
 
-<!-- CQDOC-23874 - needs adjustment? -->
-
 ## AEM Agentic Capability use cases in Coworker {#aem-use-cases-in-coworker}
 
 From agents to skills, for more information see:
 
-* [Adobe Experience Manager skills in Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview)
+* [Adobe Experience Manager skills in Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows)
 
-* [Agentic Capabilities in AEM](/help/ai-in-aem/agentic-capabilities/overview.md)
-
-<!--
-## Agentic AI in AEM {#agentic-ai-in-aem}
-
-AEM provides a range of [agents](/help/ai-in-aem/agents/overview.md) to accelerate your content creation and automatically orchestrate changes:
-
-* [Brand Experience Agent](/help/ai-in-aem/agents/brand-experience/overview.md) 
-* [Content Advisor Agent](/help/ai-in-aem/agents/content-advisor/overview.md)
-* [Governance Agent](/help/ai-in-aem/agentic-capabilities/brand-governance/overview.md)
-
-## AI Assistant {#ai-assistant}
-
-The [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) offers a conversational interface designed to streamline finding answers to your AEM-related queries.
--->
+* [Agentic Capabilities, and Agents, in AEM](/help/ai-in-aem/agentic-capabilities/overview.md)
 
 ## Generative AI in AEM {#generative-ai-in-aem}
 
@@ -64,18 +48,6 @@ Adobe Generative AI for Adobe Experience Manager (AEM) as a Cloud Service enable
 * **Continually optimized** - Run experiments to determine which variations perform best and use insights to improve future AI-generated content.
 
 Generative AI is used throughout AEM:
-
-* [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md)
-
-  Generate Variations uses generative AI to create content variations based on your input. After creating variations, you can use the content on your website and also measure their success using the Experimentation functionality of Edge Delivery Services.
-
-  * [The previous version Generate Variations](/help/generative-ai/generate-variations.md) outside of the editor remains available.
-
-    >[!NOTE]
-    >
-    >It is recommended that you access [Generate Variations integrated into AEM editors](/help/generative-ai/generate-variations-integrated-editor.md), as the previous version will be deprecated in the future.
-    
-  * [Release Notes for Generate Variations](/help/generative-ai/release-notes-generate-variations.md)
 
 * [Content Hub Overview](/help/assets/product-overview.md)
 
@@ -92,10 +64,10 @@ Generative AI is used throughout AEM:
 * [AEM Content AI](https://experienceleague.adobe.com/en/docs/experience-manager-content-ai/using/introduction)
 
   AEM Content AI helps brands maintain accurate, current, and on-brand content as AI systems increasingly represent their messages, providing AI-assisted authoring, natural-language content discovery, and brand-aware generation for both human and AI-driven experiences.
-   
-<!-- 
-  * [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/aem-ai-assistant.md)
--->
+
+## AI Assistant {#ai-assistant}
+
+The [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) offers a conversational interface designed to streamline finding answers to your AEM-related queries.
 
 ## Further Information {#further-information}
 

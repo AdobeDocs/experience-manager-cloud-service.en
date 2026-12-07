@@ -20,6 +20,10 @@ role_v2:
 
 # Unbound Variable Component in Interactive Communication Editor
 
+>[!TIP]
+>
+>**Create and configure unbound variables with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the variable types, default values, and formatting you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=unbound-variable) to get started.
+
 
 ## 1. Introduction
 

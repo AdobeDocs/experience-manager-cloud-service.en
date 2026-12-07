@@ -4,6 +4,8 @@ description: Use AI Assistant to help you find answers, and troubleshoot for the
 solution: Experience Manager
 feature: Authoring, AI Assistant, AI Tools
 role: Admin, Developer, User
+hide: true
+index: false
 exl-id: 81e7b1ac-50d0-4547-8622-bf145ebc3dc0
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
@@ -23,6 +25,16 @@ role_v2:
     internal-label: User
 ---
 # AI Assistant in AEM {#about-ai-assistant-in-aem}
+
+<!--
+CQDOC-24347 (and CQDOC-24379 and CQDOC-24021)
+
+The ToC entry for this file is under AI in AEM.
+
+It is now flagged as hidden - a result of the Coworker changes. See CQDOC-24379, CQDOC-24347, and CQDOC-24021.
+
+When this page is unpublished and deleted the ToC entry should be removed.
+-->
 
 The AI Assistant in Adobe Experience Manager (AEM) offers a conversational interface designed to streamline finding answers to your AEM-related queries. It helps you get instant answers to your AEM product-related questions (*available to all users*) and automate support ticket creation (*available to Support Admins*). 
 
