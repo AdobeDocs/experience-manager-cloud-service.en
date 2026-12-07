@@ -376,12 +376,6 @@ Starting in January, lower environments will be upgraded to the Java 25 runtime 
 
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. Learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
-#### OpenTelemetry for Application Performance Monitoring (APM) (Limited Availability) {#otel}
-
-Now in Limited Availability (see note below for access), AEM as a Cloud Service supports [OpenTelemetry](/help/implementing/developing/introduction/opentelemetry-apm-integration.md). OTel is an open, industry-standard way to get traces, metrics, and logs together, sent to the APM provider of your choice. Also see advanced [custom instrumentation](/help/implementing/developing/introduction/opentelemetry-custom-instrumentation.md) documentation and [tutorials](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem).
-
-To get on the list for access, email [aemcs-otel-access@adobe.com](mailto:aemcs-otel-access@adobe.com), describing where you intend to ingest the data.
-
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}
 
 #### Update your Allowlists with Additional Adobe-managed CDN IP Addresses {#cdn-ips}
@@ -397,9 +391,9 @@ New egress IP addresses are being added on January 11, 2027, at 00:00 UTC. If yo
 
 If you don't allowlist the CDN's IP addresses, no action is required.
 
-#### Mandatory migration from Adobe's built-in APM integration (New Relic) to OpenTelemetry {#otel-migration}
+#### Adobe's built-in APM integration (New Relic) disabled in favor of OpenTelemetry {#otel-migration}
 
-OpenTelemetry (OTel) is replacing Adobe's built-in APM integration (New Relic), which will be disabled at the end of **November 2026**. If your organization is using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
+OpenTelemetry (OTel) has been disabled as of **December 7, 2026**. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
 #### Deprecation of Domain-specific AEM MCP Server {#domain-mcp-deprecation}
 
