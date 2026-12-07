@@ -30,29 +30,13 @@ role_v2:
 
 Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences.
 
-<!-- CQDOC-23874 - needs adjustment? -->
-
 ## AEM Agentic Capability use cases in Coworker {#aem-use-cases-in-coworker}
 
 From agents to skills, for more information see:
 
 * [Adobe Experience Manager skills in Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows)
 
-* [Agentic Capabilities in AEM](/help/ai-in-aem/agentic-capabilities/overview.md)
-
-<!--
-## Agentic AI in AEM {#agentic-ai-in-aem}
-
-AEM provides a range of [agents](/help/ai-in-aem/agents/overview.md) to accelerate your content creation and automatically orchestrate changes:
-
-* [Brand Experience Agent](/help/ai-in-aem/agents/brand-experience/overview.md) 
-* [Content Advisor Agent](/help/ai-in-aem/agents/content-advisor/overview.md)
-* [Governance Agent](/help/ai-in-aem/agentic-capabilities/brand-governance/overview.md)
-
-## AI Assistant {#ai-assistant}
-
-The [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) offers a conversational interface designed to streamline finding answers to your AEM-related queries.
--->
+* [Agentic Capabilities, and Agents, in AEM](/help/ai-in-aem/agentic-capabilities/overview.md)
 
 ## Generative AI in AEM {#generative-ai-in-aem}
 
@@ -80,10 +64,10 @@ Generative AI is used throughout AEM:
 * [AEM Content AI](https://experienceleague.adobe.com/en/docs/experience-manager-content-ai/using/introduction)
 
   AEM Content AI helps brands maintain accurate, current, and on-brand content as AI systems increasingly represent their messages, providing AI-assisted authoring, natural-language content discovery, and brand-aware generation for both human and AI-driven experiences.
-   
-<!-- 
-  * [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/aem-ai-assistant.md)
--->
+
+## AI Assistant {#ai-assistant}
+
+The [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) offers a conversational interface designed to streamline finding answers to your AEM-related queries.
 
 ## Further Information {#further-information}
 

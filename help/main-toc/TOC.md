@@ -1274,24 +1274,8 @@ user-guide-title: AEM as a Cloud Service
       + [Experience Context](/help/ai-in-aem/agentic-capabilities/brand-governance/experience-context.md)
       + [How to Import a Brand Policy](/help/ai-in-aem/agentic-capabilities/brand-governance/how-to-import-a-brand-policy.md)
       + [Brand Governance use cases](/help/ai-in-aem/agentic-capabilities/brand-governance/use-cases.md)
-  + Agents in AEM {#agents}
-    + [Overview](/help/ai-in-aem/agents/overview.md)
-    + Brand Experience Agent {#brand-experience}
-      + [Overview](/help/ai-in-aem/agents/brand-experience/overview.md)
-      + Experience Production Agent {#experience-production}
-        + [Overview](/help/ai-in-aem/agents/brand-experience/experience-production/overview.md)
-        + [Content Update](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-update)
-        + [Content Create](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-create)
-        + [Figma to Visual Content Fragments](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/figma-to-visual-content-fragments)
-        + [Communication Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/communication-creation.md)
-        + [Form Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/form-creation.md)
-    + Content Advisor Agent {#content-advisor}
-      + [Overview](/help/ai-in-aem/agents/content-advisor/overview.md)
-      + [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md)
-      + [Content Optimization Agent](/help/ai-in-aem/agents/content-advisor/content-optimization.md)
-  <!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
-  + AI Assistant {#ai-assistant}
-    + [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
+  + {hide-from-toc} AI Assistant {#ai-assistant}
+    + {hide-from-toc} [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
   + Forms Experience Builder {#forms-experience-builder}
     + [Forms Experience Builder - Overview](/help/forms/experience-builder/product-overview.md)
     + [Getting started with Forms Experience Builder](/help/forms/experience-builder/forms-experience-builder-getting-started.md)

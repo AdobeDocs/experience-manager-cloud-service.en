@@ -19,6 +19,10 @@ role_v2:
 ---
 # Signature Field Component in Interactive Communication Editor
 
+>[!TIP]
+>
+>**Add and configure signature fields with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the labels, placement, and appearance you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=signature-field) to get started.
+
 ## 1. Overview of Signature Field
 
 The Signature Field component adds a digital signature placeholder to a form, and lets you lock some or all fields as read-only once that signature is applied, protecting data integrity after signing. At design time, the field renders as a static, non-interactive box with a caption in the Interactive Communication (IC) editor. It does not capture a live signature inside the editor. The actual e-signing happens later, when the generated PDF is opened and signed in Adobe Acrobat (or another compatible e-sign client), outside the IC editor. To sign the field, the generated PDF must be an interactive PDF; signature fields can't be signed in a flattened or non-interactive PDF output.
