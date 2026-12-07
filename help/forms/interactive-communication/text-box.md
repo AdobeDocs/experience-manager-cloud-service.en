@@ -19,6 +19,10 @@ role_v2:
 ---
 # Text Box Component in Interactive Communication Editor
 
+>[!TIP]
+>
+>**Add and refine text boxes with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the wording, placement, and formatting you need in your Interactive Communication, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=text-box) to get started.
+
 ## 1. Overview
 
 The **Text Box** component in the Interactive Communication Editor of Adobe Experience Manager (AEM) Forms allows authors to input and display text content within a communication. It is one of the most fundamental and widely used components, commonly used to collect names, comments, feedback, or custom data when designing interactive communications or communication fragments.

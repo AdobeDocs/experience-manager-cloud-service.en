@@ -9,7 +9,11 @@ role: User, Developer
 
 Create and update [Interactive Communications (IC)](/help/forms/interactive-communication/introduction.md) in Adobe Experience Manager (AEM) Forms by telling Adobe CX Enterprise Coworker what you need in plain language, then refine the result through conversation. Start from a description, an approved brief, an enabled template, a PDF, or an image. Request bulk changes or insert sections between existing panels, then review and save the result in the IC Editor.
 
-Use these capabilities for documents such as account statements, renewal notices, and service records. For example, you can add a maintenance log to an existing service record and bind its fields to an attached data model. This article focuses on the print, or Document of Record, channel, rather than the data-collection forms covered in [Forms agentic capabilities](forms-use-cases.md).
+Use these capabilities for documents such as account statements, renewal notices, and service records. For example, you can add a payment summary to a credit card statement and bind its Notes field to an attached data model. This article focuses on the print, or Document of Record, channel, rather than the data-collection forms covered in [Forms agentic capabilities](forms-use-cases.md).
+
+![Coworker creates a fictional SecurBank credit card statement, then adds a payment reminder and teal headings. Blue outlines identify the plain-language prompts.](assets/coworker-ic-credit-card-statement.gif)
+
+[View the final statement as a static image](assets/coworker-ic-credit-card-statement.png).
 
 >[!NOTE]
 >
@@ -83,7 +87,7 @@ If a brief leaves material choices open, review the complete proposed content be
 
 ## Common use cases and sample prompts {#use-cases-prompts-ic}
 
-Explore the capabilities below, then use the sample prompts as starting points. Replace section and field names with those in your communication.
+Explore the capabilities below, then use the sample prompts as starting points. The screenshots use the fictional SecurBank credit card statement shown above. Each demonstrates a separate task, not a single sequence. Replace section and field names with those in your communication.
 
 ### Create an Interactive Communication {#create-communication-ic}
 
@@ -101,16 +105,16 @@ You do not need to open an existing IC to create one. Review reconstructed text 
 
 Sample prompts:
 
-* **Start empty:** Create a new IC named securbank-service-record, titled SecurBank Service Record, in the securbank folder. Use the default template.
+* **Start empty:** Create a new IC named securbank-card-statement, titled SecurBank Credit Card Statement, in securbank. Use the default template.
 * **Discover templates:** Which enabled Interactive Communication templates are available on my AEM environment?
-* **Use a named template:** Create a separate new IC titled Quarterly Statement from the Quarterly Statement template.
-* **Use a brief:** Create a separate new service record with a heading Service details and blank fields labeled Equipment name, Technician, and Inspection date. Leave all values empty.
+* **Use a named template:** Create a separate new IC titled SecurBank Credit Card Statement from the Credit Card Statement template.
+* **Use a brief:** Create a separate new credit card statement with Account summary, Transactions, and Payment details. Use only the supplied content.
 
 If a named template is unavailable, Coworker offers available alternatives rather than silently substituting one. For background on template authoring, see [Create an Interactive Communication template](/help/forms/interactive-communication/create-interactive-communication-template.md).
 
-After creation, open the IC in the editor to review and refine it. The SecurBank example below includes subsequent branding and content edits.
+After creation, open the IC in the editor to review and refine it. The example below shows a read-only check of the already-created statement: "In this IC, confirm title and table size. One sentence." The GIF above shows its creation and refinement.
 
-![Created SecurBank Service Record open in the IC Editor after adding branding and content.](assets/coworker-ic-creation.png)
+![Coworker checks the title and seven-row, three-column table of the already-created SecurBank Credit Card Statement.](assets/coworker-ic-creation.png)
 
 ### Build an IC from an image or PDF {#build-from-source-ic}
 
@@ -121,14 +125,14 @@ To start from a template, ask Coworker to create a new IC from an enabled templa
 Sample prompts:
 
 * **Create a communication:** Create a separate new IC from the attached PDF.
-* **Add missing content:** Add only Service details from this image below the header. Keep Technician and Inspection date blank; shift lower panels and preserve existing content.
-* **Limit the scope:** Update only the service introduction to match the attached PDF. Leave the equipment details and the rest of the communication unchanged.
-* **Use a template with an image:** In this IC created from the Service Record template, add only the missing Service details section from the attached image. Preserve the existing content, template headers and footers, and content and layout locks.
-* **Use a template with a PDF:** In this IC created from the Service Record template, update only the editable body content of Service details to match the attached PDF. Preserve the template headers, footers, and locked content. Do not modify the source template.
+* **Add missing content:** Add Customer support from this image below Payment details. Keep other content.
+* **Limit the scope:** Update only the payment reminder to match the attached PDF. Keep other content.
+* **Use a template with an image:** In this IC created from the Credit Card Statement template, add Customer support from the image. Preserve existing content, template headers and footers, and locks.
+* **Use a template with a PDF:** In this IC created from the Credit Card Statement template, update only editable Payment details from the PDF. Preserve template headers, footers, and locked content. Do not modify the template.
 
 Image and PDF workflows depend on usable source extraction. Review reconstructed text, component types, tables, and pagination; these examples do not promise an exact visual replica.
 
-![SecurBank Service details reconstructed from an image, with blank Technician and Inspection date fields.](assets/coworker-ic-source-reconstruction.png)
+![Customer support heading and text added below Payment details in the SecurBank credit card statement from an attached image.](assets/coworker-ic-source-reconstruction.png)
 
 ### Inspect the current communication {#inspect-communication-ic}
 
@@ -136,11 +140,11 @@ Ask about the open document before planning an edit. Coworker can inspect its st
 
 Sample prompts:
 
-* In the open IC, summarize section order, input fields and table size in three bullets. No IDs or measurements.
+* Inspect this IC: sections, input fields, table size. Three bullets.
 * Which parts of this document are locked?
-* Which equipment detail fields already have data bindings?
+* Which fields already have data bindings?
 
-![Coworker lists SecurBank sections, five input fields, and a table with five columns and six blank body rows.](assets/coworker-ic-inspection.png)
+![Coworker inspects the SecurBank credit card statement, reporting no input fields and a seven-row, three-column Transactions table.](assets/coworker-ic-inspection.png)
 
 ### Add or edit document content {#edit-content-ic}
 
@@ -148,18 +152,18 @@ Add headings, fixed text, entry fields, choices, and grouped sections, or update
 
 Sample prompts:
 
-* **Add text:** Add this text above Equipment details: Use this record to document equipment maintenance. Preserve existing content.
-* **Add its heading:** Add a 12 pt bold charcoal (#171C28) heading Service introduction above that sentence. Keep the sentence and other content unchanged.
-* **Rename a field:** Rename the Equipment name field label to Machine name. Keep its value and data binding unchanged.
-* Add a Service window choice with Morning, Afternoon, and Overnight as the only options. Allow one choice and leave it unanswered.
+* **Add text:** Add 'Review your transactions' above Transactions. Keep other content.
+* **Add a heading:** Add a Payment information heading above Payment details. Keep other content.
+* **Rename a field:** Rename Notes to Payment notes. Keep its value and binding.
+* Add a Delivery preference choice with Postal mail and Email as the only options. Allow one choice and leave it unanswered.
 * Add a blank Signature field and a blank Date field below the approved declaration. Do not prefill either field.
 * **Delete a field:** Remove the obsolete Fax number field, leaving the rest of Contact details unchanged.
-* **Bulk rename:** In Equipment details, rename the Equipment name field label to Machine name and the Work order code field label to Job reference. Preserve both fields' values and data bindings, and leave all other labels unchanged.
+* **Bulk rename:** Rename Account summary to Account details and Payment details to Payment instructions. Preserve other content and formatting.
 * **Bulk delete:** Remove only the Fax number and Pager number fields from Contact details. Preserve the section and every other field.
 
 Deletion and changes to template-owned content remain subject to editor protections. If any target in a bulk request is blocked or its permissions are unclear, Coworker reports the restriction rather than silently changing only the eligible fields. See [Limitations](#limitations-ic) before requesting changes to locked or referenced content.
 
-![Service introduction heading and text added above Equipment details in the SecurBank service record.](assets/coworker-ic-content-editing.png)
+![Review your transactions text added above Transactions in the SecurBank credit card statement.](assets/coworker-ic-content-editing.png)
 
 ### Insert content between panels {#insert-between-panels-ic}
 
@@ -169,14 +173,14 @@ In a positioned layout, Coworker shifts the sections below the insertion point t
 
 Sample prompts:
 
-* **Insert between panels:** Insert Maintenance summary between Equipment details and Maintenance log with one blank Technician field. Match existing styling; shift lower panels and preserve content and bindings.
-* **Clear a default value:** Clear only the Technician value in Maintenance summary. Keep its label and all other content unchanged. Read back the value.
-* **Insert above an existing section:** In the positioned layout, add a Maintenance summary section above Equipment details with a blank Technician field. Shift the sections below it to make room, creating a page if needed. Preserve their content and order.
+* **Insert between panels:** Insert a Payment summary panel between Transactions and Payment details with one blank Notes field. Keep other content.
+* **Clear a default value:** Clear only Notes in Payment summary. Keep its label, binding, and other content.
+* **Insert above an existing section:** Add Payment summary above Payment details with a blank Notes field. Shift lower sections, creating a page if needed. Preserve content and order.
 * **Append on a new page if needed:** Add a Follow-up notes section with one blank Notes field at the end of the open IC. If the last page has no space, create the next page and place the section there.
 
 Insertion remains subject to layout and content locks. Review new field values, affected panels, and page breaks before saving. Page creation here is a Coworker authoring action, not a change to the editor's manual text-overflow settings.
 
-![Maintenance summary inserted between SecurBank Equipment details and Maintenance log, with a blank Technician field.](assets/coworker-ic-panel-insertion.png)
+![Payment summary panel inserted between Transactions and Payment details in the SecurBank statement, with one blank Notes field.](assets/coworker-ic-panel-insertion.png)
 
 ### Create or update a table {#edit-table-ic}
 
@@ -184,11 +188,11 @@ Describe the column order, header, number of body rows, and whether cells should
 
 Sample prompts:
 
-* Add Maintenance log below Equipment details: Date, Task, Technician, Outcome, Notes. Use a bold header and six blank body rows.
-* Add one blank body row at the end of Maintenance log.
-* Remove the Notes column from Maintenance log.
+* Add Transactions with Date, Description, Amount, a bold header, and six blank body rows.
+* Add one blank row to Transactions.
+* Remove the Description column from Transactions.
 
-![SecurBank Maintenance log table with five columns and six blank body rows in the IC Editor.](assets/coworker-ic-table-authoring.png)
+![One blank row added to the SecurBank Transactions table, preserving the Date, Description, and Amount columns and existing records.](assets/coworker-ic-table-authoring.png)
 
 For manual table authoring, see the [Table component](/help/forms/interactive-communication/table.md).
 
@@ -198,14 +202,14 @@ Request supported changes to typography, color, spacing, and component placement
 
 Sample prompts:
 
-* Make the Service introduction heading 12 pt, bold, and charcoal (#171C28). Change nothing else.
-* **Bulk update:** Make Equipment details, Maintenance summary and Maintenance log bold teal (#0296A6). Keep their 12 pt size and positions; change nothing else.
-* Put the Technician and Work order code fields side by side in Maintenance summary.
-* Change only the background fill of Maintenance summary to light gray (#F0F0F0).
+* Make Customer support 12 pt and bold. Keep other content.
+* **Bulk update:** Make Account summary, Transactions and Payment details 12 pt.
+* Make Notes 120 mm wide. Keep its label, value, and binding.
+* Change only Payment summary's background to light gray (#F0F0F0).
 
 Layout and content locks can restrict these changes. If a target is blocked or its permissions are unclear, Coworker reports the restriction rather than silently updating only eligible components. Review the rendered result, especially when text length or placement affects page flow. For inserting sections and handling the resulting shifts, see [Insert content between panels](#insert-between-panels-ic).
 
-![Coworker bulk update makes Equipment details, Maintenance summary, and Maintenance log bold SecurBank teal at 12 pt.](assets/coworker-ic-bulk-update.png)
+![Coworker changes Account summary, Transactions, and Payment details to 12 pt in one request, retaining their teal color.](assets/coworker-ic-bulk-update.png)
 
 ### Bind fields to existing data {#bind-data-ic}
 
@@ -216,16 +220,16 @@ A data model describes the available data structure; it does not supply permissi
 Sample prompts:
 
 * Show the fields available in this communication's attached data model.
-* Bind Technician in Service details to /serviceRecord/technician from the attached model. Keep it blank; change nothing else.
+* Bind Notes to /statement/notes. Keep it blank.
 * Bind the Customer name field to the Customer name property in the attached data model.
-* Add the Customer name and Renewal date fields from the attached data model in a Customer details section. Bind each field to its corresponding model property.
-* **Build from the attached model:** In the open IC, create a Service details section using the supported nonrepeating fields in the attached serviceRecord model. Bind each field to its corresponding model property, leave values blank, and preserve existing content. Show me the proposed field list before making changes.
+* Add Customer name and Payment due date from the attached model to Account summary. Bind each field to its model property.
+* **Build from the attached model:** Propose a Payment summary section using supported nonrepeating fields in the attached statement model. Keep fields blank; wait for approval.
 
 Coworker needs an unambiguous match to a supported model field. Repeating groups, arrays, and unsupported data types are not covered by this model-driven authoring workflow. See [Configure data binding](/help/forms/interactive-communication/configure-data-binding.md) for the manual workflow.
 
-The example below uses a synthetic model with the string property `/serviceRecord/technician`, not a live customer data source.
+The example below uses a synthetic model with the string property `/statement/notes`, not a live customer data source.
 
-![Coworker confirms binding the blank Technician field in SecurBank Service details to /serviceRecord/technician in the attached model.](assets/coworker-ic-data-binding.png)
+![Coworker confirms binding the blank Notes field in the SecurBank Payment summary to /statement/notes in the attached model.](assets/coworker-ic-data-binding.png)
 
 ### Develop content through guided discovery {#guided-discovery-ic}
 
@@ -233,11 +237,11 @@ Start with a business goal when you have not decided the content. Coworker can s
 
 Sample prompts:
 
-* In the open IC, plan a SecurBank service follow-up. Suggest sections; wait for my approval before building.
-* Keep the agreed Maintenance summary section, but replace the proposed preference choices with a single blank Notes field. Show the revised whole plan before making changes.
+* Suggest 3 sections for a printed payment reminder. Wait for approval.
+* Keep Payment summary, but replace the proposed choices with one blank Notes field. Show the revised whole plan before editing.
 * Pause this draft. Keep our agreed content, but do not add anything to the editor yet.
 
-![Coworker pauses at Follow-up Summary choices for the SecurBank service follow-up before building.](assets/coworker-ic-guided-discovery.png)
+![Coworker proposes three sections for a printed payment reminder and waits for approval, leaving the SecurBank statement unchanged.](assets/coworker-ic-guided-discovery.png)
 
 ## Results {#results-ic}
 

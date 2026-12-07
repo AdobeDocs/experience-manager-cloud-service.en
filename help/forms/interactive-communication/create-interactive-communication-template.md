@@ -20,6 +20,10 @@ role_v2:
 
 # Create an Interactive Communication Template
 
+>[!TIP]
+>
+>**Refine Interactive Communication template content and layouts with Adobe CX Enterprise Coworker using plain-language prompts.** Open the template in the editor and describe the changes you need to its headers, footers, or styling, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=create-interactive-communication-template) to get started.
+
 
 Interactive Communication Templates in AEM allow users to define reusable layout structures such as headers, footers, logos, and default styling. These templates serve as a base to create consistent, branded, and efficient communications.
 
