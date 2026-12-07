@@ -34,6 +34,8 @@ Watch a demo, or read the documentation for a deeper dive.
    <ul>
       <li>Track total downloads, unique downloaders, trends, top-performing assets, and detailed download logs.</li>
       <li>Monitor public and private links created and viewed, with sharing trends over time.</li>
+      <li>Analyze searches with results, top search terms, query word count, and filter usage.</li>
+      <li>Measure adoption with active users, peak activity, and page views by portal surface.</li>
    </ul>
 </th>
 <th style="text-align:left">
