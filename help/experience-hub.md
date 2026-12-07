@@ -155,9 +155,9 @@ If no production AEM Cloud Service or Managed Services environments exist, the s
 
 +++
 
-+++**What role does the AI Assistant play in AEM?**
++++**What role does AI play in AEM as a Cloud Service?**
 
-  The AI Assistant in AEM is available to users who have completed prerequisite criteria, providing additional support and insights within the organization.
+  AI is an integral part of Adobe Experience Manager as a Cloud Service. It helps users find information and generate experiences. For more information, see [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
 
 +++
 
@@ -167,8 +167,6 @@ If no production AEM Cloud Service or Managed Services environments exist, the s
 
 +++
 
-## AI Assistant in AEM
+## AI in AEM as a Cloud Service
 
-<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
-
-For customers who have [completed prerequisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access), the AI Assistant in AEM is available to users of their organization. See [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).

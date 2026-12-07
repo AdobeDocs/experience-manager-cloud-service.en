@@ -36,11 +36,9 @@ The Cloud Manager UI is primarily composed of two graphical interfaces:
 >See the [onboarding documentation journey](/help/journey-onboarding/overview.md) for a complete overview of how to get started quickly with AEM as a Cloud Service using Cloud Manager.
 
 
-## AI Assistant in AEM
+## AI in AEM as a Cloud Service
 
-<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
-
-For customers who have [completed pre-requisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access), AI Assistant in AEM is available to users of their organization. See [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
 
 
 ## My Programs Console {#my-programs-console}
