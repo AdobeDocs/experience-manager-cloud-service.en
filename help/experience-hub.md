@@ -3,7 +3,7 @@ title: About Experience Hub
 description: Learn about the Adobe Experience Hub page.
 landing-page-description: Learn about Experience Hub, a centralized starting point for accessing all AEM capabilities.
 solution: Experience Manager
-feature: Authoring, AI Assistant, Central Interface Components, Getting Started, Onboarding, Programs, Workflows
+feature: Authoring, AI in AEM, Central Interface Components, Getting Started, Onboarding, Programs, Workflows
 feature-set: Experience Cloud,Experience Manager Sites,Experience Cloud Services
 role: Admin, Developer, User
 badgeSaas: label="AEM Sites" type="Positive" tooltip="Applies to AEM Sites)."
@@ -18,7 +18,7 @@ feature_v2:
     internal-label: Administration and security
 subfeature_v2:
   - id: bf7fca06-df97-4229-884f-76afcfade5ad
-    internal-label: AI Assistant
+    internal-label: AI Tools
   - id: f551224f-631f-46f8-b8fc-67744f995ba0
     internal-label: Onboarding
 role_v2:
