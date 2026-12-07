@@ -3,7 +3,7 @@ title: About Experience Hub
 description: Learn about the Adobe Experience Hub page.
 landing-page-description: Learn about Experience Hub, a centralized starting point for accessing all AEM capabilities.
 solution: Experience Manager
-feature: Authoring, AI Assistant, Central Interface Components, Getting Started, Onboarding, Programs, Workflows
+feature: Authoring, AI in AEM, Central Interface Components, Getting Started, Onboarding, Programs, Workflows
 feature-set: Experience Cloud,Experience Manager Sites,Experience Cloud Services
 role: Admin, Developer, User
 badgeSaas: label="AEM Sites" type="Positive" tooltip="Applies to AEM Sites)."
@@ -18,7 +18,7 @@ feature_v2:
     internal-label: Administration and security
 subfeature_v2:
   - id: bf7fca06-df97-4229-884f-76afcfade5ad
-    internal-label: AI Assistant
+    internal-label: AI Tools
   - id: f551224f-631f-46f8-b8fc-67744f995ba0
     internal-label: Onboarding
 role_v2:
@@ -155,9 +155,9 @@ If no production AEM Cloud Service or Managed Services environments exist, the s
 
 +++
 
-+++**What role does the AI Assistant play in AEM?**
++++**What role does AI play in AEM as a Cloud Service?**
 
-  The AI Assistant in AEM is available to users who have completed prerequisite criteria, providing additional support and insights within the organization.
+  AI is an integral part of Adobe Experience Manager as a Cloud Service. It helps users find information and generate experiences. For more information, see [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
 
 +++
 
@@ -167,8 +167,6 @@ If no production AEM Cloud Service or Managed Services environments exist, the s
 
 +++
 
-## AI Assistant in AEM
+## AI in AEM as a Cloud Service
 
-<!-- 12/02/2026 REDIRECTS NOW TO [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md) -->
-
-For customers who have [completed prerequisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access), the AI Assistant in AEM is available to users of their organization. See [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
