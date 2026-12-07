@@ -376,14 +376,6 @@ Starting in January, lower environments will be upgraded to the Java 25 runtime 
 
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. Learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
-#### CDN-level OpenID Connect (OIDC) Authentication for Edge Delivery Services {#cdn-level-authentication}
-
-Generally Available in **early December** for Edge Delivery Services using the Adobe-managed CDN, CDN-level OIDC authentication lets you require sign-in with your identity provider (IdP) before selected pages are served. Authentication is enforced at the CDN, so unauthenticated requests are redirected to the IdP and never reach your content. Restricting access by user group is not supported.
-
-Learn more in the [CDN OIDC authentication documentation](https://www.aem.live/developer/byo-cdn-adobe-managed-cdn-config#cdn-oidc-authentication) and the thorough step-by-step [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/sites/edge-delivery-services/authentication/cdn-oidc-authentication).
-
-AEM as a Cloud Service implementations that serve content from the Publish tier should use the separate [OIDC on Publish Tier](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/security/open-id-connect-support-for-aem-as-a-cloud-service-on-publish-tier) feature, which supports user groups. 
-
 #### OpenTelemetry for Application Performance Monitoring (APM) (Limited Availability) {#otel}
 
 Now in Limited Availability (see note below for access), AEM as a Cloud Service supports [OpenTelemetry](/help/implementing/developing/introduction/opentelemetry-apm-integration.md). OTel is an open, industry-standard way to get traces, metrics, and logs together, sent to the APM provider of your choice. Also see advanced [custom instrumentation](/help/implementing/developing/introduction/opentelemetry-custom-instrumentation.md) documentation and [tutorials](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem).
@@ -419,11 +411,21 @@ To help troubleshoot IMS integrations, `imsauth` has added support for *rich err
 
 Instead of returning only an HTTP status code, these errors provide additional context to help diagnose and resolve issues that can block authentication and access.
 
-#### Winter 2027 Removal of Deprecated Java APIs {#java-api-deprecation}
+#### 2027 Removal of Deprecated Java APIs {#java-api-deprecation}
 
-On **March 31, 2027**, a set of deprecated Java APIs will be removed, and it is critical to take action in order to achieve security compliance. Applications that have not removed APIs will not receive new features or bug fixes, and application stability and uptime may be negatively affected, and security risk exposure may increase.
+Adobe periodically upgrades or replaces the Java libraries that ship with AEM. To stay security compliant, customers must act when those libraries change.
 
-See the [deprecation article](/help/release-notes/deprecated-removed-features.md#aem-apis) for full details, but for convenience, these APIs are listed below:
+On **March 30, 2027**, Adobe will remove a set of deprecated Java APIs from the **AEM Cloud Service SDK**. To build and test code locally with newer SDK versions, customer code can no longer use these APIs.
+
+Then, beginning in August 2027, Cloud Manager will progressively block deployments of code that references deprecated APIs:
+
+- **August 2, 2027:** Cloud Manager pauses deployments that include code referencing deprecated APIs. This reminds administrators to remove those references, before they un-pause the deployment.
+
+- **September 15, 2027:** Cloud Manager fails deployments that include code referencing deprecated APIs. Customers cannot release new code to production until the references are removed. **This is a critical date to be aware of** since you cannot fix production issues or release business critical features!
+
+- **October 18, 2027:** Deprecated APIs are removed from new AEM releases thus applications that still reference deprecated APIs stop receiving AEM release updates. They receive no new features or bug fixes, and their stability and uptime may be affected. Security risk exposure may also increase.
+
+For full details, see the [deprecation article](/help/release-notes/deprecated-removed-features.md#aem-apis). The affected APIs are listed below for convenience:
 
 +++ Expand to see the Java API deprecations
 
