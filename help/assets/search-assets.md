@@ -628,7 +628,7 @@ Unlike traditional keyword-based search, which looks for exact terms, AI Search 
 
 >[!IMPORTANT]
 >
->If you require searching for assets using natural language with prompts such as, `find me approved jpeg assets about coffee`, Adobe recommends to use Content Discovery Agent. For more information on how to access the agent, sample prompts, and so on, see [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md#use-cases-prompts).
+>If you require searching for assets using natural language with prompts such as, `find me approved jpeg assets about coffee`, Adobe recommends to use Content Discovery Agentic Capability. For more information on how to access the agent, sample prompts, and so on, see [Content Discovery Agentic Capability](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md#use-cases-prompts).
 
 ### Key Benefits of AI Search
 
