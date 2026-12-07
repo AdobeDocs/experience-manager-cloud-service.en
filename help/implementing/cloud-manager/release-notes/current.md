@@ -27,12 +27,12 @@ See also the [current release notes for Adobe Experience Manager as a Cloud Serv
 
 The release date for Cloud Manager 2026.12.0 in AEM as a Cloud Service is Thursday, December 3, 2026. 
 
-The next planned release is Thursday, January 3, 2027.
+The next planned release is Thursday, January 22, 2027.
 
 
 ## New features - Cloud Manager {#cloud-manager-whats-new}
 
-
+There are no new features in this month's Cloud Manager release.
 
 <!--
 * **GitHub Apps for EDS sites**  
@@ -74,7 +74,14 @@ To join the beta, email [grp-beta_xwalk-publish_config@adobe.com](mailto:grp-bet
 
 ## Bug fixes {#bug-fixes}
 
-
+* Adobe-managed (DV) certificate renewals failed and expired on the CDN. A maintenance job processed renewals in a single transaction, so one problematic certificate caused the entire batch to fail — meaning successfully renewed certificates were never saved and later expired on the CDN. Each certificate is now processed independently, so one failure no longer affects the others and renewed certificates are reliably persisted. (CMGR-81251)
+* Stopping a scheduled production deployment returned an error. Cancelling a production deployment at the Schedule step failed with an HTTP 500 error, because the cancel command was misinterpreted internally. Stopping a scheduled production deployment now works correctly. (CMGR-82228)
+* Pipeline execution details did not open beyond the first page of results. Opening the execution details for a pipeline that fell outside the current pagination window redirected incorrectly and failed to load. The selected pipeline is now loaded and execution details open reliably regardless of how many pipelines a program has. (CMGR-82574)
+* Git pushes larger than 1 MB failed through the Git proxy. A Git push whose pack exceeded roughly 1 MB failed because an HTTP header was forwarded incorrectly upstream. Large pushes now complete successfully through the Cloud Manager Git proxy. (CMGR-82704)
+* Access token name errors were not shown when creating or renaming tokens. When creating or renaming a repository access token, errors such as a name already in use or a reserved name were not surfaced in the UI, leaving users without feedback. These validation messages are now displayed correctly. (CMGR-81582)
+* Deleting network infrastructure now respects the Network Infrastructure Manage permission. The option to delete network infrastructure was not available to users who held the Network Infrastructure Manage permission. The delete action is now correctly enabled for that permission. (CMGR-82249)
+* Production hibernation confirmation blocks environment identification and deletion. A confirmation step related to production hibernation prevents an environment from being correctly identified and deleted during environment cleanup. The confirmation flow has been fixed so these environments can be identified and removed as expected. (CMGR-82447)
+* Git vendor rate limiting now returns a clear 429 instead of a server error. When an external Git vendor rate-limited Cloud Manager during Bring Your Own Git operations for Edge Delivery Services, the response was surfaced as a generic 500 server error. Cloud Manager now returns a 429 "too many requests" response, making the cause clear and allowing clients to retry appropriately. (CMGR-75969)
 
 <!-- There are no significant bug fixes in the December 2027 Cloud Manager release. -->
 
