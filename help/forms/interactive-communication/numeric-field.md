@@ -26,6 +26,11 @@ The **Numeric Field** component in the Interactive Communication Editor of Adobe
 
 Configure the field's properties independently, or connect it to data through its binding settings. The examples below show how to configure and save a field in a separate SecurBank demonstration communication with the caption `Balance (USD)` and synthetic value `1234.21`. These are author-entered examples, not component defaults.
 
+You can make changes to a Numeric Field in two ways:
+
+- [Use plain-text prompts in Adobe CX Enterprise Coworker](#use-coworker) to describe the changes you want.
+- [Use the IC Editor UI manually](#usage) to configure the field through its Properties panel.
+
 ## Properties panel {#properties-panel}
 
 Select a Numeric Field on the canvas, or select its name in **Component Hierarchy**, to view its settings in the right-hand **Properties** panel. The panel heading is **Number Field**. If the panel is hidden, select **Show properties panel** in the top toolbar, just before **PDF Preview**.
@@ -215,14 +220,18 @@ See the masking guide's [symbols and limits](/help/forms/interactive-communicati
 Use Adobe CX Enterprise Coworker to request supported changes to a Numeric Field in plain language. You need Coworker access with Interactive Communication capabilities enabled for your environment and permission to edit the communication.
 
 1. Open the intended communication in the IC Editor.
-1. Select **[!UICONTROL CoWorker Chat]** in the application header.
+1. Select **[!UICONTROL CoWorker Chat]** ![Coworker Chat icon](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/assets/spectrum-ai-mark.svg){width="20"} in the application header.
 1. Identify the field by name and describe the change. State which properties and surrounding content must remain unchanged.
 
-For example, try this suggested prompt for the SecurBank demo:
+For example, use this prompt for the balance field in a SecurBank credit-card statement:
 
 > Make securbankBalance 110 mm wide. Keep its caption, value, binding, and all other content unchanged.
 
-This prompt is an authoring example, not a verified result for this demo. Review any proposed scope before approving changes. Component locks and permissions still apply.
+![SecurBank credit-card statement in the IC Editor with the Numeric Field width set to 110 mm and the Coworker prompt and response visible](assets/numeric-field-securbank-coworker-credit-card.png)
+
+In this example, Coworker changes the width of `securbankBalance` from 100 mm to 110 mm. Its **Balance (USD)** caption, value of `1234.21`, and data binding remain unchanged.
+
+Review any proposed scope before approving changes. Component locks and permissions still apply.
 
 After the edit, check the field's width, caption, value, and surrounding layout on the canvas. Review the PDF output as appropriate, then select **[!UICONTROL Save]** to keep accepted changes. Coworker edits are not saved or published automatically.
 
