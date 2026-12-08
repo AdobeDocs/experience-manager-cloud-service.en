@@ -193,7 +193,7 @@ A numeric display pattern controls how a value is presented, for example as curr
 
 Watch how to mask numeric identifiers using predefined and custom display patterns.
 
->[!VIDEO](assets/aem-forms-mask-numeric-overview.mp4)
+>[!VIDEO](https://video.tv.adobe.com/v/3509286/)
 
 #### Configure a display pattern {#configure-a-display-pattern}
 
