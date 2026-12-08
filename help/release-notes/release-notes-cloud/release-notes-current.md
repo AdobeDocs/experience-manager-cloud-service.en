@@ -368,6 +368,8 @@ Developers can now use natural-language prompts in CX Enterprise Coworker to inv
 
 The capability is generally available and enabled by default in Coworker. Troubleshooting is read-only: the skill provides findings and recommendations without making changes to your environment.
 
+[Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
+
 #### Java 25 {#java25-sdk}
 
 AEM Cloud Service now supports Java 25, both for build and runtime so you can take advantage of performance improvements and modern Java features. Use the AEM Cloud Service SDK to validate your code for Java 25. Your AEM license entitles you to download Oracle Java 25 from the [Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8).
