@@ -227,7 +227,7 @@ For example, use this prompt for the balance field in a SecurBank credit-card st
 
 > Make securbankBalance 110 mm wide. Keep its caption, value, binding, and all other content unchanged.
 
-![SecurBank credit-card statement in the IC Editor with the Numeric Field width set to 110 mm and the Coworker prompt and response visible](assets/numeric-field-securbank-coworker-credit-card.png)
+![SecurBank credit-card statement in the IC Editor with the Numeric Field width set to 110 mm and the Coworker prompt and response visible](assets/numeric-field-securbank-coworker-credit-card-light.png)
 
 In this example, Coworker changes the width of `securbankBalance` from 100 mm to 110 mm. Its **Balance (USD)** caption, value of `1234.21`, and data binding remain unchanged.
 
