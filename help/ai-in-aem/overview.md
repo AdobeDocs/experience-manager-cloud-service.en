@@ -1,7 +1,7 @@
 ---
 title: AI in AEM as a Cloud Service
 description: Learn about AI in Adobe Experience Manager as a Cloud Service
-feature: Generative AI, AI Assistant, AI Tools, Agentic AI
+feature: Generative AI, AI Tools, Agentic AI
 role: Admin, Developer, User
 exl-id: 60fd4c57-53ed-4b4a-aea1-1c132184916f
 product_v2:
@@ -14,7 +14,7 @@ feature_v2:
     internal-label: AI Tools
 subfeature_v2:
   - id: bf7fca06-df97-4229-884f-76afcfade5ad
-    internal-label: AI Assistant
+    internal-label: AI Tools
   - id: f1710108-e0d1-47e5-9952-1888729a03da
     internal-label: Agentic AI
 role_v2:
@@ -65,9 +65,9 @@ Generative AI is used throughout AEM:
 
   AEM Content AI helps brands maintain accurate, current, and on-brand content as AI systems increasingly represent their messages, providing AI-assisted authoring, natural-language content discovery, and brand-aware generation for both human and AI-driven experiences.
 
-## AI Assistant {#ai-assistant}
+## AI in AEM as a Cloud Service
 
-The [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) offers a conversational interface designed to streamline finding answers to your AEM-related queries.
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md). 
 
 ## Further Information {#further-information}
 

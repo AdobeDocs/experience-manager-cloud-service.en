@@ -157,6 +157,7 @@ user-guide-title: AEM as a Cloud Service
   + Cloud Manager Release Notes {#cloud-manager}
     + [Current](/help/implementing/cloud-manager/release-notes/current.md)
     + 2026 {#2026}
+      + [2026.11.0](/help/implementing/cloud-manager/release-notes/2026/2026-11-0.md)
       + [2026.10.0](/help/implementing/cloud-manager/release-notes/2026/2026-10-0.md)
       + [2026.9.0](/help/implementing/cloud-manager/release-notes/2026/2026-9-0.md)
       + [2026.8.0](/help/implementing/cloud-manager/release-notes/2026/2026-8-0.md)
@@ -1274,8 +1275,6 @@ user-guide-title: AEM as a Cloud Service
       + [Experience Context](/help/ai-in-aem/agentic-capabilities/brand-governance/experience-context.md)
       + [How to Import a Brand Policy](/help/ai-in-aem/agentic-capabilities/brand-governance/how-to-import-a-brand-policy.md)
       + [Brand Governance use cases](/help/ai-in-aem/agentic-capabilities/brand-governance/use-cases.md)
-  + {hide-from-toc} AI Assistant {#ai-assistant}
-    + {hide-from-toc} [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
   + Forms Experience Builder {#forms-experience-builder}
     + [Forms Experience Builder - Overview](/help/forms/experience-builder/product-overview.md)
     + [Getting started with Forms Experience Builder](/help/forms/experience-builder/forms-experience-builder-getting-started.md)
