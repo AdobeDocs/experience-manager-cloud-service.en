@@ -415,7 +415,7 @@ On **March 30, 2027**, Adobe will remove a set of deprecated Java APIs from the 
 
 Beginning in April 2027, Cloud Manager will progressively block deployments of code that references deprecated APIs:
 
-- **April 27, 2027:** Cloud Manager pauses deployments that include references to deprecated APIs. Remove the references, then resume the deployment.
+- **April 27, 2027:** Cloud Manager pauses deployments that include references to deprecated APIs. You can resume the deployment without removing the references, but Adobe encourages you to remove them now.
 - **June 15, 2027:** Cloud Manager fails deployments that include references to deprecated APIs. You cannot release new code to production, including fixes for production issues or business-critical features, until the references are removed. **Plan to complete this work before this date.**
 - **October 18, 2027:** Adobe removes deprecated APIs from new AEM releases. Applications that still reference them stop receiving AEM updates, including new features and bug fixes, and may face stability, uptime, and security risks.
 
