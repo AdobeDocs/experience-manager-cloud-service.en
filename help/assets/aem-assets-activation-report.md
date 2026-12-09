@@ -140,8 +140,6 @@ In this section, you will find insights for Content Hub. The section includes fo
 >[!NOTE]
 >
 >Data for Links created and Links viewed starts on October 22, 2026. If your selected date range begins earlier, results will only reflect data from this date forward.
->
->In the Adoption log, Shares counts public and private link creations, excluding views. Last logged in uses the first search on the latest active UTC day as a daily entry proxy; additional entries on that day cannot be distinguished.
 
 ## Transform & Deliver: Quick reference {#transform-and-deliver-quick-reference}
 
@@ -201,9 +199,6 @@ The following will need to be taken into account if:
 2. Dynamic Media metrics are displayed as '-', then one of the following applies:
     1. Dynamic Media metrics are not applicable because the customer does not have a Dynamic Media entitlement.
     2. No Dynamic Media activity was observed during the selected period.
-3. All metrics in your dashboard are displayed as '-':
-    1. This is an AEM Sites-only customer. Metric is not applicable.
-4. **Note**: Link share on Author:
-    1. Folder-level asset counts are available and included from August 20, 2026.
-5. **Note**: Content Hub downloads:
-    1. Content Hub downloads is available starting November 19, 2025.
+3. All metrics in your dashboard are displayed as '-' because this is an AEM Sites-only customer. Metric is not applicable.
+4. Link share on Author environment: Folder-level asset counts are available and included from August 20, 2026.
+5. Content Hub downloads are available starting November 19, 2025.
