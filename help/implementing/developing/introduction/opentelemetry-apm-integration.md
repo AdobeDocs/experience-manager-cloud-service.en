@@ -471,8 +471,6 @@ In addition:
 >
 >Changing a service name creates a new service in your APM provider. Existing data stays under the old name, and dashboards, alerts, and service-level objectives that refer to the service name must be updated. Decide on your naming before you build them. Some providers limit the length or characters of a service name, so keep your prefix short and use letters, numbers, hyphens, and underscores.
 
-<!-- AUTHOR NOTE (October 2026): the default and prefix-only names, the instance ID prefix, and the behaviour for all three signals were checked by running the shipping collector configuration with each combination of the variables. The OTEL_INCLUDE_SVCNAME_SUFFIX behaviour described here is the intended behaviour but does not take effect in the shipping build yet (with a prefix set, the name stays prefix plus the bare tier name). Do not publish this section until that is confirmed on a live environment. -->
-
 ## Troubleshooting {#troubleshooting}
 
 If telemetry does not appear in your APM provider, check the following:
