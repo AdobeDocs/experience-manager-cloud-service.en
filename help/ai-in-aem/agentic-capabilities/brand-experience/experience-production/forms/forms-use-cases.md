@@ -27,9 +27,13 @@ role_v2:
 
 # Forms Agentic Capabilities {#forms-agentic-capabilites}
 
-The Forms Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service is an AI-powered capability that collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview) to create forms for data collection through natural, conversational prompts. You describe the [Adaptive Form](/help/forms/introduction-forms-authoring.md) or change you need, and the AI builds or updates it directly in your Experience Manager environment, then returns a link so you can review or continue customizing it. It helps you author, edit, and configure Adaptive Forms without needing hands-on support from a forms author or developer for routine changes, while keeping forms consistent with brand and compliance requirements.
+Create and update [Adaptive Forms](/help/forms/introduction-forms-authoring.md) in Adobe Experience Manager (AEM) Forms by telling [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview) what you need in plain language, then refine the result through conversation. Describe the fields, layout, validation, and business rules you need, then review and customize the result in the form editor.
 
 This capability is part of [Experience Production](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases.md), which also covers Sites and Content Fragment use cases. For print communications such as account statements, renewal notices, and service records, see [Interactive Communications agentic capabilities](interactive-communication-use-cases.md). These capabilities use Coworker to create and edit documents rather than data-collection Adaptive Forms.
+
+>[!NOTE]
+>
+>Need help with Adaptive Forms in Coworker? Email [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) to ask questions, discuss a use case, or share feedback.
 
 Some of the key benefits of the Forms Agentic Capability include:
 

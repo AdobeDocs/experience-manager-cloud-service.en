@@ -82,4 +82,5 @@ Once AI translation is configured and associated with your pages, you [create an
 
 >[!NOTE]
 >
->AI translation integration is **not** available from the [AI Assistant in Adobe Experience Manager](/help/implementing/cloud-manager/ai-assistant-in-aem.md) chat UI or from the Experience Production Agent interface. Use the translation workflows and consoles described in this article.
+>AI translation integration is **not** available from the [AI tool in Adobe Experience Manager as a Cloud Service](/help/ai-in-aem/overview.md) chat UI or from the Experience Production Agent interface. Use the translation workflows and consoles described in this article.
+

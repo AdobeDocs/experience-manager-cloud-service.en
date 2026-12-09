@@ -15,7 +15,7 @@ role_v2:
 
 Create a link to selected assets and collections to share them with others easily. As an authorized [!DNL Content Hub] user, select one or more assets and collections available in your [!DNL Content Hub] environment, generate a link, and send it to other private or public users.
 
->[!VIDEO](https://video.tv.adobe.com/v/3474890/?learn=on&enablevpops=on){transcript=true}
+>[!VIDEO](https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true)
  
 
 ## Prerequisites {#prerequisites}

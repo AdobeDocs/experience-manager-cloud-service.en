@@ -1,6 +1,6 @@
 ---
-title: Universal Editor 2026.11.19 Release Notes
-description: These are the release notes for the 2026.11.19 release of the Universal Editor.
+title: Universal Editor 2026.12.03 Release Notes
+description: These are the release notes for the 2026.11.26 release of the Universal Editor.
 feature: Release Information
 role: Admin
 product_v2:
@@ -17,9 +17,9 @@ role_v2:
     internal-label: Admin
 ---
 
-# Universal Editor 2026.11.19 Release Notes {#release-notes}
+# Universal Editor 2026.12.03 Release Notes {#release-notes}
 
-These are the release notes for the 19 November 2026 release of the Universal Editor.
+These are the release notes for the 3 December 2026 release of the Universal Editor.
 
 >[!TIP]
 >
@@ -31,10 +31,13 @@ These are the release notes for the 19 November 2026 release of the Universal Ed
 
 ## What's New {#what-is-new}
 
-* Native WebMCP support was added so the editor’s tools (including new undo and redo tools) are registered through `document.modelContext` when the browser provides it, alongside the existing integration.
-* A variables dropdown is now available in the rich text editor for [inserting variables into rich text fields](/help/implementing/universal-editor/configure-rte.md#variables) for Content Fragments.
+* The Universal Editor Service now supports [Multi Site Management (MSM) lock and unlock](/help/sites-cloud/authoring/universal-editor/authoring.md#inheritance) for pages and Content Fragments at the component and field level.
+  * Details now report lock status and implicit lock changes from add, move, remove and patch can be undone.
+* Content fragment validation now supports uniqueness checks.
+* The properties renderer now supports editable grid lists behind a feature flag, which is disabled by default.
 
 ## Other Improvements {#other-improvements}
 
-* The editor now clears a selection whose component no longer exists after navigating to a new page and keeps selections whose components appear in a later repaint.
-* Native AEM header buttons now stay available on pages that contain nested Experience Fragments or Content Fragments.
+* Remote assets returned as plain delivery URLs now display correctly in the properties rail.
+* A neutral notification now appears when content changes break MSM inheritance for a component.
+* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms &amp; Documents instead of an invalid page in the Sites console.

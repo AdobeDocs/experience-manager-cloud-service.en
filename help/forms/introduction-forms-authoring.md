@@ -368,9 +368,9 @@ The content structure typically contains the following primary components:
 
 * **assets:** This node contains additional information used for form authoring. For example, form model details, localization details, and so on.
 
-## AI Assistant in AEM
+## AI in AEM as a Cloud Service {#ai-aem}
 
-For customers who have [completed pre-requisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access), the AI Assistant in AEM is available to users of their organization. See [AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
 
 ## See Also {#see-also}
 

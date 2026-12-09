@@ -32,7 +32,7 @@ Yes. AEM Forms supports secure data transmission, controlled access, and enterpr
 
 Yes. AEM Forms supports auditability through workflow history, access controls, and system logs, which help insurers meet internal and external audit needs. 
 
-See [Adobe Experience Manager Cloud Service Security](https://www.adobe.com/content/dam/cc/en/trust-center/ungated/whitepapers/experience-cloud/aem-cloud-service-security-overview.pdf) white paper for an in-depth overview of AEM as a Cloud Service Security.
+See [Adobe Experience Manager Cloud Service Security](https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/experience-cloud/aem-cloud-service-security-overview.pdf) white paper for an in-depth overview of AEM as a Cloud Service Security.
 
 >[!NOTE]
 >

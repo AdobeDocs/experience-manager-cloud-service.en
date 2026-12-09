@@ -80,24 +80,9 @@ Getting early access to features that Adobe is developing lets customers and par
 
 The following sections list active beta programs.
 
-### Agents in AEM {#agents-in-aem}
+### Agentic Capabilities in AEM {#agentic-capabilities-in-aem}
 
-If you would like to explore the powerful, new AEM agentic capabilities across production, governance, optimization, discovery, and development, [please learn about how you can access them here.](/help/ai-in-aem/agents/overview.md)
-
-<!--
-### Agents in AEM (Explorer program) {#agents-in-aem-beta-program}
-
-Gain early access to powerful, new AEM agentic capabilities across production, governance, optimization, discovery, and development. Your feedback directly shapes Adobe's roadmap and final features. See [Overview of Agents in AEM](/help/ai-in-aem/agents/overview.md) to learn more.
-
-This program typically lasts 4-6 weeks, but can be tailored to be flexible around your ability to actively participate. 
-
-To opt in to participate in this program, email [aemagentsteam@adobe.com](mailto:aemagentsteam@adobe.com) and include the following details to the extent possible:
-
-* Names and Adobe ID's of team members who will actively use agents.
-* List Specific agents that you or your team will want to use. Or simply say "All Agents."
-
-Customers selected for participation will be notified directly by Adobe. Participation is subject to eligibility considerations, including customer licensing and limited program capacity. While not all requests can be accommodated initially, additional customers may be considered in future beta waves.
--->
+If you would like to explore the powerful, new AEM agentic capabilities, and agents, across production, governance, optimization, discovery, and development, [please learn about how you can access them here.](/help/ai-in-aem/agentic-capabilities/overview.md)
 
 ### AEM Foundation (Beta programs) {#aem-foundation-beta-programs}
 
@@ -357,7 +342,7 @@ Create and refine customer communications such as account statements, renewal no
 
 For details, see [Interactive Communications agentic capabilities](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md).
 
-![Interactive Communication Editor showing a service introduction added to a communication through a natural-language request in the Coworker chat panel](../../ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/assets/coworker-ic-content-editing.png)
+![SecurBank Credit Card Statement in the IC Editor, with Review your transactions text added through Coworker](../../ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/assets/coworker-ic-content-editing.png)
 
 #### Exclude file attachments from the Submission PDF {#exclude-attachments-submission-pdf}
 
