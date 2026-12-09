@@ -393,11 +393,11 @@ If you don't allowlist the CDN's IP addresses, no action is required.
 
 #### Adobe's built-in APM integration (New Relic) disabled in favor of OpenTelemetry {#otel-migration}
 
-OpenTelemetry (OTel) has been disabled as of **December 8, 2026**. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
+The built-in New Relic APM integration was disabled as of **December 8, 2026**. Use OpenTelemetry (OTel) instead. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
 #### CDN Logs forwarded by default to Amazon S3, Dynatrace, and New Relic starting January 28** {#cdn-logs-appearing}
 
-If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28**, unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
+If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28** (when the feature will be Generally Available), unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
 
 If you want to control logging vendor ingestion costs, disable CDN log forwarding before that date.
 
@@ -417,7 +417,7 @@ Beginning in April 2027, Cloud Manager will progressively block deployments of c
 
 - **April 27, 2027:** Cloud Manager pauses deployments that include references to deprecated APIs. You can resume the deployment without removing the references, but Adobe encourages you to remove them now.
 - **June 15, 2027:** Cloud Manager fails deployments that include references to deprecated APIs. You cannot release new code to production, including fixes for production issues or business-critical features, until the references are removed. **Plan to complete this work before this date.**
-- **October 18, 2027:** Adobe removes deprecated APIs from new AEM releases. Applications that still reference them stop receiving AEM updates, including new features and bug fixes, and may face stability, uptime, and security risks.
+- **October 18, 2027:** Adobe removes deprecated APIs from new AEM releases. Environments running code that references them may be excluded from AEM updates AEM updates, including new features and bug fixes, and may face stability, uptime, and security risks.
 
 For full details, see the [deprecation article](/help/release-notes/deprecated-removed-features.md#aem-apis). The affected APIs are listed below:
 
@@ -435,7 +435,7 @@ For full details, see the [deprecation article](/help/release-notes/deprecated-r
 
 +++
 
-#### Preparing for Java 25: AEM Cloud Service Runtime Upgrade timeline {#java25-announcement}
+#### Java 25 Runtime: Environment upgrade timeline {#java25-announcement}
 
 AEM Cloud Service now supports Java 25, both for build and runtime. Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
 
@@ -452,7 +452,7 @@ To help organizations plan testing and validation ahead of the necessary Java 25
 | **January – April 2027** | Adobe will gradually migrate sandboxes and lower environments (RDE, Dev) to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
 | **May 2027** | All environment runtimes (including staging and production) migrate to Java 25. Java 21 runtime is decommissioned. The AEM Cloud Service SDK will no longer support Java 21. |
 
-AEM Cloud Service continues to support compiling customer code with Java 11, Java 17, and Java 21. However, Adobe recommends building with Java 25 (once available in AEM) to take full advantage of the latest language features and performance improvements.
+AEM Cloud Service continues to support compiling customer code with Java 11, Java 17, and Java 21. However, Adobe recommends building with Java 25 to take full advantage of the latest language features and performance improvements.
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Early Adopter Features {#foundation-early-adopter}
 
