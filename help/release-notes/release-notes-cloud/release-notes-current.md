@@ -479,7 +479,6 @@ To participate in the beta, email [aemcs-waf-adopter@adobe.com](mailto:aemcs-waf
 Today for developers, Coworker supports AI prompts to drive Cloud Manager. We're further expanding agentic AI support for developer use cases — troubleshooting, insights, and productivity — in areas including:
 
 * **CDN** (e.g., *Did my site experience any traffic spikes?*, *What's my cache hit ratio?*)
-* **Replication** (e.g., *Why is my replication queue blocked?*)
 * **Code modernization** (e.g., *Propose a patch to replace deprecated APIs*)
 
 To join the Beta Program, email [aem-devagent@adobe.com](mailto:aem-devagent@adobe.com) describing your interest.
