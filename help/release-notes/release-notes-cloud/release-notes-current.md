@@ -364,17 +364,15 @@ Style Core Components based Adaptive Forms visually in the Theme Editor and prev
 
 #### Replication troubleshooting in CX Enterprise Coworker {#coworker-replication-troubleshooting}
 
-Developers can now use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
+Targeting availability later in December, developers can use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
 
-The capability is generally available and enabled by default in Coworker. Troubleshooting is read-only: the skill provides findings and recommendations without making changes to your environment.
+Troubleshooting is read-only: the skill provides findings and recommendations without making changes to your environment.
 
 [Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 
 #### Java 25 {#java25-sdk}
 
-AEM Cloud Service now supports Java 25, both for build and runtime so you can take advantage of performance improvements and modern Java features. Use the AEM Cloud Service SDK to validate your code for Java 25. Your AEM license entitles you to download Oracle Java 25 from the [Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8).
-
-Starting in January, lower environments will be upgraded to the Java 25 runtime so you can validate that your applications work as expected. Staging and production environments will be upgraded in May 2027. Adobe recommends validating proactively and as early as possible by configuring the opt-in Cloud Manager [environment variable](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-runtime-opt-in). Report any issues early, while you can still temporarily revert to the Java 21 runtime.
+Starting mid-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
 
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. Learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
@@ -395,11 +393,13 @@ If you don't allowlist the CDN's IP addresses, no action is required.
 
 #### Adobe's built-in APM integration (New Relic) disabled in favor of OpenTelemetry {#otel-migration}
 
-OpenTelemetry (OTel) has been disabled as of **December 7, 2026**. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
+OpenTelemetry (OTel) has been disabled as of **December 8, 2026**. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
-#### Deprecation of Domain-specific AEM MCP Server {#domain-mcp-deprecation}
+#### CDN Logs Forwarded by Default to Amazon S3, Dynatrace, and New Relic Starting January 28** {#cdn-logs-appearing}
 
-The [AEM MCP Server](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#aem-mcp-server) has reached parity with the [domain-specific MCP servers](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#mcp-servers-provided-by-aem), which are now deprecated. Switch your MCP clients to the AEM MCP Server, which provides the same capabilities in a single endpoint.
+If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28**, unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
+
+If you want to control logging vendor ingestion costs, disable CDN log forwarding before that date.
 
 #### IMS Authentication Rich Errors {#ims-auth-rich-errors}
 
@@ -437,18 +437,18 @@ For full details, see the [deprecation article](/help/release-notes/deprecated-r
 
 #### Preparing for Java 25: AEM Cloud Service Runtime Upgrade Timeline {#java25-announcement}
 
-Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
+AEM Cloud Service now supports Java 25, both for build and runtime. Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
 
 - **Performance** — Reduced memory footprint, more efficient garbage collection, and faster JVM warm-up benefit cloud-native deployments.
 - **Developer productivity** — Cleaner object initialization, more expressive pattern matching, and simplified concurrent task management reduce boilerplate and improve code clarity.
 - **Security** — Modernized cryptographic key derivation API to simplify common security workflows.
 
-To help organizations plan testing and validation ahead of the necessary Java 25 runtime upgrade, Adobe is providing the following target dates. Any updates to this timeline will be communicated via release notes.
+To help organizations plan testing and validation ahead of the necessary Java 25 runtime upgrade, Adobe is providing the following target dates:
 
 | Timeframe | Milestone |
 |---|---|
-| **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime. The Java 25 JDK is available for download from the Adobe Software Distribution portal. |
-| **November 20, 2026** | Customers are encouraged to optionally enable the Java 25 runtime in their Cloud environments to validate behavior. Early adoption maximizes time to surface and resolve issues. |
+| **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime and can be used to validate your code. Oracle Java 25 is available for download from the [Adobe Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8). |
+| **November 20, 2026** | Java 25 runtime can be optionally enabled in Cloud environments. Adobe recommends validating proactively and as early as possible by configuring the opt-in Cloud Manager [environment variable](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-runtime-opt-in). Early adoption maximizes time to surface and resolve issues. |
 | **January – April 2027** | Adobe will gradually migrate sandboxes and lower environments (RDE, Dev) to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
 | **May 2027** | All environment runtimes (including staging and production) migrate to Java 25. Java 21 runtime is decommissioned. The AEM Cloud Service SDK will no longer support Java 21. |
 
