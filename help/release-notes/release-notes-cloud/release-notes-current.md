@@ -364,9 +364,9 @@ Style Core Components based Adaptive Forms visually in the Theme Editor and prev
 
 #### Replication troubleshooting in CX Enterprise Coworker {#coworker-replication-troubleshooting}
 
-Targeting availability later in December, developers can use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
+Expected later in December 2026, developers will be able to use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
 
-Troubleshooting is read-only: the skill provides findings and recommendations without making changes to your environment.
+The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
 [Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 
@@ -378,7 +378,7 @@ The Java 25 **runtime** will be applied to all environments by May 2027, but **b
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}
 
-#### Update your Allowlists with additional Adobe-Managed CDN IP Addresses {#cdn-ips}
+#### Update your allowlists with additional Adobe-managed CDN IP addresses {#cdn-ips}
 
 If you restrict inbound connections to your systems by IP address, you may have allowlisted the IP addresses of the Adobe-managed CDN. This is common for destinations that receive CDN data directly, such as log ingestion endpoints.
 
@@ -395,7 +395,7 @@ If you don't allowlist the CDN's IP addresses, no action is required.
 
 The built-in New Relic APM integration was disabled as of **December 8, 2026**. Use OpenTelemetry (OTel) instead. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
-#### CDN Logs forwarded by default to Amazon S3, Dynatrace, and New Relic starting January 28** {#cdn-logs-appearing}
+#### CDN logs forwarded by default to Amazon S3, Dynatrace, and New Relic starting January 28 {#cdn-logs-appearing}
 
 If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28** (when the feature will be Generally Available), unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
 
@@ -460,7 +460,7 @@ AEM Cloud Service continues to support compiling customer code with Java 11, Jav
 
 While logs can be downloaded from Cloud Manager, many organizations prefer to stream them to a logging destination of their choice. AEM supports forwarding AEM logs (including Apache/Dispatcher) and CDN logs to various destinations. 
 
-You can now forward CDN logs to **Amazon S3, Dynatrace, and New Relic**. Log forwarding is configured in a self-serve manner and deployed using the Cloud Manager config pipeline. Please email [aemcs-logforwarding-beta@adobe.com](mailto:aemcs-logforwarding-beta@adobe.com) to join the beta program, and learn more in the [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md).
+You can now forward CDN logs to **Amazon S3, Dynatrace, and New Relic**. Log forwarding is configured in a self-serve manner and deployed using the Cloud Manager config pipeline. Email [aemcs-logforwarding-beta@adobe.com](mailto:aemcs-logforwarding-beta@adobe.com) to join the beta program, and learn more in the [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md).
 
 #### mTLS Authentication for Log Forwarding (Beta Program) {#mtls-log-forwarding-beta}
 
