@@ -378,7 +378,7 @@ The Java 25 **runtime** will be applied to all environments by May 2027, but **b
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}
 
-#### Update your Allowlists with Additional Adobe-managed CDN IP Addresses {#cdn-ips}
+#### Update your Allowlists with additional Adobe-Managed CDN IP Addresses {#cdn-ips}
 
 If you restrict inbound connections to your systems by IP address, you may have allowlisted the IP addresses of the Adobe-managed CDN. This is common for destinations that receive CDN data directly, such as log ingestion endpoints.
 
@@ -395,7 +395,7 @@ If you don't allowlist the CDN's IP addresses, no action is required.
 
 OpenTelemetry (OTel) has been disabled as of **December 8, 2026**. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
-#### CDN Logs Forwarded by Default to Amazon S3, Dynatrace, and New Relic Starting January 28** {#cdn-logs-appearing}
+#### CDN Logs forwarded by default to Amazon S3, Dynatrace, and New Relic starting January 28** {#cdn-logs-appearing}
 
 If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28**, unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
 
@@ -407,7 +407,7 @@ To help troubleshoot IMS integrations, `imsauth` has added support for *rich err
 
 Instead of returning only an HTTP status code, these errors provide additional context to help diagnose and resolve issues that can block authentication and access.
 
-#### 2027 Removal of Deprecated Java APIs {#java-api-deprecation}
+#### 2027 removal of Deprecated Java APIs {#java-api-deprecation}
 
 Adobe periodically upgrades or replaces the Java libraries that ship with AEM. To stay security compliant, customers must update their code when those libraries change.
 
@@ -435,7 +435,7 @@ For full details, see the [deprecation article](/help/release-notes/deprecated-r
 
 +++
 
-#### Preparing for Java 25: AEM Cloud Service Runtime Upgrade Timeline {#java25-announcement}
+#### Preparing for Java 25: AEM Cloud Service Runtime Upgrade timeline {#java25-announcement}
 
 AEM Cloud Service now supports Java 25, both for build and runtime. Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
 
@@ -474,7 +474,7 @@ Customers licensing Extended Security can configure traffic filter rules with CA
 
 To participate in the beta, email [aemcs-waf-adopter@adobe.com](mailto:aemcs-waf-adopter@adobe.com).
 
-#### CX Enterprise Coworker: Developer-Focused Capabilities (Beta Program) {#coworker-ai-troubleshooting-beta}
+#### CX Enterprise Coworker: Developer-focused capabilities (Beta Program) {#coworker-ai-troubleshooting-beta}
 
 Today for developers, Coworker supports AI prompts to drive Cloud Manager. We're further expanding agentic AI support for developer use cases — troubleshooting, insights, and productivity — in areas including:
 
