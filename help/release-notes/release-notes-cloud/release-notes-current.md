@@ -368,6 +368,8 @@ Expected later in December 2026, developers will be able to use natural-language
 
 The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
+A sample prompt: *I published a page to AEM Preview, but it hasn’t appeared. Can you check whether the replication request failed or is still queued?*
+
 [Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 
 #### Java 25 {#java25-sdk}
