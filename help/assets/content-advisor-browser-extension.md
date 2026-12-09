@@ -11,7 +11,7 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# Use AEM Content Advisor with the browser extension (Beta) {#content-advisor-browser-extension}
+# Use AEM Content Advisor with the browser extension {#content-advisor-browser-extension}
 
 Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension.
 
@@ -23,7 +23,7 @@ Use the power of AEM Content Advisor for AEM Assets, in the application of your 
 
 * **Pick exactly what you need.** Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
 
-* **Works where you author.** AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe CX Enterprise products (where AEM Assets native integration does not exist), and third-party tools such as Google Docs/WordPress/Microsoft Powerpoint, and any other web application.
+* **Works where you author.** AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe CX Enterprise products (including those that have a native AEM Content Advisor integration, except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft Powerpoint, and any other web application.
 
 >[!IMPORTANT]
 > 
@@ -33,11 +33,13 @@ Use the power of AEM Content Advisor for AEM Assets, in the application of your 
 
 * You must sign in with an Adobe ID that has access to the required AEM Assets repository.
 
+* You must be a Collaborator user, Power user, or Administrator to access Content Advisor through the browser extension. Limited users cannot access Content Advisor. See [Available user types and privileges](/help/assets/assets-ultimate-overview.md#available-user-types).
+
 * A valid Dynamic Media license to view Dynamic Media renditions.
 
 ## Install and use the extension {#content-advisor-browser-extension-install}
 
-1. Install the [AEM Content Advisor extension from the Chrome Web Store](https://chromewebstore.google.com/detail/content-advisor/hgagfaikdinmneghfgjjocmfidmnadga).
+1. Install the [AEM Content Advisor extension from the Chrome Web Store](https://chromewebstore.google.com/detail/content-advisor/hgagfaikdinmneghfgjjocmfidmnadga). Use version 1.1.3 or later to access the extension in Adobe applications that have a native AEM Content Advisor integration.
 2. Sign in with your Adobe ID when prompted.
 3. Open a supported web application.
 4. Open AEM Content Advisor by selecting the **AEM Content Advisor** extension button or the floating AEM Content Advisor widget. You can also [configure settings for AEM Content Advisor browser extension](#content-advisor-browser-extension-configure) before starting to use the extension.
@@ -60,6 +62,10 @@ Dynamic Media renditions available within AEM Content Advisor browser extension 
 You can also apply Dynamic Media modifiers to preview adjustments in real-time before selecting the rendition for the host Adobe application, enabling faster selection of the most appropriate rendition while maintaining asset consistency and quality.
 
 Click the ![Info icon](assets/info-icon.svg) icon on the asset card and select the  **[!UICONTROL Dynamic Media]** tab to view the available renditions for an asset. You can select to view [Dynamic Media Scene7](/help/assets/dynamic-media/dynamic-media.md) renditions or [Dynamic Media with OpenAPI](/help/assets/dynamic-media-open-apis-overview.md) renditions. When you select **[!UICONTROL OpenAPI]** for an asset, the available renditions display only if the asset is approved and available to Dynamic Media with OpenAPI.
+
+>[!NOTE]
+>
+>The Dynamic Media tab is also available when you select a **delivery** repository, but it displays only Dynamic Media with OpenAPI renditions. Dynamic Media Scene7 renditions are available only for **author** repositories.
 
 Select the rendition to open its preview and you can drag the asset from the preview to the editor. You can also click the Link icon to copy the Dynamic Media rendition to the clipboard. 
 
@@ -90,12 +96,15 @@ Watch this video for a quick demo of the integration in action.
 
 ## Configure AEM Content Advisor {#content-advisor-browser-extension-configure}
 
-Select the **Settings** icon in the AEM Content Advisor panel to configure the extension.
+To configure the extension, select the **Settings** icon in the AEM Content Advisor panel. You can also select the menu icon next to the floating AEM Content Advisor widget and select **Preferences** to open the **AEM Content Advisor preferences** page.
 
 | Setting | Description |
 | --- | --- |
 | **Show floating widget** | Displays the floating AEM Content Advisor widget on supported pages. You can use the widget to open the AEM Content Advisor panel and access suggestion options. |
 | **Show inline toolbar** | Displays the **Find related content** option when you select text on a supported page. Use this option to get asset recommendations based on the selected text. |
+| **Websites where Content Advisor is disabled** | Lists the websites where you have disabled AEM Content Advisor. Remove a website from the list to enable AEM Content Advisor on it again. See [Disable AEM Content Advisor on specific websites](#content-advisor-browser-extension-exclusion-rules). |
+| **Scroll the page while selecting a region** | Lets the page scroll while you select a region with **Suggest from region**. |
+| **Language** | Sets the display language of AEM Content Advisor. The default is **Browser default**. |
 | **Reload panel** | Reloads the AEM Content Advisor panel. |
 | **Reset layout** | Restores the AEM Content Advisor panel and floating widget to their default layout and positions. |
 | **Sign out** | Signs you out of AEM Content Advisor. |
@@ -104,14 +113,42 @@ Select the **Settings** icon in the AEM Content Advisor panel to configure the e
 
 <!--
 | **Asset reference** | Specifies how an asset is referenced when it is used in supported applications. Select **Local (DAM path)** to use the asset's AEM Assets path, or **Remote (delivery)** to use the asset's delivery URL. |
-
 -->
+
+### Disable AEM Content Advisor on specific websites {#content-advisor-browser-extension-exclusion-rules}
+
+You can disable AEM Content Advisor on websites where you do not need asset suggestions, so that the floating widget no longer appears on those websites. AEM Content Advisor continues to work on all other supported websites.
+
+Select the menu icon next to the floating AEM Content Advisor widget to view the following options:
+
+| Option | Description |
+| --- | --- |
+| **Hide for now** | Hides the floating widget temporarily. The widget appears again when you reload the page. |
+| **Disable for this site** | Disables AEM Content Advisor on the current website and adds the website to the **Websites where Content Advisor is disabled** list. |
+| **Never display** | Stops displaying the floating widget and clears the **Show floating widget** option. To display the widget again, select **Show floating widget** on the **AEM Content Advisor preferences** page, or select the **Settings** icon in the AEM Content Advisor panel and select **Show floating widget**. |
+| **Preferences** | Opens the **AEM Content Advisor preferences** page. |
+
+To disable AEM Content Advisor on a website:
+
+1. Open the website in your browser.
+1. Select the menu icon next to the floating AEM Content Advisor widget.
+1. Select **Disable for this site**.
+
+   The floating widget no longer appears on the website.
+
+To enable AEM Content Advisor on a website again:
+
+1. Select the menu icon next to the floating AEM Content Advisor widget and select **Preferences**.
+1. In **Websites where Content Advisor is disabled**, select the **X** icon next to the website.
+
+   The floating widget appears on the website again.
 
 ## Important points to note {#content-advisor-browser-extension-important-points}
 
 * The AEM Content Advisor extension is supported in Google Chrome and other browsers based on Chromium, such as Microsoft Edge.
 * Asset recommendations depend on the content available on the page or in the selected region. Pages with limited or inaccessible content might return fewer recommendations.
-* The browser extension does not work in applications that already have a [native AEM Content Advisor integration](/help/assets/integrate-adobe-non-adobe-applications.md#content-advisor-feature-support-adobe-applications), or in applications that block extensions. To request AEM Content Advisor in such web applications, email `aem-content-advisor-feedback@adobe.com`.
+* Starting with version 1.1.3, the browser extension also works in Adobe applications that have a [native AEM Content Advisor integration](/help/assets/integrate-adobe-non-adobe-applications.md#content-advisor-feature-support-adobe-applications), except Adobe Express. In these applications, you can use either the browser extension or the native integration. To check your installed version, go to `chrome://extensions` (Click **Details** to view) in your browser.
+* The browser extension does not work in Adobe Express or in applications that block extensions. To request AEM Content Advisor in such web applications, email `aem-content-advisor-feedback@adobe.com`.
 * The capabilities available in AEM Content Advisor depend on the host application. Drag and drop and adding assets directly to content are supported only when the host application allows these operations. In other applications, you can select the asset to copy it and then paste it into the editor.
 
 **See also**

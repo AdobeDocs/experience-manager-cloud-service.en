@@ -93,7 +93,7 @@ Assets view now enables you to access Dynamic Media and Dynamic Media with OpenA
 
 ### New features in AEM Forms {#forms-new-features}
 
-* **[AEM Forms AI Assistant](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agents/brand-experience/experience-production/form-creation)**: Generative AI for Adaptive Forms brings a whole new level of power and ease to your forms development processes. It allows you to build better forms faster than ever before. 
+* **AEM Forms AI Assistant**: Generative AI for Adaptive Forms brings a whole new level of power and ease to your forms development processes. It allows you to build better forms faster than ever before. 
 
    ![Generative AI Assistant, Adaptive Forms](/help/forms/assets/generative-ai-assistant.png)
 

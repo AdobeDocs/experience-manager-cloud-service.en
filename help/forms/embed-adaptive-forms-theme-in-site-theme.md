@@ -4,6 +4,7 @@ description: Learn how to integrate an Adaptive Forms theme (for example, Canvas
 keywords: adaptive forms theme, site theme, AEM Sites theme, forms theme integration, front-end pipeline, theme embedding
 feature: Adaptive Forms, Core Components
 role: Developer
+hide: true
 badgeSaas: label="AEM Forms" type="Positive" tooltip="Applies to AEM Forms)."
 exl-id: 0607e11c-84d2-42cb-be9f-acd7c328a342
 product_v2:
@@ -14,6 +15,12 @@ role_v2:
     internal-label: Developer
 ---
 # Embed an Adaptive Forms theme in an AEM Sites theme 
+
+>[!IMPORTANT]
+>
+>This feature is being updated. Do not use this feature until the update is complete.
+
+<!--
 
 You can embed an Adaptive Forms theme (such as the [AEM Forms Canvas theme](https://github.com/adobe/aem-forms-theme-canvas)) into your AEM Sites theme. That way, a single theme drives both your site pages and any Adaptive Forms embedded on those pages, with one build and one deployment via the [AEM Front-End Pipeline](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/developing-with-front-end-pipelines.html).
 
@@ -126,7 +133,7 @@ Repeat for every SCSS file under `adaptiveform/` that references images (button,
 Create **`theme/src/components/adaptiveform/_adaptiveform.scss`** in the site theme. This file must:
 
 1. Import the shared variables and mixins.
-2. Import each Adaptive Form component’s main SCSS file.
+1. Import each Adaptive Form component’s main SCSS file.
 
 Use the following as the full entry point (matches the standard integration with all Core Components–based form components):
 
@@ -226,3 +233,5 @@ This is the only change required in the existing site theme structure; all form-
 
 * [Use themes to style Core Components–based Adaptive Forms](/help/forms/using-themes-in-core-components.md)
 * [Develop with Front-End Pipelines](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/developing-with-front-end-pipelines.html)
+
+-->

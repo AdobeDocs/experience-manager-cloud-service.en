@@ -116,7 +116,7 @@ Unlike traditional keyword-based search, which looks for exact terms, AI Search 
 
 >[!IMPORTANT]
 >
->If you require searching for assets using natural language with prompts such as, `find me approved jpeg assets about coffee`, Adobe recommends to use Content Discovery Agent. For more information on how to access the agent, sample prompts, and so on, see [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md#use-cases-prompts).
+>If you require searching for assets using natural language with prompts such as, `find me approved jpeg assets about coffee`, Adobe recommends to use Content Discovery Agentic Capability. For more information on how to access the agent, sample prompts, and so on, see the [Content Discovery Agentic Capability](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md#use-cases-prompts).
 
 ### Key Benefits of AI Search
 
@@ -135,10 +135,6 @@ AI Search delivers the following key benefits:
 To enable AI Search, your environment must meet the minimum requirement:
 
 * Minimum required AEM release version is **`25520`**.
-
->[!IMPORTANT]
->
->This feature is available as Limited Availability feature. You can [create and submit an Adobe Customer Support case](https://helpx.adobe.com/enterprise/using/support-for-experience-cloud.html) to enable it for your deployment.
 
 AI Search is available for [!DNL Content Hub] environments that use the latest search stack. Adobe is rolling out the latest search stack to [!DNL Content Hub] customers in phases.
 
@@ -331,10 +327,6 @@ By default, [!DNL Content Hub] includes the following sorting options on [!DNL t
 * **Name** — orders assets alphabetically by name
 
 * **Relevance** — orders assets by their match to the active search query
-
->[!IMPORTANT]
->
->This feature is available as a **Limited Availability** feature, meaning access is granted on a phased, opt-in basis rather than being enabled for all deployments by default. You can [create and submit an Adobe Customer Support case](https://helpx.adobe.com/enterprise/using/support-for-experience-cloud.html) to enable this sorting feature for your deployment.
 
 Sorting works in [!DNL Content Hub] environments that use the latest search stack. Adobe is rolling out the latest search stack to [!DNL Content Hub] customers in phases, so availability depends on where your deployment falls in that rollout.
 

@@ -667,13 +667,13 @@ Research indicates that agentic systems are increasingly applied to workflows th
 
 Because AI agents combine reasoning with **tool use** and iterative feedback, they can address tasks that a single-response model cannot complete on its own, making them a foundational building block for the next generation of intelligent, action-taking software systems.
 
-Adobe Experience Manager ([!DNL AEM]) as a Cloud Service provides three intelligent **Agents** — the **Discovery Agent**, the **Content Optimization Agent**, and the **Governance Agent** — to enhance content management, optimization, and governance. These agents enable users to discover content quickly, optimize campaigns, and ensure compliance across digital assets through a single conversational interface. Because each agent operates through natural language, teams can perform complex content operations without manual query building or repository navigation.
+Adobe Experience Manager ([!DNL AEM]) as a Cloud Service provides three intelligent **Agentic Capabilities** — the **Discovery Agentic Capability**, the **Content Optimization Agentic Capability**, and the **Governance Agent** — to enhance content management, optimization, and governance. These agents enable users to discover content quickly, optimize campaigns, and ensure compliance across digital assets through a single conversational interface. Because each agent operates through natural language, teams can perform complex content operations without manual query building or repository navigation.
 
-**Discovery Agent**
+**Discovery Agentic Capability**
 
-The Discovery Agent delivers [!DNL AEM] content on demand through natural, conversational prompts for a streamlined, click-free discovery experience. It intelligently searches across **Assets, Content Fragments, and Adaptive Forms** to deliver relevant content such as images, videos, PDF documents, articles, and form templates. Using natural language, users search without building complex queries or applying filters in the [!DNL AEM Assets] interface. Based on the prompt, the agent returns curated results along with asset metadata and delivery URLs, ready to be embedded in other applications. This makes the Discovery Agent particularly valuable for teams that need to surface approved content rapidly across multiple channels.
+The Discovery Agentic Capability delivers [!DNL AEM] content on demand through natural, conversational prompts for a streamlined, click-free discovery experience. It intelligently searches across **Assets, Content Fragments, and Adaptive Forms** to deliver relevant content such as images, videos, PDF documents, articles, and form templates. Using natural language, users search without building complex queries or applying filters in the [!DNL AEM Assets] interface. Based on the prompt, the agent returns curated results along with asset metadata and delivery URLs, ready to be embedded in other applications. This makes the Discovery Agentic Capability particularly valuable for teams that need to surface approved content rapidly across multiple channels.
 
-Some of the key benefits of Discovery Agent include:
+Some of the key benefits of Discovery Agentic Capability include:
 
 * **Unified Content Discovery:** Access all types of [!DNL AEM] content, such as images, videos, PDF documents, articles, and forms from a single conversational interface.
 * **Faster Campaign Planning:** Quickly gather visuals and forms for marketing campaigns across Emails, Web, and Social channels.
@@ -691,9 +691,9 @@ Some of the key benefits of Discovery Agent include:
 * Find forms to apply for a job.  
 * Show assets with person in landscape orientation.  
 
-**Content Optimization Agent**
+**Content Optimization Agentic Capability**
 
-The **Content Optimization Agent** refines and adapts assets using natural language prompts. It generates new renditions, adjusts visuals, changes backgrounds, and creates channel-ready variations automatically. It works alongside the Discovery Agent and **Dynamic Media with OpenAPI** for seamless optimization, allowing teams to move directly from discovering an asset to transforming it for a specific channel without leaving the conversational workflow.
+The **Content Optimization Agentic Capability** refines and adapts assets using natural language prompts. It generates new renditions, adjusts visuals, changes backgrounds, and creates channel-ready variations automatically. It works alongside the Discovery Agent and **Dynamic Media with OpenAPI** for seamless optimization, allowing teams to move directly from discovering an asset to transforming it for a specific channel without leaving the conversational workflow.
 
 **Key Benefits:**
 
@@ -734,30 +734,30 @@ Some of the key benefits of Governance Agent include:
 
 <table>
 <td>
-   <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agents/discovery/overview">
+   <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases">
    <img alt="Discovery Agent Overview" src="./assets/discovery-agent.jpg" />
    </a>
    <div>
-      <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agents/discovery/overview">
-      <strong>Discovery Agent Overview</strong>
+      <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases">
+      <strong>Discovery Agentic Capability Overview</strong>
       </a>
    </div>
    <p>
-      <em>Overview of Discovery Agent and its conversational content discovery capabilities.</em>
+      <em>Overview of Discovery Agentic Capability and its conversational content discovery capabilities.</em>
    </p>
 </td>
 
 <td>
-   <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agents/content-optimization/overview">
+   <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases">
    <img alt="Content Optimization Overview" src="./assets/content-optimization-agent.jpeg" />
    </a>
    <div>
-      <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agents/content-optimization/overview">
-      <strong>Content Optimization Agent Overview</strong>
+      <a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases">
+      <strong>Content Optimization Agentic Capability Overview</strong>
       </a>
    </div>
    <p>
-      <em>Overview of Content Optimization Agent and supported optimization workflows.</em>
+      <em>Overview of Content Optimization Agentic Capability and supported optimization workflows.</em>
    </p>
 </td>
 
@@ -1078,11 +1078,9 @@ DAM librarians, developers, and super-users can continue to use the Admin View o
 
 For information on how to access the Assets View and some of the simplifications it offers over the Admin View, see [Introduction to Assets view](/help/assets/assets-view-introduction.md).
 
-## AI Assistant in [!DNL AEM]
+## AI in AEM as a Cloud Service
 
-The **AI Assistant in [!DNL AEM]** becomes available to all users within an organization once that organization has [completed the pre-requisite criteria](/help/implementing/cloud-manager/ai-assistant-in-aem.md#get-access) for access. Adobe Experience Manager ([!DNL AEM]) is Adobe's enterprise content and digital asset management platform, and the **AI Assistant** is a generative, conversational feature embedded within it. Access is gated behind these prerequisites, ensuring that only properly provisioned and configured organizations enable the assistant for their teams.
-
-Once enabled, the AI Assistant provides users with a guided, question-and-answer experience directly inside [!DNL AEM]. This lets teams surface product knowledge, locate relevant capabilities, and get contextual help without leaving their workflow — reducing the time spent searching documentation and increasing productivity for content and asset teams. For complete setup requirements, eligibility details, and usage guidance, see [AI Assistant in [!DNL AEM]](/help/implementing/cloud-manager/ai-assistant-in-aem.md).
+Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
 
 
 **See also**

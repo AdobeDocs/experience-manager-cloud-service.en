@@ -1,9 +1,8 @@
 ---
-title: Agentic Form Filling for Adaptive Forms
-description: Learn about Agentic Form Filling for AEM Adaptive Forms, including supported channels, form compatibility, data handling, and how to request Early Access.
+title: Intent-based Form Filling for Adaptive Forms
+description: Learn about Intent-based Form Filling for AEM Adaptive Forms, including supported channels, form compatibility, data handling, and how to request Early Access.
 feature: Adaptive Forms
 role: Admin, Developer
-hide: true
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
@@ -14,26 +13,26 @@ role_v2:
     internal-label: Developer
 ---
 
-# Agentic Form Filling for Adaptive Forms
+# Intent-based Form Filling for Adaptive Forms
 
 [!BADGE AEM Forms]{type=Positive tooltip="Applies to AEM Forms"}
 
-<span class="preview"> Agentic Form Filling is under the Early Access Program. This Early Access documentation is subject to change. You can write to [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your work email address to join the early access program and request access to the capability. </span>
+<span class="preview"> Intent-based Form Filling is under the Early Access Program. This Early Access documentation is subject to change. You can write to [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your work email address to join the early access program and request access to the capability. </span>
 
-Agentic Form Filling lets your customers complete an Adaptive Form in Adobe Experience Manager (AEM) Forms by chatting, instead of working through a traditional form layout. Customers answer questions in plain language, in an AI assistant, a chatbot on your website, or [!DNL WhatsApp], and an AI-powered form filling agent collects, validates, and submits their data for them.
+Intent-based Form Filling lets your customers complete an Adaptive Form in Adobe Experience Manager (AEM) Forms by chatting, instead of working through a traditional form layout. Customers answer questions in plain language, in an AI assistant, a chatbot on your website, or [!DNL WhatsApp], and an AI-powered form filling agent collects, validates, and submits their data for them.
 
-![Agentic Form Filling collects and validates customer answers through an AI assistant, website chatbot, or WhatsApp to complete and submit an Adaptive Form.](assets/agentic-form-filling-overview.png)
+![Intent-based Form Filling collects and validates customer answers through an AI assistant, website chatbot, or WhatsApp to complete and submit an Adaptive Form.](assets/agentic-form-filling-overview.png)
 
 
-Agentic Form Filling uses your published form's supported rules and validations and its configured submit action. See the [known Early Access limitations](#limitations).
+Intent-based Form Filling uses your published form's supported rules and validations and its configured submit action. See the [known Early Access limitations](#limitations).
 
-This article explains how an Agentic Form Filling conversation works, which channels and forms it supports, how the service handles customer data, and how to request Early Access.
+This article explains how an Intent-based Form Filling conversation works, which channels and forms it supports, how the service handles customer data, and how to request Early Access.
 
 >[!NOTE]
 >
->Agentic Form Filling is different from the Conversational Forms component, which adds a chat-style form to an AEM Sites page. Agentic Form Filling brings your existing Adaptive Forms to AI assistants, chatbots, and messaging channels.
+>Intent-based Form Filling is different from the Conversational Forms component, which adds a chat-style form to an AEM Sites page. Intent-based Form Filling brings your existing Adaptive Forms to AI assistants, chatbots, and messaging channels.
 
-## How Agentic Form Filling works {#how-it-works}
+## How Intent-based Form Filling works {#how-it-works}
 
 A conversation moves through four stages:
 
@@ -80,7 +79,7 @@ The same conversation service powers every channel, so a form behaves the same w
 
 ### AI assistants (MCP) {#mcp}
 
-Agentic Form Filling provides a [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for your organization. AI assistants and agents that support MCP connect to it and fill forms on behalf of the customer they're chatting with.
+Intent-based Form Filling provides a [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for your organization. AI assistants and agents that support MCP connect to it and fill forms on behalf of the customer they're chatting with.
 
 Each form you enable appears to the assistant as its own tool for starting a conversation, alongside shared tools for answering questions, editing an answer, and confirming the submission. The assistant chooses the right form from the tool list, and relays questions and answers between the customer and the service.
 
@@ -106,7 +105,7 @@ Customers can type cancel to stop a conversation before submission is initiated,
 
 ## Supported forms and limitations {#limitations}
 
-Agentic Form Filling works with:
+Intent-based Form Filling works with:
 
 * Adaptive Forms based on Core Components.
 * Adaptive Forms built with [!DNL Edge Delivery Services].
@@ -131,7 +130,7 @@ In natural-language mode, personal data in form answers is masked before AI fiel
 
 ## Availability and prerequisites {#prerequisites}
 
-Agentic Form Filling is available through the [!DNL AEM Forms] Early Access Program. To request access, email [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your official email address with your organization ID and program details.
+Intent-based Form Filling is available through the [!DNL AEM Forms] Early Access Program. To request access, email [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your official email address with your organization ID and program details.
 
 Before you start, make sure you have:
 
