@@ -376,7 +376,7 @@ A sample prompt: *I published a page to AEM Preview, but it hasn’t appeared. C
 
 Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
 
-The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. Learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
+The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. See the timeline [further below](#java25-announcement) and learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}
 
