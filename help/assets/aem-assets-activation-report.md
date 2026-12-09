@@ -31,7 +31,7 @@ To open the Insights dashboard:
 
 1. Navigate to your AEM Assets environment in Assets View.
 1. In the left rail, select **[!UICONTROL Insights]**.
-1. Select a tab to view its metrics. Some tabs include additional tabs, for example, **[!UICONTROL Downloads]** and **[!UICONTROL Link sharing]** for **[!UICONTROL Discovery & Share]** tab.
+1. Select a tab to view its metrics. Some tabs include additional tabs, for example, **[!UICONTROL Downloads]**, **[!UICONTROL Link sharing]**, **[!UICONTROL Search effectiveness]**, and **[!UICONTROL Adoption]** for **[!UICONTROL Discovery & Share]** tab.
 1. (Optional) Use the time frame drop-down list to change the reporting period. The default is **[!UICONTROL Last 30 days]**.
 
 ## Activation Overview: Quick reference {#quick-reference}
@@ -102,12 +102,14 @@ Together, these insights help you:
 
 ## Discovery & Share: Quick reference {#discover-and-share-quick-reference}
 
-In this section, you will find insights for Content Hub. The section includes two tabs:
+In this section, you will find insights for Content Hub. The section includes four tabs:
 
 * **Downloads**: What's being downloaded from Content Hub, by whom, and how download activity is trending over time.
 * **Link sharing**: What's being shared from Content Hub, by whom, and how sharing activity is trending over time.
+* **Search effectiveness**: How people search Content Hub: what they look for, whether they're finding it, and how they narrow down results.
+* **Adoption**: Who's using Content Hub, how actively, and where they're spending their time across the portal.
 
-![Activation Overview tab of the Insights dashboard in AEM Assets](assets/discovery-share-asset-insights.png)
+![Link sharing tab of the Discovery & Share section in the Insights dashboard in AEM Assets](assets/discovery-share-asset-insights.png)
 
 | Section | Metric | What it counts |
 | --- | --- | --- |
@@ -120,10 +122,26 @@ In this section, you will find insights for Content Hub. The section includes tw
 |  | **Links viewed** | Number of views of private and public Content Hub sharing links during the selected period. |
 |  | **Links created over time** | Private and public links created over time, grouped by day, week, or month for the selected period. |
 |  | **Link views over time** | Daily views of private and public Content Hub sharing links during the selected period. |
+| **Search effectiveness** | **Total searches** | Number of searches performed in Content Hub during the selected period. |
+|  | **Searches with results** | Number of Content Hub searches that returned at least one result during the selected period. |
+|  | **Searches with filters** | Number of Content Hub searches that used at least one filter during the selected period. |
+|  | **Top search terms** | Most frequently searched terms in Content Hub during the selected period. |
+|  | **Search query word count** | Number of Content Hub searches grouped by the number of words in the query. |
+| **Adoption** | **Active users** | Number of distinct users who logged in to Content Hub during the selected period. |
+|  | **Peak daily active users** | Highest number of distinct users active in Content Hub on a single day during the selected period. |
+|  | **Active users over time** | Number of distinct users who logged in to Content Hub during the selected period. |
+|  | **Total page views** | Total page views across Assets, Collections, and Shared during the selected period. |
+|  | **Assets page views** | Number of views of the Assets page in Content Hub during the selected period. |
+|  | **Collection page views** | Number of views of collection pages in Content Hub during the selected period. |
+|  | **Shared page views** | Number of views of shared pages in Content Hub during the selected period. |
+|  | **Page views by surface over time** | Views of Assets, Collections, and Shared content over the selected period. |
+|  | **Adoption log** | Displays the Username, Downloads, Shares, Searches, and Last logged in details for the 100 users with the most recent activity. Download the CSV to see all. |
 
 >[!NOTE]
 >
 >Data for Links created and Links viewed starts on October 22, 2026. If your selected date range begins earlier, results will only reflect data from this date forward.
+>
+>In the Adoption log, Shares counts public and private link creations, excluding views. Last logged in uses the first search on the latest active UTC day as a daily entry proxy; additional entries on that day cannot be distinguished.
 
 ## Transform & Deliver: Quick reference {#transform-and-deliver-quick-reference}
 
