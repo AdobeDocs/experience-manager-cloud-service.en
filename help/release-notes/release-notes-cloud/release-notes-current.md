@@ -54,6 +54,13 @@ Have a look at the May 2026 Release Overview video for a summary of the features
 
 The 2026.12.0 release of [!DNL Experience Manager] as a [!DNL Cloud Service] brings new capabilities across Sites, Assets, Forms, and Foundation, with a focus on conversational experiences, asset governance, and developer readiness.
 
+**Highlights of this release**
+
+* **Content Advisor wherever you work:** The Content Advisor browser extension is now generally available, bringing asset recommendations and channel-ready Dynamic Media renditions into supported web applications.
+* **AI-assisted replication troubleshooting:** CX Enterprise Coworker can investigate publishing and replication failures, explain their impact, and recommend corrective actions using natural-language prompts.
+* **Assets governance and automation:** AI-powered Digital Rights Management is available to selected customers in North America through Limited Availability, while a beta content automation skill supports background removal through Coworker Chat.
+* **Content and communication authoring:** Sites prerelease includes the Composite data type for Content Fragments. Forms capabilities include natural-language Interactive Communications authoring and reusable XDP templates and fragments.
+* **Platform changes to prepare for:** Review the upcoming Java 25 environment upgrades, new Adobe-managed CDN egress IP addresses, changes to CDN log forwarding, and the 2027 deprecated Java API timeline.
 
 Beta, Limited Availability, and prerelease capabilities are identified in the sections below.
 
