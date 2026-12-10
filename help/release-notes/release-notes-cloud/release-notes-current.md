@@ -341,12 +341,6 @@ If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be 
 
 If you want to control logging vendor ingestion costs, disable CDN log forwarding before that date.
 
-#### IMS Authentication Rich Errors {#ims-auth-rich-errors}
-
-To help troubleshoot IMS integrations, `imsauth` has added support for *rich errors*.
-
-Instead of returning only an HTTP status code, these errors provide additional context to help diagnose and resolve issues that can block authentication and access.
-
 #### 2027 removal of Deprecated Java APIs {#java-api-deprecation}
 
 Adobe periodically upgrades or replaces the Java libraries that ship with AEM. To stay security compliant, customers must update their code when those libraries change.
