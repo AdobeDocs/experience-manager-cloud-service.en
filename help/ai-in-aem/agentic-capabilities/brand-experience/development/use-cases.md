@@ -263,3 +263,52 @@ Ask Coworker for an overall security review, or focus on a specific concern in y
 | Reviewing permission-sensitive caching | "Review this auth_checker configuration and permission-check servlet."<br><br>"What should we verify to prevent unauthorized access when caching authenticated content?" |
 | Reviewing security in related AEM code | "Review these Sling servlets and filters for permission-checking issues."<br><br>"Review these OSGi CSRF and CORS configurations alongside the Dispatcher rules I've shared." |
 | Performing an overall security review | "Review the Dispatcher configuration and related AEM code I've shared for security weaknesses."<br><br>"Prioritize the findings by severity and recommend improvements within our control in AEM as a Cloud Service." |
+
+
+### AEM Replication Troubleshooting {#aem-replication-troubleshooting}
+
+The AEM Replication Troubleshooting skill helps you understand why content failed to publish or unpublish, why published changes are delayed, or whether a replication queue is backed up in AEM as a Cloud Service. Ask Coworker to investigate failures and content distribution metrics, explain what happened and which content is affected, and recommend what to do next without manually piecing together error messages and queue information.
+
+Identify the environment and time period you want to investigate, if you know them. You can also ask "What environments can I check for replication problems?" Coworker can discover accessible environments and recent failures, so you do not need a replication package ID to get started. If you do not specify a time period, Coworker checks the last 24 hours and states the window used. Follow-up questions can refer to an environment or failure already discussed.
+
+This skill is read-only and limited to environments you are authorized as an AEM administrator to access in AEM as a Cloud Service. It does not publish or unpublish content, remove items from queues, or change configuration. It provides steps you can take yourself and identifies when Adobe Support is needed. AEM 6.5 and AMS environments are outside its scope. For Dispatcher or CDN caching issues without an underlying replication failure, see [AEM Dispatcher Insights](#aem-dispatcher-insights).
+
+AI can make mistakes, so review findings and recommended actions before acting on them.
+
+#### Replication Failures and Root-Cause Analysis {#replication-failures-root-cause-analysis}
+
+Find failed publishing or unpublishing requests, understand the errors behind them, and get guidance on resolving the problem and preventing it from happening again. You can start with a symptom, a specific failure, or an error message you paste into the conversation.
+
+| Capability | Sample Prompts |
+| --- | --- |
+| Finding replication failures | "Check replication failures for my production environment in the last 24 hours."<br><br>"Did any content fail to publish or unpublish this morning?" |
+| Explaining failed publishing | "Why didn't my image publish, and how do I fix it?"<br><br>"Our AEM-authored content page failed to preview in Edge Delivery Services. What went wrong?" |
+| Investigating a specific failure | "Show me the details of that failure, including the affected paths and retries."<br><br>"Investigate this replication package ID and explain why it failed." |
+| Understanding error messages | "My page publish failed with this error. What does it mean?"<br><br>"Explain this replication stack trace and what I should do next." |
+| Assessing impact | "Is this failure blocking other content from publishing?"<br><br>"Which content is affected, and is there evidence the queue is still blocked?" |
+| Getting remediation and prevention guidance | "How do I resolve this failure, and which steps require Adobe Support?"<br><br>"What should we change to prevent this publishing problem from happening again?" |
+
+#### Queue Health and Distribution Performance {#replication-queue-health-distribution-performance}
+
+Understand whether content is waiting to be distributed, investigate delays across author and publish, and check whether a backlog is recovering.
+
+Findings depend on the available evidence. Missing metrics are not treated as zero or proof that distribution is healthy, and a large queue alone does not establish that it is blocked or overloaded.
+
+| Capability | Sample Prompts |
+| --- | --- |
+| Checking queue health | "Is the replication queue in production backed up?"<br><br>"Check content distribution health for stage over the last two hours." |
+| Investigating backlog and recovery | "Was the replication queue blocked during that incident?"<br><br>"Did the backlog drain afterward, or is content still waiting?" |
+| Visualizing queue and retry trends | "Plot the author publish queue size between 10:00 and 14:00 UTC today using five-minute samples."<br><br>"Show queue size and retries in separate charts for that same period." |
+| Investigating slow distribution | "Publishing was slow this morning. Compare author and publish distribution metrics for that period."<br><br>"What do throughput, latency, and retries tell us about the delay?" |
+
+#### Distribution Authentication Errors {#replication-distribution-authentication-errors}
+
+Investigate HTTP 401 and 403 errors from the content distribution service, understand whether they are isolated or persistent, and determine the next steps. These checks concern distribution authentication, rather than access errors returned to visitors browsing your website.
+
+Authentication-error investigations support a maximum seven-day window per query. If you request a longer period, Coworker checks the most recent seven days and explains the adjustment. You can then ask it to check an earlier seven-day window.
+
+| Capability | Sample Prompts |
+| --- | --- |
+| Finding distribution authentication errors | "Check for 401/403 distribution errors in production over the last two days."<br><br>"Are authentication errors causing our publishing failures?" |
+| Understanding the pattern and impact | "Was that an isolated authentication error or a persistent problem?"<br><br>"When were these errors last seen, and what evidence links them to the publishing failures?" |
+| Identifying next steps | "What should I do about these distribution authentication errors?"<br><br>"Does this require Adobe Support, and what findings should I include in the support case?" |

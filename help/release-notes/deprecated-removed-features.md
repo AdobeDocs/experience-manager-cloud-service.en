@@ -37,12 +37,7 @@ During the deprecation time window, Adobe will remind customers of the actions t
 
 >[!IMPORTANT]
 >
->Several [deprecated APIs](#aem-apis) will be removed on **March 31, 2027**. Please review these key dates and impacts:
->
->* **Starting November 2026**: Actions Center notification emails are sent as a reminder to remove usage of these APIs, if a pipeline has been recently executed.
->* **December 2026**: Cloud Manager pipelines that contain code using these APIs will **pause** during the **Code Quality** step. A Deployment Manager, Project Manager, or Business Owner can override the issue to allow the pipeline to proceed. *This may slow your ability to validate and release code changes.*
->* **January 2027**: Cloud Manager pipelines that contain code using these APIs will **fail** during the **Code Quality** step. Deployments will be blocked until the deprecated API usage is removed. *This may prevent you from releasing time-sensitive updates and could impact your business operations.*
->* **March 31 2027**: Environments still using deprecated APIs will have the libraries removed from the AEM product injected into their custom project code and will not be subject to Adobe’s standard commitments around performance and availability. Application stability and uptime may be negatively affected, and security risk exposure may increase further. The libraries will need to be removed later in 2027.
+>Several deprecated Java APIs will be removed from the AEM Cloud Service SDK in March 2027, followed by Cloud Manager deployment pauses and failures starting in April 2027 and removal from new AEM releases in October 2027. See the [Deprecated APIs timeline](#aem-apis-timeline) for the key dates and impacts.
 
 ## Deprecated Functionality {#deprecated-features}
 
@@ -93,17 +88,20 @@ This section lists functionality that has been removed.
 
 ## Deprecated APIs {#aem-apis}
 
-The APIs in the table below (click to expand to see it) have been announced as deprecated, but have not yet been removed.  Usage of these APIs must cease before the target removal date or you risk issues related to performance, availability, and security. Some APIs reference the API Removal Guidance section below.
+The APIs in the table below (click to expand to see it) have been announced as deprecated, but have not yet been removed. Usage of these APIs must cease before the target removal date or you risk issues related to performance, availability, and security. Some APIs reference the API Removal Guidance section below.
 
->[!IMPORTANT]
->
->Several [deprecated APIs](#aem-apis) will be removed on **March 31, 2027**. Please review these key dates and impacts:
->
->* **Starting November 2026**: Actions Center notification emails are sent as a reminder to remove usage of these APIs.
->* **December 2026**: Cloud Manager pipelines that contain code using these APIs will **pause** during the **Code Quality** step. A Deployment Manager, Project Manager, or Business Owner can override the issue to allow the pipeline to proceed. *This may slow your ability to validate and release code changes.*
->* **January 2027**: Cloud Manager pipelines that contain code using these APIs will **fail** during the **Code Quality** step. Deployments will be blocked until the deprecated API usage is removed. *This may prevent you from releasing time-sensitive updates and could impact your business operations.*
->* **March 31 2027**: Environments still using deprecated APIs will have the libraries removed from the AEM product injected into their custom project code and will not be subject to Adobe’s standard commitments around performance and availability. Application stability and uptime may be negatively affected, and security risk exposure may increase further. The libraries will need to be removed later in 2027.
->
+Removal happens in two stages. Deprecated APIs are first removed from the AEM Cloud Service SDK, which means code can no longer use them when building and testing locally with newer SDK versions. They are removed from AEM as a Cloud Service itself later, so existing deployed code that references them continues to run for a limited period. The table lists both dates.
+
+### Timeline for the 2027 removal of deprecated Java APIs {#aem-apis-timeline}
+
+Adobe periodically upgrades or replaces the Java libraries that ship with AEM. To stay security compliant, customers must update their code when those libraries change. Review these key dates and impacts for the APIs with a 2027 removal date:
+
+* **March 30, 2027**: Adobe removes deprecated APIs from the **AEM as a Cloud Service SDK**. Cloud environments are not affected on this date. To build and test locally with newer SDK versions, remove references to these APIs from your code.
+* **April 27, 2027**: Cloud Manager **pauses** deployments that include references to deprecated APIs. You can resume the deployment without removing the references, but Adobe encourages you to remove them now.
+* **June 15, 2027**: Cloud Manager **fails** deployments that include references to deprecated APIs. You cannot release new code to production, including fixes for production issues or business-critical features, until the references are removed. **Plan to complete this work before this date.**
+* **October 18, 2027**: Adobe removes deprecated APIs from new AEM releases. Applications that still reference them stop receiving AEM updates, including new features and bug fixes, and may face stability, uptime, and security risks.
+
+### Deprecated API list {#deprecated-api-list}
 
 <details>
   <summary>Expand to see the list of deprecated APIs.</summary>
@@ -119,55 +117,55 @@ The APIs in the table below (click to expand to see it) have been announced as d
     <td>org.bson<br/>org.bson.assertions<br/>org.bson.codecs<br/>org.bson.codecs.configuration<br/>org.bson.codecs.pojo<br/>org.bson.codecs.pojo.annotations<br/>org.bson.conversions<br/>org.bson.diagnostics<br/>org.bson.internal<br/>org.bson.io<br/>org.bson.json<br/>org.bson.types<br/>org.bson.util</td>
     <td></td>
     <td>10/31/2022</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>com.github.jknack.handlebars<br>com.github.jknack.handlebars.cache<br>com.github.jknack.handlebars.context<br>com.github.jknack.handlebars.helper<br>com.github.jknack.handlebars.io</td>
     <td></td>
     <td>07/10/2024</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>org.apache.jackrabbit.webdav.client.methods</td>
     <td></td>
     <td>2/13/2026</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>com.day.cq.xss<br>com.day.cq.xss.taglib<br>com.day.cq.xss.impl</td>
     <td>Use org.apache.sling.xss instead.</td>
     <td>12/12/2023</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>com.day.cq.wcm.commons.utils</td>
     <td>Use com.day.cq.wcm.commons instead.</td>
     <td>10/27/2026</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>  
   <tr>
     <td>org.apache.tika<br>org.apache.tika.concurrent<br>org.apache.tika.config<br>org.apache.tika.detect<br>org.apache.tika.embedder<br>org.apache.tika.exception<br>org.apache.tika.extractor<br>org.apache.tika.fork<br>org.apache.tika.io<br>org.apache.tika.language<br>org.apache.tika.language.detect<br>org.apache.tika.language.translate<br>org.apache.tika.metadata<br>org.apache.tika.mime<br>org.apache.tika.parser<br>org.apache.tika.parser.apple<br>org.apache.tika.parser.asm<br>org.apache.tika.parser.audio<br>org.apache.tika.parser.captioning<br>org.apache.tika.parser.captioning.tf<br>org.apache.tika.parser.chm<br>org.apache.tika.parser.chm.accessor<br>org.apache.tika.parser.chm.assertion<br>org.apache.tika.parser.chm.core<br>org.apache.tika.parser.chm.exception<br>org.apache.tika.parser.chm.lzx<br>org.apache.tika.parser.code<br>org.apache.tika.parser.crypto<br>org.apache.tika.parser.ctakes<br>org.apache.tika.parser.dbf<br>org.apache.tika.parser.dif<br>org.apache.tika.parser.digest<br>org.apache.tika.parser.dwg<br>org.apache.tika.parser.envi<br>org.apache.tika.parser.epub<br>org.apache.tika.parser.executable<br>org.apache.tika.parser.external<br>org.apache.tika.parser.feed<br>org.apache.tika.parser.font<br>org.apache.tika.parser.gdal<br>org.apache.tika.parser.geo.topic<br>org.apache.tika.parser.geo.topic.gazetteer<br>org.apache.tika.parser.geoinfo<br>org.apache.tika.parser.grib<br>org.apache.tika.parser.hdf<br>org.apache.tika.parser.html<br>org.apache.tika.parser.image<br>org.apache.tika.parser.image.xmp<br>org.apache.tika.parser.iptc<br>org.apache.tika.parser.isatab<br>org.apache.tika.parser.iwork<br>org.apache.tika.parser.iwork.iwana<br>org.apache.tika.parser.jdbc<br>org.apache.tika.parser.journal<br>org.apache.tika.parser.jpeg<br>org.apache.tika.parser.mail<br>org.apache.tika.parser.mat<br>org.apache.tika.parser.mbox<br>org.apache.tika.parser.microsoft<br>org.apache.tika.parser.microsoft.ooxml<br>org.apache.tika.parser.microsoft.ooxml.xslf<br>org.apache.tika.parser.microsoft.ooxml.xwpf<br>org.apache.tika.parser.microsoft.ooxml.xwpf.ml2006<br>org.apache.tika.parser.microsoft.xml<br>org.apache.tika.parser.mp3<br>org.apache.tika.parser.mp4<br>org.apache.tika.parser.ner<br>org.apache.tika.parser.ner.corenlp<br>org.apache.tika.parser.ner.grobid<br>org.apache.tika.parser.ner.mitie<br>org.apache.tika.parser.ner.nltk<br>org.apache.tika.parser.ner.opennlp<br>org.apache.tika.parser.ner.regex<br>org.apache.tika.parser.netcdf<br>org.apache.tika.parser.ocr<br>org.apache.tika.parser.odf<br>org.apache.tika.parser.opendocument<br>org.apache.tika.parser.pdf<br>org.apache.tika.parser.pkg<br>org.apache.tika.parser.pot<br>org.apache.tika.parser.prt<br>org.apache.tika.parser.recognition<br>org.apache.tika.parser.recognition.tf<br>org.apache.tika.parser.rtf<br>org.apache.tika.parser.sentiment<br>org.apache.tika.parser.strings<br>org.apache.tika.parser.txt<br>org.apache.tika.parser.utils<br>org.apache.tika.parser.video<br>org.apache.tika.parser.wordperfect<br>org.apache.tika.parser.xml<br>org.apache.tika.sax<br>org.apache.tika.sax.xpath<br>org.apache.tika.utils<br>org.apache.tika.parser.microsoft.ooxml.xps</td>
     <td></td>
     <td>4/30/2026</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>org.apache.commons.fileupload<br>org.apache.commons.fileupload.disk<br>org.apache.commons.fileupload.portlet<br>org.apache.commons.fileupload.servlet<br>org.apache.commons.fileupload.util</td>
     <td>Use the official Servlet API for handling file uploads instead.</td>
     <td>2/6/2026</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>opennlp.tools.chunker<br>opennlp.tools.dictionary<br>opennlp.tools.dictionary.serializer<br>opennlp.tools.ml<br>opennlp.tools.ml.maxent<br>opennlp.tools.ml.maxent.io<br>opennlp.tools.ml.maxent.quasinewton<br>opennlp.tools.ml.model<br>opennlp.tools.ml.perceptron<br>opennlp.tools.namefind<br>opennlp.tools.ngram<br>opennlp.tools.postag<br>opennlp.tools.tokenize<br>opennlp.tools.tokenize.lang<br>opennlp.tools.util<br>opennlp.tools.util.eval<br>opennlp.tools.util.ext<br>opennlp.tools.util.featuregen<br>opennlp.tools.util.model</td>
     <td></td>
     <td>6/30/2026</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
   <tr>
     <td>com.day.cq.commons.predicate</td>
     <td>Use com.day.cq.commons.predicates instead.</td>
     <td>6/1/2024</td>
-    <td>3/31/2027</td>
+    <td>10/18/2027<br>(SDK: 3/30/2027)</td>
   </tr>
  <tr>
     <td>com.day.cq.contentsync.handler.util</td>
@@ -228,7 +226,7 @@ The APIs in the table below (click to expand to see it) have been announced as d
 
 ## Removed APIs {#removed-apis}
 
-This section lists APIs that have been deprecated and removed. Some APIs reference the API Removal Guidance section below.
+This section lists APIs that have been deprecated and removed from AEM as a Cloud Service. Some APIs reference the API Removal Guidance section below.
 
 <details>
   <summary>Expand to see the list of removed APIs.</summary>
@@ -373,11 +371,9 @@ This section reflects API removal guidance for various APIs in the tables above.
 
 To identify which deprecated Java APIs your code is using, integrate the [AEM as a Cloud Service SDK Build Analyzer Maven Plugin](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/developing/archetype/build-analyzer-maven-plugin) into your Maven project and run it locally. The report lists all detected deprecated API usages and indicates which OSGi bundle is referencing each API. Reference [this tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/developing/advanced/deprecated-apis-find-removal) to learn how to use the Maven Plugin.
 
-While you should remediate all deprecated APIs over time, prioritize any APIs listed in the Deprecated API table with a Target Removal date of March 31, 2027 (or earlier).
+While you should remediate all deprecated APIs over time, prioritize any APIs listed in the Deprecated API table with a Target Removal Date of October 18th, 2027 or earlier, which will be removed from the SDK on March 30, 2027.
 
-After updating your code, verify that no deprecated API usage remains in Cloud Manager by checking the results of the code quality step.
-
-If the updates are not made by March 31st, 2027, environments still using deprecated APIs will have the libraries removed from the AEM product injected into their custom project code and will not be subject to Adobe’s standard commitments around performance and availability. Application stability and uptime may be negatively affected, and security risk exposure may increase further. The libraries will need to be removed later in 2027.
+After updating your code, verify that no deprecated API usage remains in Cloud Manager by checking the results of the code quality step. See the [timeline](#aem-apis-timeline) for the dates when deployments are paused and then blocked.
 
 ### General Guidelines
 

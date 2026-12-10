@@ -25,6 +25,7 @@ Additionally, confidence scores for every extraction allows for human in the loo
 >
 >DRM service is available as a Limited Availability feature for selected customers in North America. During this phase, Adobe is validating the experience with participating customers. There will be a phased rollout with broader General Availability planned for January 2027. Availability and timing may be updated as the rollout progresses.
 
+
 ## Upload a license {#upload-and-review-license}
 
 You can create a license from a usage-rights document. AI extracts the information from the document, but you need to review the information before saving it.
