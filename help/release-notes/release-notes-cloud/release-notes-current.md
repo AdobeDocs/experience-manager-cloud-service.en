@@ -296,11 +296,11 @@ Style Core Components based Adaptive Forms visually in the Theme Editor and prev
 
 #### Replication troubleshooting in CX Enterprise Coworker {#coworker-replication-troubleshooting}
 
-In mid-January, developers will be able to use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
+You can use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
 
 The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
-A sample prompt: *I published a page to AEM Preview, but it hasn't appeared. Can you check whether the replication request failed or is still queued?*
+A sample prompt: *I published a page, but it hasn't appeared. Can you check whether the replication request failed or is still queued?*
 
 [Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 
