@@ -121,8 +121,6 @@ Some of the key benefits include:
 * **Pick exactly what you need**: Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
 * **Works where you author**: AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe products such as Adobe Acrobat on the web (except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft PowerPoint, and any other web application.
 
-* **Channel-ready Dynamic Media renditions:** Choose from image presets, Smart Crops, formats, and color profiles. Preview adjustments in real time using Dynamic Media modifiers, and insert the rendition directly into your editor.
-
    ![Content Advisor Browser Extension](/help/release-notes/assets/content-advisor-browser-extension-ga.png)
 
 For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
