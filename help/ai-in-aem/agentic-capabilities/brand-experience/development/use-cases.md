@@ -267,7 +267,7 @@ Ask Coworker for an overall security review, or focus on a specific concern in y
 
 ### AEM Replication Troubleshooting {#aem-replication-troubleshooting}
 
-Note: This capability is expected to be available by the end of December.
+Note: This capability is expected to be available in mid-January, 2027.
 
 The AEM Replication Troubleshooting skill helps you understand why content failed to publish or unpublish, why published changes are delayed, or whether a replication queue is backed up in AEM as a Cloud Service. Ask Coworker to investigate failures and content distribution metrics, explain what happened and which content is affected, and recommend what to do next without manually piecing together error messages and queue information.
 
