@@ -191,7 +191,7 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 
 | **Flag ID**  | **Flag Name** | **Description**  |
 |---|---|---|
-| ATTACK | Attack | An aggregation of flags related to malicious traffic (SQLI, CMDEXE, XSS, etc). See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
+| ATTACK | Attack | An aggregation of the following attack signals: `SQLI`, `TRAVERSAL`, `NOTUTF8`, `NULLBYTE`, `DATACENTER`, and `TORNODE`. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | ATTACK-FROM-BAD-IP | Attack from bad IP | Similar to the ATTACK flag, but "logically AND-ed" with the `BAD-IP` flag so a request is flagged if it matched both ATTACK and BAD-IP. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | SQLI  | SQL Injection  | SQL Injection is the attempt to gain access to an application or obtain privileged information by executing arbitrary database queries.  |
 | BACKDOOR  |  Backdoor | A backdoor signal is a request which attempts to determine if a common backdoor file is present on the system.  |
