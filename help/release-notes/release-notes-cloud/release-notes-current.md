@@ -296,7 +296,7 @@ Style Core Components based Adaptive Forms visually in the Theme Editor and prev
 
 #### Replication troubleshooting in CX Enterprise Coworker {#coworker-replication-troubleshooting}
 
-Expected later in December 2026, developers will be able to use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
+In mid-January, developers will be able to use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
 
 The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
