@@ -15,6 +15,12 @@ role_v2:
 
 # Manage [!DNL Dynamic Media] templates{#dynamic-media-templates}
 
+>[!CONTEXTUALHELP]
+>id="assets_dm_templates"
+>title="Manage Dynamic Media templates"
+>abstract="Create and personalize image and text banners on the fly, with an easy-to-use WYSIWYG interface, and embed the Dynamic Media URL in any first or third- party application, to drive highly engaging experiences. Give it a try!"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="Watch Video"
+
 Create real time customizable templates for your banners and flyers using [!DNL Dynamic Media] templates, a WYSIWYG template editor. Publish your [!DNL Dynamic Media] template and use it in downstream applications. A [!DNL Dynamic Media] template includes image, text, shape, and countdown timer layers. Add parameters to the image, text, shape, and countdown timer layers of the template and use [[!DNL Dynamic Media] URLs](https://experienceleague.adobe.com/en/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) to reposition and resize the layer and update its content in real-time. 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3451727/?learn=on&enablevpops){transcript=true}
