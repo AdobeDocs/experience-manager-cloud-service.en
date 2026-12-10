@@ -167,7 +167,7 @@ Logs sent this way are independent of [Log Forwarding](/help/implementing/develo
 
 **How telemetry is identified** — each trace and metric carries resource attributes that identify its source, including:
 
-* `service.name` — identifies your program, environment, service, and tier (for example, `cm-p<program>-e<environment>-aem-publish-prod`).
+* `service.name` — identifies your program, environment, service, and tier (for example, `cm-p<program>-e<environment>-aem-publish-prod`). You can [customize this name](#customize-service-name).
 * `deployment.environment` — the environment type (for example, `prod` or `stage`).
 
 Information about the Cloud Service runtime and the platform that hosts your application — such as internal hostnames, addresses, container identifiers, and operating-system or process details — is removed before any data leaves your environment.
@@ -194,6 +194,17 @@ Add a `config/otel.yaml` file to your Cloud Manager Config Pipeline repository. 
 
 See [Example configuration](#example-configuration) below for the exact file format, including examples for New Relic, Dynatrace, Grafana Cloud, Splunk, Datadog, Dash0, and generic or self-hosted endpoints.
 
+#### Endpoint value {#endpoint-value}
+
+Set `endpoint` to a plain `https://` URL, for example `https://otlp.example.com:4318`. The Configuration Pipeline fails validation if the endpoint contains any of the following characters:
+
+* `$`, `{`, or `}`
+* Spaces, tabs, and other whitespace or control characters
+
+These characters are reserved by the collector's configuration format. Provide the endpoint as a literal value, and replace any placeholder in the examples on this page, such as `{your-environment-id}`, with your own value, including the braces.
+
+If your provider requires a token or key, do not put it in the endpoint. Store it in a secret environment variable and reference it from `authHeaderValue` with `${{secrets.NAME}}`, as described in [Step 3](#configure-credential).
+
 ### Step 3: Configure your authentication credential {#configure-credential}
 
 Provide the credential that your APM provider requires by declaring a [secret environment variable](/help/operations/config-pipeline.md#secret-env-vars) named `OTEL_CUSTOMER_AUTH` in Cloud Manager. Set **Service Applied** to **All** so the credential is available to the author, publish, and preview tiers.
@@ -215,6 +226,10 @@ Set the value according to your provider's authentication method:
 >[!CAUTION]
 >
 >`OTEL_CUSTOMER_AUTH` is a credential. Always declare it as a **secret** environment variable so its value is never stored in Git or exposed in logs.
+
+>[!NOTE]
+>
+>The value of the secret must not contain the character sequence `${`, which is reserved by the collector's configuration format. The Configuration Pipeline fails validation if it does. If your credential legitimately requires this sequence, contact support.
 
 #### Provider-specific settings {#provider-specific}
 
@@ -429,6 +444,48 @@ If this data appears, the integration is working.
 >
 >To confirm that your endpoint and credential work, the Configuration Pipeline sends a single test span to your APM provider each time it validates your configuration. It appears under the service name `otel-config-operator-validator` and can be safely ignored.
 
+## Customize the service name {#customize-service-name}
+
+By default, your telemetry is identified in your APM provider by a `service.name` that includes your program, environment, and tier (see [What data is sent](#what-data-is-sent)). To make the names match your own conventions, declare one or both of the following variables in Cloud Manager.
+
+| Variable | Value | Effect |
+|---|---|---|
+| `OTEL_CUSTOMER_SVCNAME_PREFIX` | Your prefix, for example `acme-web`. | Puts your prefix and ` \| ` in front of the service name. |
+| `OTEL_INCLUDE_SVCNAME_SUFFIX` | `true` | Keeps the full default name, which identifies your program and environment, after your prefix. Has no effect unless you also set a prefix. Any other value is ignored. |
+
+The resulting `service.name` for the publish tier is:
+
+| Variables you set | `service.name` |
+|---|---|
+| Neither (default) | `cm-p<program>-e<environment>-aem-publish-prod` |
+| `OTEL_CUSTOMER_SVCNAME_PREFIX` set to `acme-web` | `acme-web \| aem-publish` |
+| `OTEL_CUSTOMER_SVCNAME_PREFIX` set to `acme-web`, and `OTEL_INCLUDE_SVCNAME_SUFFIX` set to `true` | `acme-web \| cm-p<program>-e<environment>-aem-publish-prod` |
+
+The author tier follows the same pattern, with `aem-author` in place of `aem-publish`, so the author and publish tiers always remain separate services.
+
+In addition:
+
+* The prefix is also put in front of `service.instance.id`, which tells the running instances of a tier apart, using the same ` | ` separator. This happens whenever a prefix is set, whether or not you set `OTEL_INCLUDE_SVCNAME_SUFFIX`. Each instance stays distinct.
+* The names apply to traces, metrics, and logs alike, so all three signals appear under the same service in your APM provider.
+* The variables change only the names in the telemetry sent to your APM provider.
+
+### Set the variables {#set-service-name-variables}
+
+1. Add the variables to each environment you want to name, as described in [Environment Variables in Cloud Manager](/help/implementing/cloud-manager/environment-variables.md). For each variable:
+
+   * Use a regular variable, not a secret.
+   * Set **Service Applied** to **All**. The component that sends your telemetry is shared by all tiers of the environment, so a variable that applies to only the author, publish, or preview service is not used.
+
+1. Save the configuration. Cloud Manager updates the environment. Telemetry sent after the update completes uses the new names. Telemetry that your provider already received keeps its old names.
+
+>[!IMPORTANT]
+>
+>Choose names that keep your environments apart. Without `OTEL_INCLUDE_SVCNAME_SUFFIX`, the service name does not include your program or environment. If two environments use the same prefix and send to the same account in your APM provider, their telemetry appears as one service. Set a different prefix on each environment, for example `acme-web-stage` and `acme-web-prod`, or set `OTEL_INCLUDE_SVCNAME_SUFFIX` to `true`.
+
+>[!NOTE]
+>
+>Changing a service name creates a new service in your APM provider. Existing data stays under the old name, and dashboards, alerts, and service-level objectives that refer to the service name must be updated. Decide on your naming before you build them. Some providers limit the length or characters of a service name, so keep your prefix short and use letters, numbers, hyphens, and underscores.
+
 ## Troubleshooting {#troubleshooting}
 
 If telemetry does not appear in your APM provider, check the following:
@@ -440,9 +497,13 @@ If telemetry does not appear in your APM provider, check the following:
 | No data after the pipeline completes | Confirm the Config Pipeline completed successfully since your last change. Allow a few minutes for the first data to arrive, then recheck the endpoint URL and the `OTEL_CUSTOMER_AUTH` value. |
 | Authentication errors or rejected data | Verify that the `OTEL_CUSTOMER_AUTH` value matches your provider's required format (see [Step 3](#configure-credential) and [Provider-specific settings](#provider-specific)). Common mistakes are including or omitting a scheme word (`Basic`, `Bearer`, or `Api-Token`) and using the wrong key — for example, a New Relic User (`NRAK-`) key instead of an ingest License key. |
 | Endpoint unreachable | Confirm the endpoint URL and region are correct and that the endpoint is reachable over HTTPS. If your endpoint is private, or your provider requires traffic from a known IP address, enable [Advanced Networking with dedicated egress](#network-connectivity). |
+| Configuration Pipeline error: `[endpoint error] value must not contain '$', '{', or '}'`, or `[endpoint error] value must not contain whitespace or control characters` | The `endpoint` contains a reserved character or whitespace. Set it to a plain `https://` URL, for example `https://otlp.example.com:4318`, and replace any placeholder such as `{your-environment-id}` with your own value. Move any token to a secret and reference it from `authHeaderValue` with `${{secrets.NAME}}`. See [Endpoint value](#endpoint-value). |
+| Configuration Pipeline error: `[authHeaderValue error] the referenced secret's value must not contain '${'` | The secret referenced by `authHeaderValue` has a value that contains `${`. Use a credential value without that character sequence. If your credential legitimately requires it, contact support. See [Step 3](#configure-credential). |
 | Unsure whether Advanced Networking is needed | You need it only if your APM endpoint is not reachable from the public internet, or your provider requires you to allow-list a stable source IP address. Public SaaS endpoints, such as the provider examples above, do not require it. |
 | No log entries, but traces and metrics appear | Confirm logs is enabled in your configuration (see [What data is sent](#what-data-is-sent)). Only entries at `WARN` level and above are sent, so if your application has not logged a warning or error recently, there may be nothing to send yet. |
 | Duplicate log messages at your destination | You likely have both this integration's logs and [Log Forwarding](/help/implementing/developing/introduction/log-forwarding.md) sending to the same destination. See [Overview](#overview) — enable only one path per destination. |
+| Service names did not change | Confirm that each variable is spelled exactly as shown, is a regular (not secret) variable, and has **Service Applied** set to **All**, and that Cloud Manager has finished updating the environment. Only telemetry sent after the update uses the new names. See [Customize the service name](#customize-service-name). |
+| Two environments appear as one service | They use the same `OTEL_CUSTOMER_SVCNAME_PREFIX`, and `OTEL_INCLUDE_SVCNAME_SUFFIX` is not set to `true`. Use a different prefix on each environment, or set `OTEL_INCLUDE_SVCNAME_SUFFIX` to `true`. |
 | An unfamiliar service named `otel-config-operator-validator` | This is the test span that the Configuration Pipeline sends to check your endpoint and credential. It is expected and can be ignored. |
 
 If telemetry still does not appear after these checks, contact [aemcs-otel-access@adobe.com](mailto:aemcs-otel-access@adobe.com) with your program and environment details.
