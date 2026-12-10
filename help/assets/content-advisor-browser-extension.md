@@ -23,7 +23,7 @@ Use the power of AEM Content Advisor for AEM Assets, in the application of your 
 
 * **Pick exactly what you need.** Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
 
-* **Works where you author.** AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe CX Enterprise products (including those that have a native AEM Content Advisor integration, except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft Powerpoint, and any other web application.
+* **Works where you author**: AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe products such as Adobe Acrobat on the web (except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft PowerPoint, and any other web application.
 
 >[!IMPORTANT]
 > 

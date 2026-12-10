@@ -114,9 +114,14 @@ Some of the key benefits include:
 * **Pick exactly what you need**: Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
 * **Works where you author**: AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe products such as Adobe Acrobat on the web (except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft PowerPoint, and any other web application.
 
+* **Channel-ready Dynamic Media renditions:** Choose from image presets, Smart Crops, formats, and color profiles. Preview adjustments in real time using Dynamic Media modifiers, and insert the rendition directly into your editor.
+
    ![Content Advisor Browser Extension](/help/release-notes/assets/content-advisor-browser-extension-ga.png)
 
 For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
+
+
+### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets Limited Availability Features {#assets-limited-availability-features}
 
 #### AI-powered Digital Rights Management (DRM) service {#ai-powered-digital-rights-management}
 
@@ -124,8 +129,9 @@ AI automatically [processes license documents, extracts usage rights and stores 
 
 Additionally, confidence scores for every extraction allows for human in the loop workflows. This enables customers to maintain a centralized, reusable library of license records and associate licenses with multiple assets. Updates to license details automatically apply to all associated assets, simplifying rights management and reducing manual effort. This capability helps organizations maintain consistent usage-rights information, improve governance, and ensure compliance with licensing terms and restrictions.
 
-
-### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets Limited Availability Features {#assets-limited-availability-features}
+>[!IMPORTANT]
+>
+>DRM service is available as a Limited Availability feature for selected customers in North America. During this phase, Adobe is validating the experience with participating customers. There will be a phased rollout with broader General Availability planned for January 2027. Availability and timing may be updated as the rollout progresses.
 
 
 #### Native Dynamic Media Template component in Adobe Journey Optimizer {#dynamic-media-component-ajo}
