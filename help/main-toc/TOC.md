@@ -279,6 +279,7 @@ user-guide-title: AEM as a Cloud Service
     + [Current Release Notes for Universal Editor](/help/release-notes/universal-editor/current.md)
     + [Preview Release Notes for the Universal Editor](/help/release-notes/universal-editor/preview.md)
     + 2026 {#2026}
+      + [2026.12.03 Release Notes](/help/release-notes/universal-editor/2026/2026-12-03.md)
       + [2026.11.26 Release Notes](/help/release-notes/universal-editor/2026/2026-11-26.md)
       + [2026.11.19 Release Notes](/help/release-notes/universal-editor/2026/2026-11-19.md)
       + [2026.11.12 Release Notes](/help/release-notes/universal-editor/2026/2026-11-12.md)
