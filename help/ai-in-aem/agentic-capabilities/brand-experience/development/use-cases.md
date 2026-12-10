@@ -267,8 +267,6 @@ Ask Coworker for an overall security review, or focus on a specific concern in y
 
 ### AEM Replication Troubleshooting {#aem-replication-troubleshooting}
 
-Note: This capability is expected to be available in mid-January, 2027.
-
 The AEM Replication Troubleshooting skill helps you understand why content failed to publish or unpublish, why published changes are delayed, or whether a replication queue is backed up in AEM as a Cloud Service. Ask Coworker to investigate failures and content distribution metrics, explain what happened and which content is affected, and recommend what to do next without manually piecing together error messages and queue information.
 
 Identify the environment and time period you want to investigate, if you know them. You can also ask "What environments can I check for replication problems?" Coworker can discover accessible environments and recent failures, so you do not need a replication package ID to get started. If you do not specify a time period, Coworker checks the last 24 hours and states the window used. Follow-up questions can refer to an environment or failure already discussed.
