@@ -50,6 +50,19 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Stay secure and on-brand with passwords, expiration, revocation, and branded experiences.</li>
    </ul>
 </th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/share-assets-content-hub.md"><strong>Read documentation →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5095fc08-625e-4014-b5c8-eb659a44bcbc/play?isletterboxed=true">
    <img alt="Watch the Smart Collections demo" src="./assets/whats-new-ch-smart-collections.jpg" />
@@ -62,22 +75,6 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Give teams the right content while maintaining enterprise access controls.</li>
    </ul>
 </th>
-</tr>
-<tr>
-<td>
-   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation →</strong></a></p>
-</td>
-<td>
-   <p><a href="/help/assets/share-assets-content-hub.md"><strong>Read documentation →</strong></a></p>
-</td>
-<td>
-   <p><a href="/help/assets/smart-collection-content-hub.md"><strong>Read documentation →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
 <th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:980282c0-81db-42af-8d3f-8a6efa27317d/play?isletterboxed=true">
    <img alt="Watch the AI Search &amp; Sorting demo" src="./assets/whats-new-ch-ai-search.jpg" />
@@ -90,6 +87,19 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Sort by Channel, Region, Campaign, SKU, and other configured attributes.</li>
    </ul>
 </th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/smart-collection-content-hub.md"><strong>Read documentation →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9f812dc-503a-4877-adf2-42c5860d92b9/play?isletterboxed=true">
    <img alt="Watch the Generate Dynamic Renditions on the Fly with Search demo" src="./assets/whats-new-ch-dynamic-renditions.jpg" />
@@ -116,9 +126,6 @@ Watch a demo, or read the documentation for a deeper dive.
 </th>
 </tr>
 <tr>
-<td>
-   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation →</strong></a></p>
-</td>
 <td>
    <p><a href="/help/assets/generate-on-the-fly-dynamic-media-renditions.md"><strong>Read documentation →</strong></a></p>
 </td>
