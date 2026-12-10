@@ -103,75 +103,28 @@ This section highlights new and recently available capabilities for [!DNL Experi
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets General Availability Features {#assets-general-availability-features}
 
-#### Unified Insights dashboard for AEM Assets {#unified-insights-dashboard}
+#### Content Advisor browser extension {#content-advisor-browser-extension}
 
-Adobe Experience Manager Assets introduces a [unified Insights dashboard](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/assets-view/aem-assets-activation-report) that provides visibility into asset usage, team activity, and content performance across Author, Content Hub, Dynamic Media, and Content Advisor. The dashboard is organized in four distinct sections: Activation Overview, Manage & Govern (Author), Discovery & Share (Content Hub), and Transform & Deliver (Dynamic Media). Customers can now track asset downloads, sharing activity, approvals, and publishing, along with asset delivery requests, usage trends, and performance. Detailed insights into top-performing assets, user activity, link sharing, and delivery errors help administrators understand content adoption, optimize asset usage, and make informed decisions to drive value of assets managed in their DAM to their organization.
+The [AEM Content Advisor browser extension](https://chromewebstore.google.com/detail/aem-content-advisor/hgagfaikdinmneghfgjjocmfidmnadga) brings the power of AEM Content Advisor for AEM Assets to the application of your choice.
 
+Some of the key benefits include:
 
-#### Brand Aware Metadata (BAM) {#brand-aware-metadata}
+* **Zero setup, zero code**: Install it, sign in, and start working. No integration, no custom connectors, no developer tickets.
+* **Smarter suggestions, on your terms**: Recommendations come from the whole page, or narrow them by selecting a region, highlighting text, or choosing an image. The more precisely you point, the sharper the results.
+* **Pick exactly what you need**: Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
+* **Works where you author**: AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe products such as Adobe Acrobat on the web (except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft PowerPoint, and any other web application.
 
-AEM Assets now supports [Brand Aware Metadata, an AI-powered capability that automatically generates custom metadata for assets](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/best-practices/brand-aware-metadata-best-practices) when uploaded or re-processed. This reduces the need for manual entry by orders of magnitude, helping teams find assets and deliver new experiences much faster. Customers maintain a library of prompts that define how AI should populate any given metadata field, tailored to their own brand vocabulary and taxonomy. This prompt library includes a playground to preview results and a prompt optimizer that automatically drafts suggested improvements.
+For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
 
-#### Content Advisor integration in Figma {#content-advisor-figma-integration}
+#### AI-powered Digital Rights Management (DRM) service {#ai-powered-digital-rights-management}
 
-Updated the Adobe Experience Manager (AEM) Assets Connector for Figma to use the [embedded Content Advisor experience](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/integration-figma/integrate-aem-assets-with-figma). The updated connector brings the latest Content Advisor capabilities into Figma, including enhanced asset browsing, breadcrumb-based folder navigation, importing assets to Figma canvases, and exporting assets to the AEM Assets repository.
+AI automatically [processes license documents, extracts usage rights and stores them as metadata](/help/assets/drm-assets-view.md). This drives significant efficiencies and remove manual effort involved.
 
-#### Adobe Express integration {#assets-express-integration}
-
-Adobe Express integration with Assets helps all users create and edit on-brand content and increase content reuse. In this release, we have introduced support for:
-
-**Asset view UI - "Open in Express"** to import an asset into a new Express document in the embedded Express editor:
-
-* **Support opening read-only assets** for creating variants to be saved into a different location, where the user has access. This helps protect hero assets from unwanted modification (e.g., Photoshop assets from the global studio), while allowing users to open them safely, modify a copy in Express, and then save to a location in AEM, where they have write access. The capability works for "Open in Express" and for the Express Quick Actions. 
-
-* **Users with free membership for Express can now access the integration**. Organizations with access to the [Creative Cloud for enterprise - free membership](https://helpx.adobe.com/business/enterprise/products-entitlements/special-programs-plans/cce-free-overview.html) can now assign AEM users to the free membership for Express included in these special plans, and these users will have access to Express integration with AEM. Please note that the free membership for Express supports a subset of the features of the full, premium Express entitlement. 
-
-**Assets plugin in Adobe Express** to import an asset into the current Express document:
-
-* **.ai** Added support for Adobe Illustrator assets
-
-#### Frame.io integration {#frame-io-integration}
-
-Users in [Frame.io](https://frame.io/) can export assets or folders from [!DNL Frame.io] directly to [!DNL Experience Manager Assets]. The integration improves users' efficiency and shortens the time from approved assets in [!DNL Frame.io] to content ready to be activated from AEM Assets. The prerequisite is Frame.io V4 managed in Adobe Admin Console. For more details, see [this article](https://help.frame.io/en/articles/15647440-export-frame-io-assets-to-adobe-experience-manager-assets). 
-
-#### Content Automation by Firefly Services {#content-automation-by-ffs}
-
-[Content Automation by Firefly Services](/help/assets/cc-api-integration.md) offers AEM Assets customers access to automated content transformation and creation based on selected operations from the Adobe Firefly Services APIs, specifically from the [Photoshop API V2](https://developer.adobe.com/firefly-services/docs/photoshop/). These operations include background removal (cutout), image masks, Photoshop smart object replacement, Photoshop actions, Lightroom presets, auto-tone and auto-straighten for images.
-
-This release updates all the supported API operations to be executed against the latest Photoshop API V2, which includes auto-tone, auto-straighten, and applying Lightroom presets which were formerly leveraging the now-deprecated Lightroom API. The name of the add-on to [!DNL Assets] in [!DNL Cloud Manager] is updated to [!DNL Content Automation by Firefly Services], from the previous [!DNL Content Automation]; customers who deployed the previous [!DNL Content Automation] add-on retain access to these capabilities.
-
-#### New features in Content Hub {#new-features-content-hub}
-
-##### Enhanced public link sharing and governance {#enhanced-public-link-sharing}
-
-Content Hub lets you [share multiple assets and collections through public links and update existing links by adding or removing assets and collections at any time](/help/assets/share-assets-content-hub.md). Administrators can manage shared links with controls for password protection, expiration, and link revocation to help govern external access. Branded recipient experiences help maintain brand consistency when sharing assets with external stakeholders.
-
-##### Introducing an Enhanced Asset Browsing Experience {#enhanced-asset-browsing-experience}
-
-Browse and manage assets in Content Hub with more ease and flexibility. The modernized browsing experience introduces new capabilities to help you find, review, and organize assets more efficiently.
-
-What's New:
-
-* **Select All Assets**: Quickly select all assets in the current view to perform bulk actions with ease.
-
-* **Customizable Card Size**: Adjust the size of asset cards to suit your browsing preferences, whether you want to see more assets at once or focus on larger previews.
-
-* **List View**: Switch between card and list views when browsing search results, giving you greater flexibility in how you explore assets.
-
-These enhancements make asset discovery and management more intuitive, efficient, and tailored to the way you work.
+Additionally, confidence scores for every extraction allows for human in the loop workflows. This enables customers to maintain a centralized, reusable library of license records and associate licenses with multiple assets. Updates to license details automatically apply to all associated assets, simplifying rights management and reducing manual effort. This capability helps organizations maintain consistent usage-rights information, improve governance, and ensure compliance with licensing terms and restrictions.
 
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets Limited Availability Features {#assets-limited-availability-features}
 
-#### AI-powered Digital Rights Management (DRM) service {#ai-powered-digital-rights-management}
-
-AI automatically [processes license documents, extracts usage rights and stores them as metadata](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/assets-view/drm-assets-view). This drives significant efficiencies and remove manual effort involved.
-
-Additionally, confidence scores for every extraction allows for human in the loop workflows. This enables customers to maintain a centralized, reusable library of license records and associate licenses with multiple assets. Updates to license details automatically apply to all associated assets, simplifying rights management and reducing manual effort. This capability helps organizations maintain consistent usage-rights information, improve governance, and ensure compliance with licensing terms and restrictions.
-
->[!IMPORTANT]
->
->DRM service is available as a Limited Availability feature for selected customers in North America. During this phase, Adobe is validating the experience with participating customers. There will be a phased rollout with broader General Availability planned for January 2027. Availability and timing may be updated as the rollout progresses.
 
 #### Native Dynamic Media Template component in Adobe Journey Optimizer {#dynamic-media-component-ajo}
 
@@ -196,29 +149,6 @@ Get access to content automation skills interactively, using natural language pr
 The first content operation available as an agentic skill is background removal (in other words, cutout). Customers interested in accessing the beta would have to have CX Coworker enabled and have access to the Firefly Services [Photoshop API](https://developer.adobe.com/firefly-services/docs/photoshop/), for example, via Assets [Content Automation](/help/assets/cc-api-integration.md) add-on. 
 
 To participate or learn more, send an email to `aem-agent-content-optimization-feedback@adobe.com`.
-
-#### Content Advisor browser extension {#content-advisor-browser-extension}
-
-Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension available [here](https://chromewebstore.google.com/detail/aem-content-advisor/hgagfaikdinmneghfgjjocmfidmnadga).
-
-**Why you will love it?**
-
-* **Zero setup, zero code.** Install it, sign in, and start working. No integration, no custom connectors, no developer tickets.
-
-* **Smarter suggestions, on your terms.** Recommendations come from the whole page, or narrow them by selecting a region, highlighting text, or choosing an image. The more precisely you point, the sharper the results.
-
-* **Pick exactly what you need.** Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
-
-* **Works where you author.** AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe CX Enterprise products (where AEM Assets native integration does not exist), and third-party tools such as Google Docs/WordPress/Microsoft Powerpoint, and any other web application.
-
-For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
-
-
-To send feedback, participate or learn more, send an email to `aem-content-advisor-feedback@adobe.com`.
-
-#### Website exclusion controls in Content Advisor browser extension {#website-exclusion-controls}
-
-The AEM Content Advisor browser extension now lets users [disable the floating Content Advisor widget on specific websites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/content-advisor/content-advisor-browser-extension#content-advisor-browser-extension-exclusion-rules) where asset recommendations are not needed. This provides greater control over the extension's visibility, helping users tailor their browsing experience to their workflows while retaining Content Advisor functionality across other supported websites.
 
 #### Dynamic Media with OpenAPI capabilities: Video Interactivity {#video-interactivity}
 
@@ -368,7 +298,7 @@ Expected later in December 2026, developers will be able to use natural-language
 
 The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
-A sample prompt: *I published a page to AEM Preview, but it hasn’t appeared. Can you check whether the replication request failed or is still queued?*
+A sample prompt: *I published a page to AEM Preview, but it hasn't appeared. Can you check whether the replication request failed or is still queued?*
 
 [Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 

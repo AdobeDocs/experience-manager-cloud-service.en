@@ -13,7 +13,7 @@ role_v2:
 ---
 # Use AEM Content Advisor with the browser extension {#content-advisor-browser-extension}
 
-Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension.
+Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the [browser extension](https://chromewebstore.google.com/detail/aem-content-advisor/hgagfaikdinmneghfgjjocmfidmnadga).
 
 **Why you will love it?**
 
