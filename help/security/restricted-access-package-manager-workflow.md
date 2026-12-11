@@ -32,9 +32,7 @@ As part of ongoing security improvements, the Adobe-managed CDN of AEM as a Clou
 
 ## Why access is restricted {#why}
 
-Package Manager installs content into the repository, and workflow models and launchers define processing that AEM runs automatically. These are administrative capabilities. When they are reachable from any IP address, a single compromised or weak credential is enough to misuse them.
-
-Most teams only need these capabilities from a few known networks, such as their office, VPN, or CI/CD systems. Blocking them at the CDN by default, and letting you allow your own networks, reduces this risk without removing the capability.
+Package Manager and workflow configuration are administrative capabilities. Most teams only need them from a few known networks, such as their office, VPN, or CI/CD systems. Restricting them at the CDN to the networks that need them reduces the risk from compromised or weak credentials, without removing the capability.
 
 ## What is blocked {#what-is-blocked}
 
