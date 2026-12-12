@@ -119,10 +119,13 @@ Associate UI use requires enablement and appropriate user access. Authors contro
 
 Use Communications APIs to build document generation and processing into your applications. Merge business data with PDF or XDP templates, or process existing documents for downstream storage, printing, and delivery.
 
-* **Personalized output:** Generate documents from templates and customer data.
+* **Personalized output:** Generate documents from templates and customer data, including PDF, AFP, and print formats.
 * **On-demand and batch generation:** Produce a document for an individual request or generate documents for multiple records.
-* **Document processing:** Assemble PDFs and perform supported document-conversion operations.
-* **Document protection:** Apply supported encryption, certification, and digital-signature operations.
+* **Document processing:** Assemble PDFs and perform supported document-conversion operations. Split, rearrange, and flatten PDFs, or create PDF Portfolios.
+* **Document protection:** Apply supported encryption, certification, and digital-signature operations. Decrypt PDFs; remove signatures and signature fields through Early Access.
+* **Document extraction (Early Access):** Read PDF properties, usage rights, and XMP metadata.
+* **Document conversion:** Convert to PDF/A and validate compliance; convert PDF to XDP through Early Access.
+* **Reader extensions:** Enable PDF commenting, form filling, saving, and other supported usage rights in Adobe Reader.
 
 Authentication, supported inputs, and availability depend on the operation. Check the API requirements before designing your integration.
 
@@ -193,7 +196,7 @@ Connect information capture to the work that follows: review requests, process d
 * [Send email from a workflow](/help/forms/aem-forms-workflow-step-reference.md#send-email-step).
 * [Connect Adobe Acrobat Sign](/help/forms/adobe-sign-integration-adaptive-forms.md).
 
->[!TAB Management and insights]
+>[!TAB Manage and monitor]
 
 ### Reuse, publish, and maintain experiences {#management-and-insights}
 
@@ -206,7 +209,7 @@ Maintain consistent experiences as your forms and communications change. Reuse s
 
 Headless experience monitoring depends on your application's instrumentation. API processing status does not indicate document delivery or recipient engagement; those depend on your delivery integration.
 
-#### Explore management and insights {#explore-management-insights}
+#### Explore management and monitoring {#explore-management-insights}
 
 * [Reuse form fragments](/help/forms/adaptive-form-fragments-core-components.md).
 * [Reuse communication fragments](/help/forms/interactive-communication/create-interactive-communication-fragment.md) and [templates](/help/forms/interactive-communication/create-interactive-communication-template.md).
@@ -218,6 +221,8 @@ Headless experience monitoring depends on your application's instrumentation. AP
 >[!ENDTABS]
 
 ## How the capabilities work together {#capture-to-communication}
+
+The following illustrative scenario connects a customer application to a confirmation communication. Each implementation uses the capabilities and integrations it needs; not every scenario requires every step.
 
 An author creates an application form with fields, rules, and validations, reusing form fragments and templates where appropriate.
 
