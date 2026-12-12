@@ -1,6 +1,6 @@
 ---
-title: Universal Editor 2026.12.03 Release Notes
-description: These are the release notes for the 2026.11.26 release of the Universal Editor.
+title: Universal Editor 2026.12.10 Release Notes
+description: These are the release notes for the 2026.12.10 release of the Universal Editor.
 feature: Release Information
 role: Admin
 product_v2:
@@ -17,9 +17,9 @@ role_v2:
     internal-label: Admin
 ---
 
-# Universal Editor 2026.12.03 Release Notes {#release-notes}
+# Universal Editor 2026.12.10 Release Notes {#release-notes}
 
-These are the release notes for the 3 December 2026 release of the Universal Editor.
+These are the release notes for the 10 December 2026 release of the Universal Editor.
 
 >[!TIP]
 >
@@ -31,13 +31,12 @@ These are the release notes for the 3 December 2026 release of the Universal Edi
 
 ## What's New {#what-is-new}
 
-* The Universal Editor Service now supports [Multi Site Management (MSM) lock and unlock](/help/sites-cloud/authoring/universal-editor/authoring.md#inheritance) for pages and Content Fragments at the component and field level.
-  * Details now report lock status and implicit lock changes from add, move, remove and patch can be undone.
-* Content fragment validation now supports uniqueness checks.
-* The properties renderer now supports editable grid lists behind a feature flag, which is disabled by default.
+* Select fields can now load their options from a remote data source.
+  * They show a loading state while options load and a load error no longer clears the stored value.
 
 ## Other Improvements {#other-improvements}
 
-* Remote assets returned as plain delivery URLs now display correctly in the properties rail.
-* A neutral notification now appears when content changes break MSM inheritance for a component.
-* The **Open in Site Admin** action for Adaptive Forms and Form Fragments now opens the parent folder in Forms &amp; Documents instead of an invalid page in the Sites console.
+* Three issues in the properties panel rich text editor are fixed.
+  * Nested spans keep their styles, such as font family and size, instead of being flattened.
+  * Colored links keep their color.
+  * Plain-text paste now turns blank lines into paragraphs and single line breaks into line breaks.
