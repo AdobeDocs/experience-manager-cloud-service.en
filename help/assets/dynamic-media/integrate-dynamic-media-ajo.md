@@ -18,6 +18,8 @@ role_v2:
 
 Because [!DNL Dynamic Media] renders the creative from a URL on request, the content stays connected to [!DNL AEM Assets]. Changes made to an asset in AEM are reflected in AJO content without manual updates, personalized values are applied when a message is sent, and live business data such as prices or availability can refresh when the customer opens the message.
 
+![Dynamic Media integration with Adobe Journey Optimizer banner image](assets/dynamic-media-ajo-banner.png)
+
 ## How [!DNL Dynamic Media] and [!DNL Adobe Journey Optimizer] work together {#how-it-works}
 
 The integration connects content creation in [!DNL AEM Assets] with journey orchestration in AJO:
