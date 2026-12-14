@@ -883,6 +883,8 @@ user-guide-title: AEM as a Cloud Service
     + [Brand Aware Metadata best practices: a WKND tutorial](/help/assets/brand-aware-metadata-best-practices.md)
     + [Metadata best practices: Plan, build, and govern](/help/assets/metadata-best-practices.md)
     + [Search best practices](/help/assets/search-best-practices.md)
+  + Dynamic Media Integrations {#dynamic-media-integrations}
+    + {hide-from-toc} [Dynamic Media integration with Adobe Journey Optimizer](/help/assets/dynamic-media/integrate-dynamic-media-ajo.md)
   + Integration with Figma {#integration-figma}
     + [Native integration with Figma](/help/assets/integrate-aem-assets-with-figma.md)
   + Integration with Adobe Workfront {#integrations}
