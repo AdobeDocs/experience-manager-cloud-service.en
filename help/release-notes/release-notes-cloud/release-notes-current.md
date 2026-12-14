@@ -317,7 +317,11 @@ A sample prompt: *I published a page, but it hasn't appeared. Can you check whet
 
 #### Java 25 {#java25-sdk}
 
-Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
+Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime.
+
+>[!NOTE]
+>
+>Rapid Development Environments (RDEs) and custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to add support for both in an upcoming release.
 
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. See the timeline [further below](#java25-announcement) and learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
