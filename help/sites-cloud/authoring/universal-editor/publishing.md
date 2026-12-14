@@ -40,7 +40,7 @@ When you as a content author are ready to publish your content, you simply need 
    * **Modified** content that has been published, but modified since the last publication.
    * **Published** content that has been published and not modified since that publication.
 
-   Tap or click the checkboxes next to those items to include/exclude them from publication as required. Tap or click **Extend** to see individual items included in the totals for the three categories and to be able to in/exclude them individually.
+   Items that are new or modified are automatically selected for publication. Tap or click the checkboxes next to those items to include/exclude them from publication as required. Use the **New**, **Modified**, or **All** tabs to filter the items.
 
    ![Publish items](assets/publish-items.png)
 

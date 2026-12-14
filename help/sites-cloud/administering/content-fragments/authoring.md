@@ -34,7 +34,6 @@ This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
 * [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
-* [Generate Variations](#generate-variations-ai) to use the Generative AI to accelerate content creation based on prompts.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
 * Ability to [view, and open, associated language copies](#view-language-copies) in the editor.
@@ -108,7 +107,6 @@ In the left panel you can see:
 
 * the list of **[Variations](#variations)** that have been created for this fragment:
   * **Main** is the Variation that is present when the Content Fragment is first created, you can add others later
-  * you can use [Generate Variations](#generate-variations-ai) to use a prompt based template that Adobe has created for a specific use case.
   * you can also [create a Variation](#create-variation)
 * the **Fields** within the fragment, and its variations:
   * the icon indicates the [Data Type](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)
@@ -153,8 +151,6 @@ From the editor you can:
 
 * [Create variations](#create-variation) of the **Main** content
 
-* [Use Generate Variations AI](#generate-variations-ai) to use Generative AI to use a prompt based template that Adobe has created for a specific use case.
-
 * Select the required variation for editing the content
 
 * [Rename your variation](#rename-variation)
@@ -194,14 +190,6 @@ To rename a **Variation**:
 1. Update the variation **Title**.
 
 1. Either press **Return** or move to another field to auto-save the change. The title is updated in the **Variations** panel on the left.
-
-### Create variations using GenAI with Generate Variations {#generate-variations-ai}
-
-Use Generative Variations to leverage Generative AI to accelerate content creation.
-
-Open the Content Fragment Editor to find the entry point to Generate Variations.
-
-See [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) to learn more.
 
 ### Delete a variation {#delete-variation}
 

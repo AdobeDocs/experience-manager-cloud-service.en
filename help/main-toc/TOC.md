@@ -27,6 +27,7 @@ user-guide-title: AEM as a Cloud Service
   + AEMaaCS Feature Release Notes {#release-notes}
     + [Current Release Notes](/help/release-notes/release-notes-cloud/release-notes-current.md)
     + 2026 {#2026}
+      + [Release Notes for 2026.11.0](/help/release-notes/release-notes-cloud/2026/2026-11-0.md)
       + [Release Notes for 2026.10.0](/help/release-notes/release-notes-cloud/2026/2026-10-0.md)
       + [Release Notes for 2026.9.0](/help/release-notes/release-notes-cloud/2026/2026-9-0.md)
       + [Release Notes for 2026.8.0](/help/release-notes/release-notes-cloud/2026/2026-8-0.md)
@@ -156,6 +157,7 @@ user-guide-title: AEM as a Cloud Service
   + Cloud Manager Release Notes {#cloud-manager}
     + [Current](/help/implementing/cloud-manager/release-notes/current.md)
     + 2026 {#2026}
+      + [2026.11.0](/help/implementing/cloud-manager/release-notes/2026/2026-11-0.md)
       + [2026.10.0](/help/implementing/cloud-manager/release-notes/2026/2026-10-0.md)
       + [2026.9.0](/help/implementing/cloud-manager/release-notes/2026/2026-9-0.md)
       + [2026.8.0](/help/implementing/cloud-manager/release-notes/2026/2026-8-0.md)
@@ -278,6 +280,8 @@ user-guide-title: AEM as a Cloud Service
     + [Current Release Notes for Universal Editor](/help/release-notes/universal-editor/current.md)
     + [Preview Release Notes for the Universal Editor](/help/release-notes/universal-editor/preview.md)
     + 2026 {#2026}
+      + [2026.12.03 Release Notes](/help/release-notes/universal-editor/2026/2026-12-03.md)
+      + [2026.11.26 Release Notes](/help/release-notes/universal-editor/2026/2026-11-26.md)
       + [2026.11.19 Release Notes](/help/release-notes/universal-editor/2026/2026-11-19.md)
       + [2026.11.12 Release Notes](/help/release-notes/universal-editor/2026/2026-11-12.md)
       + [2026.11.05 Release Notes](/help/release-notes/universal-editor/2026/2026-11-05.md)
@@ -374,6 +378,7 @@ user-guide-title: AEM as a Cloud Service
   + [Login Token Inactivity Timeout Support for AEM as a Cloud Service](/help/security/login-token-inactivity-timeout.md)
   + [OAuth2 Support for the mail Service](/help/security/oauth2-support-for-mail-service.md)
   + [Traffic Filter Rules including WAF Rules](/help/security/traffic-filter-rules-including-waf.md)
+  + [Restricted Access to Package Manager and Workflow Configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md)
   + {hide-from-toc} [AEM as a Cloud Service Security Considerations](/help/security/security-considerations.md)
   + [Open ID Connect Support for AEM as a Cloud Service on Publish Tier](/help/security/open-id-connect-support-for-aem-as-a-cloud-service-on-publish-tier.md)
   + [Setting Up IMS Integrations for AEM as a Cloud Service](/help/security/setting-up-ims-integrations-for-aem-as-a-cloud-service.md)
@@ -529,6 +534,7 @@ user-guide-title: AEM as a Cloud Service
       + [Navigation](/help/sites-cloud/authoring/universal-editor/navigation.md)
       + [Authoring](/help/sites-cloud/authoring/universal-editor/authoring.md)
       + [Publishing Pages from the Universal Editor](/help/sites-cloud/authoring/universal-editor/publishing.md)
+      + [Updating images with Coworker](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
       + [Inheritance](/help/sites-cloud/authoring/universal-editor/inheritance.md)
       + [Page Templates](/help/sites-cloud/authoring/universal-editor/templates.md)
     + Fragments {#fragments}
@@ -694,6 +700,7 @@ user-guide-title: AEM as a Cloud Service
   + Configure, administer, and extend [!DNL Assets] {#admin}
     + [Detect duplicate assets](/help/assets/detect-duplicate-assets.md)
     + [Developer docs and APIs references](/help/assets/developer-reference-material-apis.md)
+    + [Developing with Content Automation by Firefly Services](/help/assets/developing-with-content-automation-by-firefly-services.md)
     + [Folder metadata schema](/help/assets/folder-metadata-schema.md)
     + [Generate Brand Aware metadata](/help/assets/brand-aware-metadata.md)
     + [Manage prompt groups and access permissions](/help/assets/managing-prompt-groups.md)
@@ -839,6 +846,7 @@ user-guide-title: AEM as a Cloud Service
     + [Manage asset metadata](/help/assets/metadata-assets-view.md)
     + [Import metadata form from Admin View to Assets View](/help/assets/import-metadata-form-from-admin-view-to-assets-view.md)
     + [Bulk rename](/help/assets/bulk-rename-assets-view.md)
+    + [Export metadata from Assets View](/help/assets/bulk-metadata-export.md)
     + [Bulk metadata edit](/help/assets/bulk-metadata-edit.md)
     + [Share assets](/help/assets/share-links-for-assets-view.md)
     + [Manage collections](/help/assets/manage-collections-assets-view.md)
@@ -855,8 +863,7 @@ user-guide-title: AEM as a Cloud Service
   + Content Hub {#content-hub}
     + [Overview](/help/assets/product-overview.md)
     + [What's new in Content Hub](/help/assets/whats-new.md)
-    + {hide-from-toc} [What's new in Content Hub (2026)](/help/assets/whats-new-content-hub-2026.md)
-    + {hide-from-toc} [What's new in Content Hub (2025)](/help/assets/whats-new-content-hub-2025.md)
+    + [What's new in Content Hub 2025](/help/assets/whats-new-content-hub-2025.md)
     + [Deploy Content Hub](/help/assets/deploy-content-hub.md)
     + [Upload or Import brand-approved assets to Content Hub](/help/assets/upload-brand-approved-assets.md)
     + [Configure Content Hub user interface](/help/assets/configure-content-hub-ui-options.md)
@@ -878,6 +885,8 @@ user-guide-title: AEM as a Cloud Service
     + [Brand Aware Metadata best practices: a WKND tutorial](/help/assets/brand-aware-metadata-best-practices.md)
     + [Metadata best practices: Plan, build, and govern](/help/assets/metadata-best-practices.md)
     + [Search best practices](/help/assets/search-best-practices.md)
+  + Dynamic Media Integrations {#dynamic-media-integrations}
+    + {hide-from-toc} [Dynamic Media integration with Adobe Journey Optimizer](/help/assets/dynamic-media/integrate-dynamic-media-ajo.md)
   + Integration with Figma {#integration-figma}
     + [Native integration with Figma](/help/assets/integrate-aem-assets-with-figma.md)
   + Integration with Adobe Workfront {#integrations}
@@ -900,7 +909,7 @@ user-guide-title: AEM as a Cloud Service
     + {hide-from-toc} [Introduction3](/help/forms/home3.md)
     + [Top Adobe Experience Manager Forms innovations](/help/forms/latest-innovations.md)
     + [Early Access (EA) capabilities](/help/forms/early-access-ea-features.md)
-    + {hide-from-toc} [Agentic Form Filling for Adaptive Forms](/help/forms/agentic-form-filling.md)
+    + [Intent-based Form Filling for Adaptive Forms](/help/forms/agentic-form-filling.md)
     + [Notable changes](/help/forms/notable-changes.md)
     + [Architecture](/help/forms/aem-forms-cloud-service-architecture.md)
     + [Frequently asked questions](/help/forms/faq.md)
@@ -980,7 +989,7 @@ user-guide-title: AEM as a Cloud Service
         + [Create an Adaptive Form fragment](/help/forms/adaptive-form-fragments-core-components.md)
         + [Create themes for an Adaptive Form - Core Components](/help/forms/using-themes-in-core-components.md)
         + {hide-from-toc} [Customizing Adaptive Form themes using the Theme Editor](/help/forms/customizing-themes-using-theme-editor.md)
-        + [Embed an Adaptive Forms theme in an AEM Sites theme](/help/forms/embed-adaptive-forms-theme-in-site-theme.md)
+        + {hide-from-toc} [Embed an Adaptive Forms theme in an AEM Sites theme](/help/forms/embed-adaptive-forms-theme-in-site-theme.md)
         + [Create an Adaptive Form template based on Core Components](/help/forms/template-editor-core-components.md)
         + [Create an Adaptive Form (Core Components) based on XFA Form templates](/help/forms/create-adaptive-form-using-xfa-templates.md)
         + [Generate Submission PDF (formerly Document of Record) for Adaptive Forms](/help/forms/generate-document-of-record-core-components.md)
@@ -1152,6 +1161,7 @@ user-guide-title: AEM as a Cloud Service
     + [Use the Rule Editor](/help/forms/interactive-communication/use-the-rule-editor.md)
     + [Import and Export the Interactive Communication](/help/forms/interactive-communication/import-and-export-the-interactive-communication.md)
     + [Add Custom Fonts](/help/forms/interactive-communication/add-custom-fonts.md)
+    + [Format field captions with rich text](/help/forms/interactive-communication/format-field-captions-with-rich-text.md)
     + [Generate PDF Preview](/help/forms/interactive-communication/generate-pdf-preview.md)
     + [Enable Template Lock](/help/forms/interactive-communication/enable-template-lock.md)
     + [Implement Dynamic Page Numbering](/help/forms/interactive-communication/implement-dynamic-page-numbering.md)
@@ -1211,7 +1221,7 @@ user-guide-title: AEM as a Cloud Service
   + [Restarting AEM SDK](/help/forms/restart-aem-sdk.md)
   + [Resolving Forms creation failures](/help/forms/form-creation-failing.md)
   + [502 Error Page in Custom Submit Action](/help/forms/custom-submit-action-troubleshooting.md)
-  + {hide-from-toc} [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
+  + [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}
@@ -1231,6 +1241,24 @@ user-guide-title: AEM as a Cloud Service
     + [Overview](/help/ai-in-aem/agentic-capabilities/overview.md)
     + Brand Experience {#brand-experience}
       + [Overview](/help/ai-in-aem/agentic-capabilities/brand-experience/overview.md)
+      + Experience Modernization Agent {#modernization}
+        + [Overview](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/overview.md)
+        + [Evaluate and Approve](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/evaluate.md)
+        + [Getting Started](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started.md)
+        + [Getting Started with Experience Manager Authoring Projects](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/getting-started-aem-authoring.md)
+        + [Migrate a Production Site](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/production-migration.md)
+        + [Restyle Sites](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/restyling.md)
+        + [Make Visual Changes](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/visual-changes.md)
+        + [Create, Update, and Refactor Blocks](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/block-development.md)
+        + [Modernization Console](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/console.md)
+        + [Capabilities and Add-ons](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/capabilities.md)
+        + [Prompting Guide](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/prompting-guide.md)
+        + [Project Instructions and Memory](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/project-instructions.md)
+        + [Generate Project Documentation](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/project-documentation.md)
+        + [Site Catalog](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/site-catalog.md)
+        + [Delivery by Agentic Outcome Engineers](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/aoe-delivery.md)
+        + [Troubleshooting](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/troubleshooting.md)
+        + [FAQ](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/faq.md)
       + Experience Production {#experience-production}
         + [Content Update](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-update.md)
         + [Content Create](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-create.md)
@@ -1252,44 +1280,6 @@ user-guide-title: AEM as a Cloud Service
       + [Experience Context](/help/ai-in-aem/agentic-capabilities/brand-governance/experience-context.md)
       + [How to Import a Brand Policy](/help/ai-in-aem/agentic-capabilities/brand-governance/how-to-import-a-brand-policy.md)
       + [Brand Governance use cases](/help/ai-in-aem/agentic-capabilities/brand-governance/use-cases.md)
-  + Agents in AEM {#agents}
-    + [Overview](/help/ai-in-aem/agents/overview.md)
-    + Brand Experience Agent {#brand-experience}
-      + [Overview](/help/ai-in-aem/agents/brand-experience/overview.md)
-      + Experience Production Agent {#experience-production}
-        + [Overview](/help/ai-in-aem/agents/brand-experience/experience-production/overview.md)
-        + [Content Update](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-update)
-        + [Content Create](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-create)
-        + [Figma to Visual Content Fragments](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/figma-to-visual-content-fragments)
-        + [Communication Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/communication-creation.md)
-        + [Form Creation Job](/help/ai-in-aem/agents/brand-experience/experience-production/form-creation.md)
-      + Experience Modernization Agent {#modernization}
-        + [Overview](/help/ai-in-aem/agents/brand-experience/modernization/overview.md)
-        + [Evaluate and Approve](/help/ai-in-aem/agents/brand-experience/modernization/evaluate.md)
-        + [Getting Started](/help/ai-in-aem/agents/brand-experience/modernization/getting-started.md)
-        + [Getting Started with Experience Manager Authoring Projects](/help/ai-in-aem/agents/brand-experience/modernization/getting-started-aem-authoring.md)
-        + [Migrate a Production Site](/help/ai-in-aem/agents/brand-experience/modernization/production-migration.md)
-        + [Restyle Sites](/help/ai-in-aem/agents/brand-experience/modernization/restyling.md)
-        + [Make Visual Changes](/help/ai-in-aem/agents/brand-experience/modernization/visual-changes.md)
-        + [Create, Update, and Refactor Blocks](/help/ai-in-aem/agents/brand-experience/modernization/block-development.md)
-        + [Modernization Console](/help/ai-in-aem/agents/brand-experience/modernization/console.md)
-        + [Capabilities and Add-ons](/help/ai-in-aem/agents/brand-experience/modernization/capabilities.md)
-        + [Prompting Guide](/help/ai-in-aem/agents/brand-experience/modernization/prompting-guide.md)
-        + [Project Instructions and Memory](/help/ai-in-aem/agents/brand-experience/modernization/project-instructions.md)
-        + [Generate Project Documentation](/help/ai-in-aem/agents/brand-experience/modernization/project-documentation.md)
-        + [Site Catalog](/help/ai-in-aem/agents/brand-experience/modernization/site-catalog.md)
-        + [Delivery by Agentic Outcome Engineers](/help/ai-in-aem/agents/brand-experience/modernization/aoe-delivery.md)
-        + [Troubleshooting](/help/ai-in-aem/agents/brand-experience/modernization/troubleshooting.md)
-        + [FAQ](/help/ai-in-aem/agents/brand-experience/modernization/faq.md)
-    + Content Advisor Agent {#content-advisor}
-      + [Overview](/help/ai-in-aem/agents/content-advisor/overview.md)
-      + [Content Discovery Agent](/help/ai-in-aem/agents/content-advisor/discovery.md)
-      + [Content Optimization Agent](/help/ai-in-aem/agents/content-advisor/content-optimization.md)
-  + AI Assistant {#ai-assistant}
-    + [About AI Assistant in AEM](/help/implementing/cloud-manager/ai-assistant-in-aem.md)
-  + Generate Variations {#generate-variations}
-    + [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md)
-    + [Generate Variations](/help/generative-ai/generate-variations.md)
   + Forms Experience Builder {#forms-experience-builder}
     + [Forms Experience Builder - Overview](/help/forms/experience-builder/product-overview.md)
     + [Getting started with Forms Experience Builder](/help/forms/experience-builder/forms-experience-builder-getting-started.md)
@@ -1673,6 +1663,7 @@ user-guide-title: AEM as a Cloud Service
       + [Component Definition](/help/implementing/universal-editor/component-definition.md)
       + [Model Definitions, Fields, and Component Types](/help/implementing/universal-editor/field-types.md)
       + [Publishing](/help/implementing/universal-editor/publishing.md)
+      + [Configure site scripts to allow image updates with Coworker](/help/implementing/universal-editor/coworker-image.md)
       + [Events](/help/implementing/universal-editor/events-universal-editor.md)
       + [Filters](/help/implementing/universal-editor/filtering.md)
       + [Configuring the RTE](/help/implementing/universal-editor/configure-rte.md)

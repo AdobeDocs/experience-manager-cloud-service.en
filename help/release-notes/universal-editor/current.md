@@ -1,6 +1,6 @@
 ---
-title: Universal Editor 2026.11.26 Release Notes
-description: These are the release notes for the 2026.11.26 release of the Universal Editor.
+title: Universal Editor 2026.12.10 Release Notes
+description: These are the release notes for the 2026.12.10 release of the Universal Editor.
 feature: Release Information
 role: Admin
 product_v2:
@@ -17,9 +17,9 @@ role_v2:
     internal-label: Admin
 ---
 
-# Universal Editor 2026.11.26 Release Notes {#release-notes}
+# Universal Editor 2026.12.10 Release Notes {#release-notes}
 
-These are the release notes for the 26 November 2026 release of the Universal Editor.
+These are the release notes for the 10 December 2026 release of the Universal Editor.
 
 >[!TIP]
 >
@@ -31,15 +31,12 @@ These are the release notes for the 26 November 2026 release of the Universal Ed
 
 ## What's New {#what-is-new}
 
-* Authors can now [create a Content Fragment directly from the picker.](/help/implementing/universal-editor/field-types.md#content-fragment)
-* Authors can open a referenced page or Experience Fragment in its own editor using the reference field’s **Open** button.
-  * Experience Fragments open the selected variation otherwise the main variation is opened if no variation is selected.
-
+* Select fields can now load their options from a remote data source.
+  * They show a loading state while options load and a load error no longer clears the stored value.
 
 ## Other Improvements {#other-improvements}
 
-* Remote asset URLs with query parameters are now kept intact in AEM as a Cloud Service and AEM 6.5 output.
-* Certain common service errors now report a clear cause instead of a 500.
-  * Replacing an object field with a text value no longer fails.
-  * Invalid connection URIs and URNs now return 400.
-  * AEM login pages and unreachable backends give descriptive errors.
+* Three issues in the properties panel rich text editor are fixed.
+  * Nested spans keep their styles, such as font family and size, instead of being flattened.
+  * Colored links keep their color.
+  * Plain-text paste now turns blank lines into paragraphs and single line breaks into line breaks.

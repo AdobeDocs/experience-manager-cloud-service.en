@@ -17,6 +17,10 @@ role_v2:
 ---
 # Frequently asked questions — Interactive Communications
 
+>[!TIP]
+>
+>**Create and refine Interactive Communications with Adobe CX Enterprise Coworker using plain-language prompts.** Describe the content or changes you need, then refine the result through conversation. [Explore the capabilities and try example prompts](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/interactive-communication-use-cases?utm_source=experienceleague&utm_medium=referral&utm_campaign=ic-coworker&utm_content=interactive-communications-faq) to get started.
+
 >[!NOTE]
 >
 > The Interactive Communication capability is available under the early-adopter program. Send an email from your work address to `aem-forms-ea@adobe.com` to request access.

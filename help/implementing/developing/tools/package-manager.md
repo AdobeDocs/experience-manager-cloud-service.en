@@ -101,6 +101,10 @@ You can access Package Manager in three ways:
 1. From [CRXDE Lite](crxde.md) using the top switcher bar
 1. Directly by accessing `http://<host>:<port>/crx/packmgr/`
 
+>[!IMPORTANT]
+>
+>The CDN blocks internet access to Package Manager unless you allow it for your own networks. See [Restricted access to Package Manager and workflow configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md).
+
 ### Package Manager UI {#ui}
 
 Package Manager is divided into four main functional areas:
