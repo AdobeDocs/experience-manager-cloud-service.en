@@ -19,7 +19,7 @@ role_v2:
 
 # Restricted access to Package Manager and workflow configuration at the CDN {#restricted-access-package-manager-workflow}
 
-As part of ongoing security improvements, the Adobe-managed CDN of AEM as a Cloud Service blocks internet access to Package Manager, and to changes to workflow models and workflow launchers, unless you allow it for your own networks.
+As part of ongoing security improvements, the Adobe-managed CDN of AEM as a Cloud Service blocks internet access to Package Manager and to changes to workflow models and workflow launchers, unless you allow it for your own networks.
 
 >[!IMPORTANT]
 >
