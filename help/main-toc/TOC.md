@@ -774,6 +774,7 @@ user-guide-title: AEM as a Cloud Service
     + [Smart Imaging with client-side Device Pixel Ratio](/help/assets/dynamic-media/client-side-dpr.md)
     + [Deliver Dynamic Media assets](/help/assets/dynamic-media/delivering-dynamic-media-assets.md)
     + [Manage Dynamic Media templates](/help/assets/dynamic-media/manage-dynamic-media-templates.md)
+    + {hide-from-toc} [Dynamic Media integration with Adobe Journey Optimizer](/help/assets/dynamic-media/integrate-dynamic-media-ajo.md)
     + [Activate hotlink protection in Dynamic Media](/help/assets/dynamic-media/hotlink-protection.md)
     + [3D Support](/help/assets/dynamic-media/assets-3d.md)
     + [Dynamic Media limitations](/help/assets/dynamic-media/limitations.md)
@@ -883,8 +884,6 @@ user-guide-title: AEM as a Cloud Service
     + [Brand Aware Metadata best practices: a WKND tutorial](/help/assets/brand-aware-metadata-best-practices.md)
     + [Metadata best practices: Plan, build, and govern](/help/assets/metadata-best-practices.md)
     + [Search best practices](/help/assets/search-best-practices.md)
-  + Integration with Adobe Journey Optimizer {#integration-ajo}
-    + [Dynamic Media integration with Adobe Journey Optimizer](/help/assets/dynamic-media/integrate-dynamic-media-ajo.md)
   + Integration with Figma {#integration-figma}
     + [Native integration with Figma](/help/assets/integrate-aem-assets-with-figma.md)
   + Integration with Adobe Workfront {#integrations}
