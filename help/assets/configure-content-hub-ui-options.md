@@ -93,7 +93,7 @@ Configure the metadata fields that display to users while uploading or importing
 
 Similarly, click the ![Edit icon](assets/do-not-localize/edit_icon.svg) available next to each available property to edit the labels, use the **[!UICONTROL Required field]** toggle to make these fields mandatory or non-mandatory for users while uploading assets, or click the Delete icon to delete any metadata property.
 
-You can configure asset uploads from Content Hub. On the [!UICONTROL Configuration] user interface, click [!UICONTROL Import]. Under [!UICONTROL Upload destination], select [!UICONTROL Default folder only] to upload assets to the default folder or [!UICONTROL Allow users to select a folder] to choose the desired folder.
+You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** to upload assets to the default folder or **[!UICONTROL Allow users to select a folder]** to choose the desired folder.
 
 ![Configuration UI upload details on [!DNL Content Hub]](assets/filter.png)
 
