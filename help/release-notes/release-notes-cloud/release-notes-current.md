@@ -317,11 +317,11 @@ A sample prompt: *I published a page, but it hasn't appeared. Can you check whet
 
 #### Java 25 {#java25-sdk}
 
-Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime.
+Starting in early January, Adobe will gradually upgrade lower environments that still run Java 21 to the Java 25 runtime.
 
 >[!NOTE]
 >
->Rapid Development Environments (RDEs) and custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to add support for both in an upcoming release.
+>Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
 
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. See the timeline [further below](#java25-announcement) and learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
@@ -392,7 +392,7 @@ To help organizations plan testing and validation ahead of the necessary Java 25
 |---|---|
 | **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime and can be used to validate your code. Oracle Java 25 is available for download from the [Adobe Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8). |
 | **November 20, 2026** | Java 25 runtime can be optionally enabled in Cloud environments. Adobe recommends validating proactively and as early as possible by configuring the opt-in Cloud Manager [environment variable](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-runtime-opt-in). Early adoption maximizes time to surface and resolve issues. |
-| **January – April 2027** | Adobe will gradually migrate sandboxes and lower environments (RDE, Dev) to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
+| **January – April 2027** | Adobe will gradually migrate sandbox and development environments that still run Java 21 to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
 | **May 2027** | All environment runtimes (including staging and production) migrate to Java 25. Java 21 runtime is decommissioned. The AEM Cloud Service SDK will no longer support Java 21. |
 
 AEM Cloud Service continues to support compiling customer code with Java 11, Java 17, and Java 21. However, Adobe recommends building with Java 25 to take full advantage of the latest language features and performance improvements.
