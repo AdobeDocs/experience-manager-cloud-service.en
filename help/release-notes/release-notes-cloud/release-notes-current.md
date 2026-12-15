@@ -317,7 +317,7 @@ A sample prompt: *I published a page, but it hasn't appeared. Can you check whet
 
 #### Java 25 {#java25-sdk}
 
-Starting in early January, Adobe will gradually upgrade lower environments that still run Java 21 to the Java 25 runtime.
+Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
 
 >[!NOTE]
 >
