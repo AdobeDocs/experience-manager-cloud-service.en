@@ -85,13 +85,15 @@ Configure the metadata fields that display to users while uploading or importing
 
 1. Specify a label for the property, map it to a property using the **[!UICONTROL Metadata]** field, and select the appropriate input type for the new asset metadata. The input type labels are updated to align with Adobe Experience Manager (AEM). The available input types include **Text**, **Tags**, **Date**, **Number**, **Dropdown**, **Multi Value Text**, **Smart Tags**, and **Smart Color Tags**. For certain metadata fields (**xcm:colorDistribution**, **xcm:machineKeywords**), the input type is automatically assigned and cannot be modified, because these system-managed fields rely on predefined data structures.
 
-1. Click the **[!UICONTROL Required field]** toggle to make the new metadata field mandatory for users to specify while uploading new assets. You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** to upload assets to the default folder or **[!UICONTROL Allow users to select a folder]** to choose the desired folder.
+1. Click the **[!UICONTROL Required field]** toggle to make the new metadata field mandatory for users to specify while uploading new assets.
 
 1. Click **[!UICONTROL Confirm]**. The new metadata displays in the list of the existing asset properties.
 
 1. Click **[!UICONTROL Save]** to apply the changes.
 
 Similarly, click the ![Edit icon](assets/do-not-localize/edit_icon.svg) available next to each available property to edit the labels, use the **[!UICONTROL Required field]** toggle to make these fields mandatory or non-mandatory for users while uploading assets, or click the Delete icon to delete any metadata property.
+
+You can configure asset uploads from Content Hub. On the [!UICONTROL Configuration] user interface, click [!UICONTROL Import]. Under [!UICONTROL Upload destination], select [!UICONTROL Default folder only] to upload assets to the default folder or [!UICONTROL Allow users to select a folder] to choose the desired folder.
 
 ![Configuration UI upload details on [!DNL Content Hub]](assets/filter.png)
 
