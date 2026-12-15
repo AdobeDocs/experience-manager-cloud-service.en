@@ -41,15 +41,15 @@ The current release is version 3.0.0.
 
 ### 3.0.0 {#release-notes-3-0-0}
 
-You can [access Generate Variations](/help/generative-ai/generate-variations-integrated-editor.md#access-generate-variations) from the following editors ([once they have been configured](#access-generate-variations)):
+You can access Generate Variations from the following editors ([once they have been configured](#access-generate-variations)):
 
-* [within the Sidekick of AEM Edge Delivery Services; for document based authoring](/help/generative-ai/generate-variations-integrated-editor.md#access-aem-sidekick)
-* [within the Universal Editor](/help/generative-ai/generate-variations-integrated-editor.md#access-aem-universal-editor)
-* [within the Content Fragments Editor](/help/generative-ai/generate-variations-integrated-editor.md#access-aem-content-fragment-editor)
+* within the Sidekick of AEM Edge Delivery Services; for document based authoring
+* within the Universal Editor
+* within the Content Fragments Editor
 
 >[!NOTE]
 >
->It is recommended that you use version 3.0.0, as although the previous version of [Generate Variations can still be directly accessed](/help/generative-ai/generate-variations.md), it will be deprecated in the future.
+>It is recommended that you use version 3.0.0, as although the previous version of Generate Variations can still be directly accessed, it will be deprecated in the future.
 
 ### 2.2.0 {#release-notes-2-2-0}
 
@@ -70,7 +70,7 @@ You can [access Generate Variations](/help/generative-ai/generate-variations-int
 
 ## Known Issues {#known-issues}
 
-* For issues with custom prompts when moving from an earlier version see [Custom prompts in v2.0.0](/help/generative-ai/generate-variations.md#custom-prompts-v200)
+* For issues with custom prompts when moving from an earlier version see Custom prompts in v2.0.0
 
 ## Previous Releases {#previous-releases}
 

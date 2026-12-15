@@ -239,6 +239,8 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 
 * If a rule is matched and blocked, the CDN responds with a `406` return code.
 
+* Access to Package Manager, and to changes to workflow models and launchers, is controlled by `globalSettings`, not by traffic filter rules. An `allow` rule does not restore it. See [Restricted access to Package Manager and workflow configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md).
+
 * The configuration files contain no secrets because they are readable by anyone who has access to the git repository.
 
 * IP allowlists defined in Cloud Manager take precedence over Traffic Filters Rules.

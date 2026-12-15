@@ -44,6 +44,7 @@ For configurations related to CDN, in addition to the linked article in the tabl
 | Type   | YAML `kind` Value | Description  | Publish Delivery | Edge Delivery |
 |---|---|---|---|---|
 | [Traffic Filter Rules, including WAF](/help/security/traffic-filter-rules-including-waf.md) | `CDN` | Declare rules to block malicious traffic | X | X |
+| [Global settings for Package Manager and workflow access](/help/security/restricted-access-package-manager-workflow.md) | `CDN` | Allow access to Package Manager and to workflow model and launcher changes from your own networks | X |  |
 | [Request Transformations](/help/implementing/dispatcher/cdn-configuring-traffic.md#request-transformations)  | `CDN` | Declare rules to transform the shape of the traffic request | X | X |
 | [Response Transformations](/help/implementing/dispatcher/cdn-configuring-traffic.md#response-transformations)  | `CDN` | Declare rules to transform the shape of the response for a given request | X | X |
 | [Server-side Redirects](/help/implementing/dispatcher/cdn-configuring-traffic.md#server-side-redirectors)  | `CDN` | Declare 301/302-style server-side redirects | X | X |
