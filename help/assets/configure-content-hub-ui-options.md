@@ -95,11 +95,15 @@ Similarly, click the ![Edit icon](assets/do-not-localize/edit_icon.svg) availabl
 
 ![Configuration UI upload details on [!DNL Content Hub]](assets/filter.png)
 
-**Auto-approval control:** Click the **[!UICONTROL Auto-approval]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
+**Auto-approved uploaded assets:** Click the **[!UICONTROL Auto-approved uploaded assets]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
 
 Click **[!UICONTROL Save]** after making all modifications to apply the changes.
 
 The metadata fields you enable on the Configuration user interface display directly on the asset upload page, where users see and complete them when uploading or importing assets into [!DNL Content Hub].
+
+>[!NOTE]
+>
+>You can configure asset uploads from Content Hub. On the [!UICONTROL Configuration] user interface, click [!UICONTROL Import]. Under [!UICONTROL Upload destination], select [!UICONTROL Default folder only] to upload assets to the default folder or [!UICONTROL Allow users to select a folder] to choose the desired folder.
 
 ![Upload metadata on [!DNL Content Hub]](assets/add-assets-for-approval-new.png)
 
