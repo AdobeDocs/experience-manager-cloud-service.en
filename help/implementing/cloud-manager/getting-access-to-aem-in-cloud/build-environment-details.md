@@ -150,7 +150,7 @@ Adobe recommends Java 25 for building AEM Cloud Service projects. You can also v
 
 >[!NOTE]
 >
->Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
+>Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21 or lower. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
 
 ##### Runtime upgrade timeline {#java-25-runtime-upgrade-timeline}
 
@@ -160,7 +160,7 @@ Adobe is providing the following target dates to help you plan testing and valid
 | --- | --- |
 | **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime. The Java 25 JDK is available for download from the Adobe Software Distribution portal. |
 | **November 20, 2026** | Customers are encouraged to optionally enable the Java 25 runtime in their Cloud environments to validate behavior. Early adoption maximizes time to surface and resolve issues. |
-| **January – April 2027** | Adobe will gradually migrate sandbox and development environments that still run Java 21 to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
+| **January – April 2027** | Adobe will gradually migrate sandboxes and lower environments (RDE, Dev) to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
 | **May 2027** | All environment runtimes (including staging and production) migrate to Java 25. Java 21 runtime is decommissioned. The AEM Cloud Service SDK will no longer support Java 21. |
 
 ##### Java 25 runtime requirements {#java-25-runtime-requirements}
