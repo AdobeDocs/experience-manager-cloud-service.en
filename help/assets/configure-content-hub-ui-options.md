@@ -95,7 +95,7 @@ Similarly, click the ![Edit icon](assets/do-not-localize/edit_icon.svg) availabl
 
 ![Configuration UI upload details on [!DNL Content Hub]](assets/filter.png)
 
-**Auto-approved uploaded assets:** Click the **[!UICONTROL Auto-approved uploaded assets]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
+**Auto-approve uploaded assets:** Click the **[!UICONTROL Auto-approve uploaded assets]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
 
 Click **[!UICONTROL Save]** after making all modifications to apply the changes.
 
