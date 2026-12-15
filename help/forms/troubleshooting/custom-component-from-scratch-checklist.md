@@ -84,4 +84,4 @@ This illustrates adapting the public interface, not widget rendering or runtime 
 
 ## See also
 
-[Customize Adaptive Forms Core Components](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/customize-adaptive-forms-core-components)
+[Customize Adaptive Forms Core Components](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/customize-adaptive-forms-core-components) 
