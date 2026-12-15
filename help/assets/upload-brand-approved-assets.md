@@ -66,11 +66,11 @@ To upload approved assets to [!DNL Content Hub] from your local file system, com
 
 1. Select the folder where you want to upload the assets. Under **[!UICONTROL Destination]**, click **[!UICONTROL Select folder]**, and then choose the desired folder. If no folder is selected, the assets are uploaded to the **[!UICONTROL hydrated-assets]** folder by default.
 
->[!NOTE]
->
->You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** or **[!UICONTROL Allow users to select a folder]**. 
+   >[!NOTE]
+   >
+   >You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** or **[!UICONTROL Allow users to select a folder]**. 
 
-![Content Hub configuration](/help/assets/assets/configurations.png)
+   ![Content Hub configuration](/help/assets/assets/configurations.png)
 
 1. Click **[!UICONTROL Upload]** to upload assets to the [!DNL Content Hub]. [!UICONTROL Review details] confirmation box appears. Click **[!UICONTROL Continue]**.
 
