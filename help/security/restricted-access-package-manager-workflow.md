@@ -92,7 +92,7 @@ data:
 1. Deploy the file with your config pipeline. For a Rapid Development Environment, add `rde` to `envTypes` and deploy the file as described in [Deploy config pipeline related configuration](/help/implementing/developing/introduction/rapid-development-environments.md#deploy-config-pipeline-related-configuration-yaml-configurations).
 1. Verify that requests from your networks succeed. In the CDN logs, the `rules` property of these requests contains the name of your rule.
 
-The suggested IP-range-based configuration is just one example. Other CDN rules can also be used to set the `block*` boolean settings; see [Condition Structure](/help/implementing/dispatcher/cdn-configuring-traffic.md#condition-structure).
+The suggested IP-range-based configuration is just one example. Other CDN rules can also be used to set the boolean settings; see [Condition Structure](/help/implementing/dispatcher/cdn-configuring-traffic.md#condition-structure).
 
 ### Syntax {#syntax}
 
