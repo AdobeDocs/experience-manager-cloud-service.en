@@ -41,7 +41,7 @@ The current release is version 3.0.0.
 
 ### 3.0.0 {#release-notes-3-0-0}
 
-You can access Generate Variations from the following editors ([once they have been configured](#access-generate-variations)):
+You can access Generate Variations from the following editors (once they have been configured):
 
 * within the Sidekick of AEM Edge Delivery Services; for document based authoring
 * within the Universal Editor
