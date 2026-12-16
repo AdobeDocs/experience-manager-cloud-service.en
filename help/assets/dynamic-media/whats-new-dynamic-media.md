@@ -250,9 +250,7 @@ Adobe Experience Manager beta programs are a way for customers to get access to 
 <td>
    <p><a href="/help/assets/dynamic-media/new-video-viewer.md#video-engagement-report"><strong>See the metrics →</strong></a></p>
 </td>
-<td>
-   <p><a href="/help/assets/dynamic-media/reporting-dm.md"><strong>Explore reporting →</strong></a></p>
-</td>
+<td></td>
 </tr>
 </table>
 
