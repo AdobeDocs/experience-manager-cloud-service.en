@@ -158,7 +158,9 @@ Recently launched capabilities that are available to all Dynamic Media customers
 
 ## Limited availability features {#limited-availability-features}
 
-To request access, send an email to `dm-beta-feedback@adobe.com`.
+>[!NOTE]
+>
+>To request access, send an email to `dm-beta-feedback@adobe.com`.
 
 <table>
 <tr>
@@ -204,7 +206,11 @@ To request access, send an email to `dm-beta-feedback@adobe.com`.
 
 ## Beta features {#beta-features}
 
-Adobe Experience Manager beta programs are a way for customers to get access to prerelease features and code, provide feedback, and guide the future of AEM Dynamic Media. Getting early access to features that Adobe is developing lets customers and partners provide feedback and shape product development. It also helps them prepare to adopt new capabilities before general availability. To join a beta or share feedback, send an email to `dm-beta-feedback@adobe.com`.
+Adobe Experience Manager beta programs are a way for customers to get access to prerelease features and code, provide feedback, and guide the future of AEM Dynamic Media. Getting early access to features that Adobe is developing lets customers and partners provide feedback and shape product development. It also helps them prepare to adopt new capabilities before general availability.
+
+>[!NOTE]
+>
+>To join a beta or share feedback, send an email to `dm-beta-feedback@adobe.com`.
 
 <table>
 <tr>
