@@ -13,7 +13,7 @@ role_v2:
 ---
 # What's New in AEM Dynamic Media {#whats-new-dynamic-media}
 
-Dynamic Media turns a single master asset into optimized, on-brand content for every channel and device. Deliver images and video with real-time rendering, and adapt content on the fly without managing endless copies.
+Adobe Dynamic Media supercharges content into personalized, immersive, on-brand experiences that convert, delivering infinite experiences at global scale to every audience, whether human or agent. Deliver images and video with real-time rendering, and adapt content on the fly without managing endless copies.
 
 Explore the latest Dynamic Media capabilities. Watch a Demo, and find the documentation you need to get started.
 
