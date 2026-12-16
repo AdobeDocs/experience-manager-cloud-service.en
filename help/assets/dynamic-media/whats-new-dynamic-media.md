@@ -158,7 +158,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
 
 ## Limited availability features {#limited-availability-features}
 
-Capabilities available to select customers. To request early access, send an email to `dm-beta-feedback@adobe.com`.
+To request access, send an email to `dm-beta-feedback@adobe.com`.
 
 <table>
 <tr>
