@@ -249,3 +249,130 @@ Adobe Experience Manager beta programs are a way for customers to get access to 
 </td>
 </tr>
 </table>
+
+## Webinars and recordings {#webinars-and-recordings}
+
+Catch up on the latest sessions with recordings.
+
+<table>
+<tr>
+<th style="text-align:left;vertical-align:top">
+   <a href="https://video.tv.adobe.com/v/3503052?learn=on">
+   <img alt="Watch the AEM Dynamic Media in AJO recording" src="./assets/whats-new-dm-webinar-ajo.jpg" />
+   </a>
+   <p><strong>AEM Dynamic Media in AJO</strong></p>
+   <p>Bring governed Dynamic Media templates into AJO and personalize product details, pricing, imagery, and regional content using profile and external data.</p>
+</th>
+<th style="text-align:left;vertical-align:top">
+   <a href="https://video.tv.adobe.com/v/3492107?learn=on">
+   <img alt="Watch the From Asset to Experience recording" src="./assets/whats-new-dm-webinar-asset-experience.jpg" />
+   </a>
+   <p><strong>From Asset to Experience</strong></p>
+   <p>Explore automated image and video optimization, AI-assisted activation, governed delivery, reusable templates, and reporting with AEM Dynamic Media.</p>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://video.tv.adobe.com/v/3503052?learn=on"><strong>Watch recording →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://video.tv.adobe.com/v/3492107?learn=on"><strong>Watch recording →</strong></a></p>
+</td>
+</tr>
+</table>
+
+## Worth a read {#worth-a-read}
+
+Practical reads that connect usage insights with adoption: find the opportunity, improve delivery, and scale personalized experiences.
+
+<table>
+<tr>
+<th style="text-align:left;vertical-align:top">
+   <p>[Scale content production]{class="badge informative"}</p>
+   <p><strong>The Personalization Gap: Why Ambition Stalls at Production</strong></p>
+   <p>Replace a finished file for every audience, language, and channel with one governed template and URL-driven variants. Keep the brand structure fixed while changing the content that matters.</p>
+</th>
+<th style="text-align:left;vertical-align:top">
+   <p>[Open-time relevance]{class="badge informative"}</p>
+   <p><strong>Countdown Timer in Adobe Dynamic Media Template: One Template for Every Campaign</strong></p>
+   <p>Treat the deadline and post-expiry message as template parameters. Reuse the same creative across time-sensitive offers, events, and audience-specific deadlines without redesigning every campaign.</p>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-sites-8/the-personalization-gap-why-ambition-stalls-at-production-251313"><strong>Read the blog →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/countdown-timer-in-adobe-dynamic-media-template-one-template-for-every-campaign-253255"><strong>Read the blog →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left;vertical-align:top">
+   <p>[Understand activation]{class="badge informative"}</p>
+   <p><strong>What Your Dynamic Media Assets Do After They Leave the DAM</strong></p>
+   <p>Use delivery-report fields (asset name, path, Dynamic Media ID, referrer, and hits) to find high-traffic assets and compare activation across channels and markets. The article uses an illustrative retailer dataset, not a customer case study.</p>
+</th>
+<th style="text-align:left;vertical-align:top">
+   <p>[Measure audience attention]{class="badge informative"}</p>
+   <p><strong>Beyond Activation: What Video Engagement Reveals About the Value of Dynamic Media Content</strong></p>
+   <p>Go beyond delivery counts with impressions, views, watch time, completion, and engagement from the New Video Viewer. Explore how those signals can guide reuse, placement, and content optimization.</p>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/what-your-dynamic-media-assets-do-after-they-leave-the-dam-253011"><strong>Read the blog →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/beyond-activation-what-video-engagement-reveals-about-the-value-of-dynamic-media-content-253514"><strong>Read the blog →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left;vertical-align:top">
+   <p>[Prioritize the quality fixes]{class="badge informative"}</p>
+   <p><strong>Find the JPEGs Before Your Next Big Campaign</strong></p>
+   <p>A spreadsheet-first delivery-report workflow: filter asset names for JPEG sources, sort by hits, and review the images that shoppers see most. Replace poor masters with lossless originals where the improvement matters.</p>
+</th>
+<th style="text-align:left;vertical-align:top">
+   <p>[Image optimization playbook]{class="badge informative"}</p>
+   <p><strong>Sharper, Smaller, Smarter: Optimizing Image Delivery with AEM Dynamic Media</strong></p>
+   <p>Start with high-quality source assets, apply resizing and sharpening through the right presets, and use Smart Imaging for efficient delivery. The worked example shows a 26 MB TIFF delivered as a 35.6 KB AVIF.</p>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/find-the-jpegs-before-your-next-big-campaign-a-delivery-report-hack-for-sharper-dynamic-media-images-253532"><strong>Read the blog →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/sharper-smaller-smarter-optimizing-image-delivery-with-aem-dynamic-media-143649"><strong>Read the blog →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left;vertical-align:top">
+   <p>[Global, accessible video]{class="badge informative"}</p>
+   <p><strong>Enterprise Video Experiences Come to Dynamic Media with OpenAPI</strong></p>
+   <p>Explore multi-audio, multi-caption, AI caption generation, Video Smart Crop, and custom thumbnails. Core enterprise video capabilities are available on OpenAPI without trading away the API-first integration model.</p>
+</th>
+<th style="text-align:left;vertical-align:top">
+   <p>[Adaptive streaming]{class="badge informative"}</p>
+   <p><strong>Smaller, Smarter, Smoother: Optimizing Video Delivery with AEM Dynamic Media Adaptive Videos</strong></p>
+   <p>Understand automatic renditions, HLS and MPEG-DASH, and device/network-aware playback. Learn to recognize adaptive streaming in browser network tools instead of serving one large progressive MP4 to every viewer.</p>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/enterprise-video-experiences-come-to-dynamic-media-with-openapi-252804"><strong>Read the blog →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://experienceleaguecommunities.adobe.com/adobe-experience-manager-assets-9/smaller-smarter-smoother-optimizing-video-delivery-with-aem-dynamic-media-adaptive-videos-143662"><strong>Read the blog →</strong></a></p>
+</td>
+</tr>
+</table>
