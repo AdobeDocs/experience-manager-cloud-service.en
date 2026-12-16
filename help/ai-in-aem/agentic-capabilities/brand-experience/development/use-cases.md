@@ -264,6 +264,10 @@ Ask Coworker for an overall security review, or focus on a specific concern in y
 | Reviewing security in related AEM code | "Review these Sling servlets and filters for permission-checking issues."<br><br>"Review these OSGi CSRF and CORS configurations alongside the Dispatcher rules I've shared." |
 | Performing an overall security review | "Review the Dispatcher configuration and related AEM code I've shared for security weaknesses."<br><br>"Prioritize the findings by severity and recommend improvements within our control in AEM as a Cloud Service." |
 
+>[!TIP]
+>
+>To review known vulnerabilities in your AEM instances, use the `aem-governance` skill. It can list vulnerabilities across your author and publish instances, with severity and affected components. It can also filter and prioritize findings by CVE, severity, environment, or component. See the *List vulnerabilities across instances* and *Filter and prioritize vulnerability findings* use cases in [Brand Governance Agentic Capabilities](/help/ai-in-aem/agentic-capabilities/brand-governance/use-cases.md#use-cases).
+
 
 ### AEM Replication Troubleshooting {#aem-replication-troubleshooting}
 
