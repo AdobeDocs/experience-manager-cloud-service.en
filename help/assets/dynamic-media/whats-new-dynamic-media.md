@@ -2,6 +2,7 @@
 title: What's new in Dynamic Media
 description: Learn about the latest Dynamic Media capabilities, including generally available, limited availability, and beta features, with demos and links to documentation.
 role: User
+hide: true
 feature: Asset Management
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 product_v2:
@@ -15,7 +16,7 @@ role_v2:
 
 Dynamic Media turns a single master asset into optimized, on-brand content for every channel and device. Deliver images and video with real-time rendering, and adapt content on the fly without managing endless copies.
 
-Explore the latest Dynamic Media capabilities. Watch a demo where one is available, and find the documentation you need to get started.
+Explore the latest Dynamic Media capabilities. Watch a Demo, and find the documentation you need to get started.
 
 ## Generally available features {#generally-available-features}
 
@@ -135,13 +136,24 @@ Recently launched capabilities that are available to all Dynamic Media customers
       <li>Build on Content Discovery to optimize the assets it finds.</li>
    </ul>
 </th>
-<th></th>
+<th style="text-align:left">
+   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?isletterboxed=true">
+   <img alt="Watch the Content Optimization Skills with AEM Sites Universal Editor demo" src="./assets/whats-new-dm-ue-optimization.jpg" />
+   </a>
+   <p><strong>Content Optimization Skills with AEM Sites Universal Editor</strong></p>
+   <ul>
+      <li>Find and adapt approved assets for new campaigns without changing the page layout.</li>
+      <li>Fill missing or improve underperforming components with placement-ready renditions.</li>
+   </ul>
+</th>
 </tr>
 <tr>
 <td>
    <p><a href="/help/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases.md"><strong>Explore use cases →</strong></a></p>
 </td>
-<td></td>
+<td>
+   <p><a href="/help/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases.md#replace-transform-images-universal-editor"><strong>Optimize images in the Universal Editor →</strong></a></p>
+</td>
 </tr>
 </table>
 
