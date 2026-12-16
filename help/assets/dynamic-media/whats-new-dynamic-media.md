@@ -24,115 +24,15 @@ Recently launched capabilities that are available to all Dynamic Media customers
 <table>
 <tr>
 <th style="text-align:left">
-   <img alt="Dynamic Media Reporting in Assets View" src="./assets/whats-new-dm-reporting.jpg" />
+   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:60495463-5f45-4894-a3ab-be56dc660f4f/play">
+   <img alt="Watch the Dynamic Media Reporting in Assets View demo" src="./assets/whats-new-dm-reporting.jpg" />
+   </a>
    <p>[GA · November 2026]{class="badge positive"}</p>
    <p><strong>Dynamic Media Reporting in Assets View</strong></p>
    <ul>
       <li>Explore delivery trends, unique assets and transformations, bandwidth savings, and referral domains in the Insights dashboard.</li>
       <li>Identify top- and low-requested assets to focus content investment.</li>
       <li>Pinpoint error rates, failing URLs, and error reasons, with CSV exports to support troubleshooting.</li>
-   </ul>
-</th>
-<th style="text-align:left">
-   <img alt="Branded Video Viewer Presets" src="./assets/whats-new-dm-branded.jpg" />
-   <p>[GA · October 2026]{class="badge positive"}</p>
-   <p><strong>Branded Video Viewer Presets</strong></p>
-   <ul>
-      <li>Create reusable presets for a consistent, on-brand video experience across touchpoints.</li>
-      <li>Customize player colors, controls, button styling, and CSS, with desktop, tablet, and phone previews.</li>
-      <li>Configure autoplay, loop, muted playback, and supported presentation settings, then apply the preset to videos or AEM Sites components.</li>
-   </ul>
-</th>
-</tr>
-<tr>
-<td>
-   <p><a href="/help/assets/aem-assets-activation-report.md"><strong>Explore delivery insights →</strong></a></p>
-</td>
-<td>
-   <p><a href="/help/assets/dynamic-media/branded-video-viewer-presets.md"><strong>Configure a branded viewer →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th style="text-align:left">
-   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1dfd2d94-80f3-42bd-bbbb-e4282a96ec9b/play?isletterboxed=true">
-   <img alt="Watch the Open-time Personalization with Countdown Timer demo" src="./assets/whats-new-dm-countdown-timer.jpg" />
-   </a>
-   <p>[GA · September 2026]{class="badge positive"}</p>
-   <p><strong>Open-time Personalization with Countdown Timer</strong></p>
-   <ul>
-      <li>Create reusable countdown templates in Dynamic Media and use them in Adobe Journey Optimizer.</li>
-      <li>Update the timer when recipients open or reopen an email.</li>
-      <li>Control the deadline, visual treatment, time units, and fallback content.</li>
-   </ul>
-</th>
-<th style="text-align:left">
-   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7044db77-77ad-4a8d-bfc7-7177249a81c5/play">
-   <img alt="Watch the PSD Import for Dynamic Media Templates demo" src="./assets/whats-new-dm-psd-import.jpg" />
-   </a>
-   <p>[GA · September 2026]{class="badge positive"}</p>
-   <p><strong>PSD Import for Dynamic Media Templates</strong></p>
-   <ul>
-      <li>Convert a layered Photoshop file into an editable Dynamic Media template.</li>
-      <li>Preserve text and layers to accelerate template creation.</li>
-      <li>Work with templates containing up to 60 layers.</li>
-   </ul>
-</th>
-</tr>
-<tr>
-<td>
-   <p><a href="https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates#add-countdown-timer-to-the-canvas"><strong>Learn more →</strong></a></p>
-</td>
-<td>
-   <p><a href="https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates#create-a-dynamic-media-template-from-a-psd"><strong>Read the documentation →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th style="text-align:left">
-   <img alt="Content Credentials &amp; GenAI Labeling" src="./assets/whats-new-dm-c2pa.jpg" />
-   <p>[GA · August 2026]{class="badge positive"}</p>
-   <p><strong>Content Credentials &amp; GenAI Labeling</strong></p>
-   <ul>
-      <li>Preserve C2PA metadata on Dynamic Media renditions.</li>
-      <li>Help maintain labels for AI-manipulated content.</li>
-      <li>Inspect content provenance with standard C2PA tools.</li>
-   </ul>
-</th>
-<th style="text-align:left">
-   <img alt="Expanded Video Workflows with OpenAPI" src="./assets/whats-new-dm-video-openapi.jpg" />
-   <p>[GA · July 2026]{class="badge positive"}</p>
-   <p><strong>Expanded Video Workflows with OpenAPI</strong></p>
-   <ul>
-      <li>Adapt video framing with Video Smart Crop.</li>
-      <li>Support multiple captions and audio tracks for enterprise video experiences.</li>
-      <li>Create AI-generated, editable captions and customize thumbnails.</li>
-   </ul>
-</th>
-</tr>
-<tr>
-<td>
-   <p><a href="/help/assets/c2pa-metadata.md"><strong>Explore more →</strong></a></p>
-</td>
-<td>
-   <p><a href="/help/assets/dynamic-media-open-apis-overview.md#dynamic-media-open-api-features"><strong>Explore video capabilities →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th style="text-align:left">
-   <img alt="Content Optimization in Coworker" src="./assets/whats-new-dm-coworker.jpg" />
-   <p><strong>Content Optimization in Coworker</strong></p>
-   <ul>
-      <li>Turn natural-language prompts into new renditions, resized assets, and platform-specific formats such as Instagram Stories.</li>
-      <li>Apply sharpening, background edits, and overlays without switching to manual editing tools.</li>
-      <li>Build on Content Discovery to optimize the assets it finds.</li>
    </ul>
 </th>
 <th style="text-align:left">
@@ -148,10 +48,114 @@ Recently launched capabilities that are available to all Dynamic Media customers
 </tr>
 <tr>
 <td>
-   <p><a href="/help/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases.md"><strong>Explore use cases →</strong></a></p>
+   <p><a href="/help/assets/aem-assets-activation-report.md"><strong>Explore delivery insights →</strong></a></p>
 </td>
 <td>
    <p><a href="/help/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases.md#replace-transform-images-universal-editor"><strong>Optimize images in the Universal Editor →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left">
+   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:78bb3a29-1f5a-4015-996d-3d9fc8e2ee59/play">
+   <img alt="Watch the Branded Video Viewer Presets demo" src="./assets/whats-new-dm-branded.jpg" />
+   </a>
+   <p>[GA · October 2026]{class="badge positive"}</p>
+   <p><strong>Branded Video Viewer Presets</strong></p>
+   <ul>
+      <li>Create reusable presets for a consistent, on-brand video experience across touchpoints.</li>
+      <li>Customize player colors, controls, button styling, and CSS, with desktop, tablet, and phone previews.</li>
+      <li>Configure autoplay, loop, muted playback, and supported presentation settings, then apply the preset to videos or AEM Sites components.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1dfd2d94-80f3-42bd-bbbb-e4282a96ec9b/play?isletterboxed=true">
+   <img alt="Watch the Open-time Personalization with Countdown Timer demo" src="./assets/whats-new-dm-countdown-timer.jpg" />
+   </a>
+   <p>[GA · September 2026]{class="badge positive"}</p>
+   <p><strong>Open-time Personalization with Countdown Timer</strong></p>
+   <ul>
+      <li>Create reusable countdown templates in Dynamic Media and use them in Adobe Journey Optimizer.</li>
+      <li>Update the timer when recipients open or reopen an email.</li>
+      <li>Control the deadline, visual treatment, time units, and fallback content.</li>
+   </ul>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/dynamic-media/branded-video-viewer-presets.md"><strong>Configure a branded viewer →</strong></a></p>
+</td>
+<td>
+   <p><a href="https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates#add-countdown-timer-to-the-canvas"><strong>Learn more →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left">
+   <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7044db77-77ad-4a8d-bfc7-7177249a81c5/play">
+   <img alt="Watch the PSD Import for Dynamic Media Templates demo" src="./assets/whats-new-dm-psd-import.jpg" />
+   </a>
+   <p>[GA · September 2026]{class="badge positive"}</p>
+   <p><strong>PSD Import for Dynamic Media Templates</strong></p>
+   <ul>
+      <li>Convert a layered Photoshop file into an editable Dynamic Media template.</li>
+      <li>Preserve text and layers to accelerate template creation.</li>
+      <li>Work with templates containing up to 60 layers.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <img alt="Content Credentials &amp; GenAI Labeling" src="./assets/whats-new-dm-c2pa.jpg" />
+   <p>[GA · August 2026]{class="badge positive"}</p>
+   <p><strong>Content Credentials &amp; GenAI Labeling</strong></p>
+   <ul>
+      <li>Preserve C2PA metadata on Dynamic Media renditions.</li>
+      <li>Help maintain labels for AI-manipulated content.</li>
+      <li>Inspect content provenance with standard C2PA tools.</li>
+   </ul>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates#create-a-dynamic-media-template-from-a-psd"><strong>Read the documentation →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/c2pa-metadata.md"><strong>Explore more →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th style="text-align:left">
+   <img alt="Expanded Video Workflows with OpenAPI" src="./assets/whats-new-dm-video-openapi.jpg" />
+   <p>[GA · July 2026]{class="badge positive"}</p>
+   <p><strong>Expanded Video Workflows with OpenAPI</strong></p>
+   <ul>
+      <li>Adapt video framing with Video Smart Crop.</li>
+      <li>Support multiple captions and audio tracks for enterprise video experiences.</li>
+      <li>Create AI-generated, editable captions and customize thumbnails.</li>
+   </ul>
+</th>
+<th style="text-align:left">
+   <img alt="Content Optimization in Coworker" src="./assets/whats-new-dm-coworker.jpg" />
+   <p><strong>Content Optimization in Coworker</strong></p>
+   <ul>
+      <li>Turn natural-language prompts into new renditions, resized assets, and platform-specific formats such as Instagram Stories.</li>
+      <li>Apply sharpening, background edits, and overlays without switching to manual editing tools.</li>
+      <li>Build on Content Discovery to optimize the assets it finds.</li>
+   </ul>
+</th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/dynamic-media-open-apis-overview.md#dynamic-media-open-api-features"><strong>Explore video capabilities →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases.md"><strong>Explore use cases →</strong></a></p>
 </td>
 </tr>
 </table>
