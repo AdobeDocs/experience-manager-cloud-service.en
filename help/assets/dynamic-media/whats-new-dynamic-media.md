@@ -241,9 +241,9 @@ Adobe Experience Manager beta programs are a way for customers to get access to 
    <p>Measure performance in the New Video Viewer with per-video views, impressions, watch time, completion rate, and engagement score. Metrics are delivered as a CSV.</p>
 </th>
 <th style="text-align:left">
-   <img alt="Operations &amp; Error Report" src="./assets/whats-new-dm-operations.jpg" />
-   <p><strong>Operations &amp; Error Report</strong></p>
-   <p>Get visibility into delivery request counts, smart crops, and templates created. Inspect failed delivery URLs with their referrers and failure counts in a CSV to pinpoint and resolve issues.</p>
+   <img alt="Operations Report" src="./assets/whats-new-dm-operations.jpg" />
+   <p><strong>Operations Report</strong></p>
+   <p>Track delivery requests, Smart Crop, video processing, and template usage in a CSV report to understand Dynamic Media operations consumption.</p>
 </th>
 </tr>
 <tr>
