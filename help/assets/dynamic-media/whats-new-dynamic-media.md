@@ -24,6 +24,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Dynamic Media Reporting in Assets View" src="./assets/whats-new-dm-reporting.jpg" />
    <p>[GA · November 2026]{class="badge positive"}</p>
    <p><strong>Dynamic Media Reporting in Assets View</strong></p>
    <ul>
@@ -33,6 +34,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
    </ul>
 </th>
 <th style="text-align:left">
+   <img alt="Branded Video Viewer Presets" src="./assets/whats-new-dm-branded.jpg" />
    <p>[GA · October 2026]{class="badge positive"}</p>
    <p><strong>Branded Video Viewer Presets</strong></p>
    <ul>
@@ -92,6 +94,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Content Credentials &amp; GenAI Labeling" src="./assets/whats-new-dm-c2pa.jpg" />
    <p>[GA · August 2026]{class="badge positive"}</p>
    <p><strong>Content Credentials &amp; GenAI Labeling</strong></p>
    <ul>
@@ -101,6 +104,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
    </ul>
 </th>
 <th style="text-align:left">
+   <img alt="Expanded Video Workflows with OpenAPI" src="./assets/whats-new-dm-video-openapi.jpg" />
    <p>[GA · July 2026]{class="badge positive"}</p>
    <p><strong>Expanded Video Workflows with OpenAPI</strong></p>
    <ul>
@@ -123,6 +127,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Content Optimization in Coworker" src="./assets/whats-new-dm-coworker.jpg" />
    <p><strong>Content Optimization in Coworker</strong></p>
    <ul>
       <li>Turn natural-language prompts into new renditions, resized assets, and platform-specific formats such as Instagram Stories.</li>
@@ -147,6 +152,7 @@ Capabilities available to select customers. To request early access, send an ema
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Secured Delivery with OpenAPI" src="./assets/whats-new-dm-secured.jpg" />
    <p><strong>Secured Delivery with OpenAPI</strong></p>
    <p>Use attribute-based access control to restrict delivery of specific assets to designated Adobe IMS users or groups. Requests from anyone outside the allowed list receive a 404 response, which supports controlled campaigns and launches.</p>
 </th>
@@ -171,6 +177,7 @@ Capabilities available to select customers. To request early access, send an ema
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Barcode &amp; QR Code Delivery with OpenAPI" src="./assets/whats-new-dm-barcode.jpg" />
    <p><strong>Barcode &amp; QR Code Delivery with OpenAPI</strong></p>
    <p>Generate barcode and QR code images on demand through delivery URLs for personalized emails and other channels. Request parameter locking protects code content and type from unauthorized changes.</p>
 </th>
@@ -198,6 +205,7 @@ Capabilities in beta. To join a beta or share feedback, send an email to `dm-bet
    <p>Use AI to translate template copy across languages while preserving the original design.</p>
 </th>
 <th style="text-align:left">
+   <img alt="Video Interactivity with OpenAPI" src="./assets/whats-new-dm-video-interactivity.jpg" />
    <p><strong>Video Interactivity with OpenAPI</strong></p>
    <p>Add chapters for easier navigation and interactive text, image, or card overlays in the Video Interactivity editor. Configuration is saved on the asset and delivered with approved video metadata for playback in the New Video Viewer, without custom code.</p>
 </th>
@@ -211,10 +219,12 @@ Capabilities in beta. To join a beta or share feedback, send an email to `dm-bet
 <table>
 <tr>
 <th style="text-align:left">
+   <img alt="Video Engagement Report" src="./assets/whats-new-dm-engagement.jpg" />
    <p><strong>Video Engagement Report</strong></p>
    <p>Measure performance in the New Video Viewer with per-video views, impressions, watch time, completion rate, and engagement score. Metrics are delivered as a CSV.</p>
 </th>
 <th style="text-align:left">
+   <img alt="Operations &amp; Error Report" src="./assets/whats-new-dm-operations.jpg" />
    <p><strong>Operations &amp; Error Report</strong></p>
    <p>Get visibility into delivery request counts, smart crops, and templates created. Inspect failed delivery URLs with their referrers and failure counts in a CSV to pinpoint and resolve issues.</p>
 </th>
