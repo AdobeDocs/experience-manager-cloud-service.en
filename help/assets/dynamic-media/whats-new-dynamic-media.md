@@ -271,14 +271,6 @@ Catch up on the latest sessions with recordings.
    <p>Explore automated image and video optimization, AI-assisted activation, governed delivery, reusable templates, and reporting with AEM Dynamic Media.</p>
 </th>
 </tr>
-<tr>
-<td>
-   <p><a href="https://video.tv.adobe.com/v/3503052?learn=on"><strong>Watch recording →</strong></a></p>
-</td>
-<td>
-   <p><a href="https://video.tv.adobe.com/v/3492107?learn=on"><strong>Watch recording →</strong></a></p>
-</td>
-</tr>
 </table>
 
 ## Worth a read {#worth-a-read}
