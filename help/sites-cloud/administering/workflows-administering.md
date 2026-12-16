@@ -29,6 +29,10 @@ A range of consoles are available for administering your workflows. Use the [glo
 * **Failures**: View history of workflows that completed with errors
 * **Auto-Assign**: Configure Auto-Assigning workflows to templates
 
+>[!NOTE]
+>
+>The CDN blocks changes to workflow models and launchers from the internet unless you allow them for your own networks. See [Restricted access to Package Manager and workflow configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md).
+
 ## Monitoring the Status of Workflow Instances {#monitoring-the-status-of-workflow-instances}
 
 1. Using Navigation select **Tools**, then **Workflow**.

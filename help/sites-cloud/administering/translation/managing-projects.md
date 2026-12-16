@@ -281,7 +281,9 @@ You can add pages, assets, or tags to the translation job of your translation pr
 
 >[!TIP]
 >
->This method adds pages/assets and their children to the project. Select **Asset/Page (without children)** if you only want to add the parents.
+>This method adds pages/assets and their children to the project. To add a page without its child pages in the content hierarchy, select **Asset/Page (without children)**.
+>
+>This option does not necessarily exclude referenced resources. When you create a language copy, referenced assets and Experience Fragments can still be included in the translation job. As a result, the page and asset counts can exceed the number of pages you selected.
 
 ### Adding i18n Dictionaries to a Translation Job {#adding-i-n-dictionaries-to-a-translation-job}
 
@@ -330,6 +332,19 @@ In your translation project, select the ellipsis at the bottom of the Translatio
 When a project is created using the references rail of a page, these properties are automatically configured based on the properties of the source page.
 
 ![Translation project properties](../assets/translation-project-properties.png)
+
+Use **Repeat Translation** when the content in a translation project needs translation on a recurring schedule. For example, a team that regularly updates product information can use a recurring project instead of manually starting each translation cycle.
+
+Leave **Repeat Translation** set to **None** for a one-time translation or when your team must decide when to submit each update. If each submission requires a manual review of its content or scope, use the [manual workflow for starting translation jobs](#starting-translation-jobs) instead of automatic recurring execution.
+
+To configure recurring translation:
+
+1. In the projects console, open the translation project.
+1. Select the ellipsis at the bottom of the translation summary tile, and then select the **Advanced** tab.
+1. In **Repeat Translation**, select the frequency required by your workflow.
+1. Select **Save &amp; Close**.
+
+Repeat Translation controls recurring job creation and execution. It is different from [Update Translation Memory](#updating-translation-memory), which sends edits to translated text back to the translation provider without creating translation jobs. For the separate setting that controls update-only submissions, see **Disable Update-Only Translation** in [Sites Configuration Properties](integration-framework.md#sites-configuration-properties).
 
 ### Monitoring the Status of a Translation Job {#monitoring-the-status-of-a-translation-job}
 
@@ -434,10 +449,14 @@ For human translation workflows, completing a translation indicates to the vendo
 
 Archive a translation job after it is complete and you no longer need to see job status details.
 
+>[!NOTE]
+>
+>AEM as a Cloud Service does not provide a restore action for archived translation jobs.
+
 1. In the projects console, open the translation project.
 1. On the translation job tile, select the commands menu, then select **Archive**.
 
-When you archive the job, the translation job tile is removed from the project.
+When you archive the job, the translation job tile is removed from the project, but the job and its items are not deleted from the repository. They remain stored in the repository with **Archived** status.
 
 ## Reviewing and Using Translated Content {#reviewing-and-promoting-updated-content}
 

@@ -27,17 +27,22 @@ role_v2:
 
 # Agentic Capabilities {#agentic-capabilities}
 
-The Agentic Capabilities of Adobe Experience Manager (AEM) as a Cloud Service collaborate with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to let you query, analyze, and act on your Experience Platform data using natural language instead of navigating multiple UIs or writing queries by hand.
+The Agentic Capabilities of Adobe Experience Manager (AEM) as a Cloud Service collaborate with [Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows) to let you query, analyze, and act on your Experience Platform data using natural language instead of navigating multiple UIs or writing queries by hand.
 
-A selection of agentic capabilities and skills are available in AEM:
+A selection of agentic capabilities, and their skills are available in AEM, together with several agents:
 
 * Brand Experience
+
+  * [Experience Modernization](/help/ai-in-aem/agentic-capabilities/brand-experience/modernization/overview.md)
 
   * Experience Production
 
     * [Content Create](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-create.md)
     * [Content Update](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/content-update.md)
     * [Figma to Visual Content Fragments Skill](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/figma-to-visual-content-fragments.md)
+
+    * [Forms](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/forms-use-cases.md)
+    * [Forms - Interactive Communications](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md)
 
   * [Development](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md)
   * [Onboarding](/help/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases.md)
@@ -51,10 +56,22 @@ A selection of agentic capabilities and skills are available in AEM:
 
 ## Access Coworker from AEM {#access-coworker-from-aem}
 
-To access Coworker from AEM you can use the **Ask Coworker** icon to give you direct access to the [Coworker Chat UI](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide). The icon is available from multiple locations in AEM.
+To access Coworker from AEM you can:
 
-![Ask Coworker in AEM t](/help/ai-in-aem/agentic-capabilities/assets/ai-ac-access-coworker.png)
+* use the **Ask Coworker** icon to give you direct access to the [Coworker Chat UI](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows). 
 
-Coworker will be available in the right panel:
+  The icon is available from multiple locations in AEM.
 
-![Ask Coworker in AEM t](/help/ai-in-aem/agentic-capabilities/assets/ai-ac-access-coworker-right-panel.png)
+  ![Ask Coworker in AEM - icon](/help/ai-in-aem/agentic-capabilities/assets/ai-ac-access-coworker.png)
+
+  Coworker is opened in the right panel:
+
+  ![Ask Coworker in AEM - right panel](/help/ai-in-aem/agentic-capabilities/assets/ai-ac-access-coworker-right-panel.png)
+
+* from the CX Enterprise Home panel:
+
+  * use the **Coworker** link from the left panel
+
+  * use the Coworker chat directly from the main (central) panel
+
+* from the **Apps** menu in the top toolbar, select **Coworker**

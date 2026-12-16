@@ -53,7 +53,7 @@ Have a look at the July 2024 Release Overview video for a summary of the feature
 
 **Generate Variations**
 
-Leverage GenAI through AEM's new feature, [generate variations](/help/generative-ai/generate-variations.md), accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
+Leverage GenAI through AEM's new feature, generate variations, accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
 
 **Asset browsing in Content Fragment Console**
 

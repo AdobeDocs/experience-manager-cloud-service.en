@@ -26,6 +26,10 @@ Entitlements to access [!DNL Adobe Express] and at least one environment within 
 
 Transforming a video into a perfect size and orientation is easy using embedded [!DNL Adobe Express] quick actions.
 
+>[!NOTE]
+>
+>Video Quick Actions also support assets with read-only access. The **Save as New Version** option is disabled if you do not have write access to the asset or permission to update its history. In this case, you can save the edited result only as a new asset.
+
 ### Crop video {#crop-video-using-express}
 
 You can eliminate unwanted parts from the video using embedded [!DNL Adobe Express] quick actions. To do this, execute the steps below:
