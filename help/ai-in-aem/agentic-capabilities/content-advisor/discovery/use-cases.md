@@ -368,7 +368,6 @@ Sample prompts:
 * Find more results — next page.
 * Get the Dynamic Media delivery URL for asset #2.
 
--->
 
 ### AEM Sites pages {#content-discovery-agent-aem-sites-pages}
 
@@ -394,6 +393,8 @@ Sample prompts:
 
 * List all content fragments created in last 2 weeks.
 
+-->
+
 <!--
 
 
@@ -415,8 +416,6 @@ Note: Form discovery currently supports Edge Delivery Services forms only and ta
 
 
 ## Search Results {#content-discovery-agentic-capability-search-results}
-
-### Assets {#content-discovery-agentic-capability-search-results-assets}
 
 The Content Discovery Agentic Capability returns the top results for each query, sorted by relevance to ensure that the exact matches appear first. The agentic capability combines metadata-driven queries with semantic search to assemble a focused set of likely matches, then uses an LLM to rank them based on user intent. This blended approach delivers accurate, context-aware results without depending entirely on a direct keyword match.
 
