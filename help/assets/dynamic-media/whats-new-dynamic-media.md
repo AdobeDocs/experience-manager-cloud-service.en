@@ -1,8 +1,7 @@
 ---
-title: What's new in Dynamic Media
+title: What's New in AEM Dynamic Media
 description: Learn about the latest Dynamic Media capabilities, including generally available, limited availability, and beta features, with demos and links to documentation.
 role: User
-hide: true
 feature: Asset Management
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 product_v2:
@@ -12,7 +11,7 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# What's new in Dynamic Media {#whats-new-dynamic-media}
+# What's New in AEM Dynamic Media {#whats-new-dynamic-media}
 
 Dynamic Media turns a single master asset into optimized, on-brand content for every channel and device. Deliver images and video with real-time rendering, and adapt content on the fly without managing endless copies.
 
@@ -205,7 +204,7 @@ Capabilities available to select customers. To request early access, send an ema
 
 ## Beta features {#beta-features}
 
-Capabilities in beta. To join a beta or share feedback, send an email to `dm-beta-feedback@adobe.com`.
+Adobe Experience Manager beta programs are a way for customers to get access to prerelease features and code, provide feedback, and guide the future of AEM Dynamic Media. Getting early access to features that Adobe is developing lets customers and partners provide feedback and shape product development. It also helps them prepare to adopt new capabilities before general availability. To join a beta or share feedback, send an email to `dm-beta-feedback@adobe.com`.
 
 <table>
 <tr>

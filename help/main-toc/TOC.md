@@ -746,7 +746,7 @@ user-guide-title: AEM as a Cloud Service
     + [Preview - JSON Representation](/help/assets/content-fragments/content-fragments-json-preview.md)
     + [Reuse Content Fragments using MSM (for Assets)](/help/assets/content-fragments/content-fragments-msm.md)
   + Dynamic Media {#dynamicmedia}
-    + {hide-from-toc} [What's new in Dynamic Media](/help/assets/dynamic-media/whats-new-dynamic-media.md)
+    + [What's New in AEM Dynamic Media](/help/assets/dynamic-media/whats-new-dynamic-media.md)
     + Dynamic Media Journey: The Basics {#dm-journey}
       + [Part I: What is Dynamic Media - Use cases - How an asset flows through the system](/help/assets/dynamic-media/dm-journey-part1.md)
       + [Part II: Anatomy of a Dynamic Media URL - Fundamentals of image presets - About Image sets, Spin sets, and Mixed Media sets](/help/assets/dynamic-media/dm-journey-part2.md)
