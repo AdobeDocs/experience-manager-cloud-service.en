@@ -39,6 +39,7 @@ Recently launched capabilities that are available to all Dynamic Media customers
    <a href="https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?isletterboxed=true">
    <img alt="Watch the Content Optimization Skills with AEM Sites Universal Editor demo" src="./assets/whats-new-dm-ue-optimization.jpg" />
    </a>
+   <p>[GA · November 2026]{class="badge positive"}</p>
    <p><strong>Content Optimization Skills with AEM Sites Universal Editor</strong></p>
    <ul>
       <li>Find and adapt approved assets for new campaigns without changing the page layout.</li>
