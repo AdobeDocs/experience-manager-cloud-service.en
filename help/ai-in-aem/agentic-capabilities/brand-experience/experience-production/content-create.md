@@ -70,14 +70,14 @@ There are several main steps involved in your interaction:
 
 After you choose to edit the page in AEM, it opens in your authoring environment; for example, the [Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md) or the [Page Editor](/help/sites-cloud/authoring/page-editor/introduction.md).
 
-In the [Universal Editor](#universal-editor-edit-text-with-the-assistant), the AI Assistant is *context aware*: you can select elements on the canvas and work on them with the assistant.
+In the [Universal Editor](#universal-editor-edit-text-with-coworker), Coworker is *context aware*: you can select elements on the canvas and work on them with Coworker.
 
-### Universal Editor - edit text with the Assistant {#universal-editor-edit-text-with-the-assistant}
+### Universal Editor - edit text with Coworker {#universal-editor-edit-text-with-coworker}
 
-To refine copy from the Assistant while authoring:
+To refine copy from Coworker while authoring:
 
 1. Select the element in the [Universal Editor](/help/sites-cloud/authoring/universal-editor/authoring.md).
-1. Open the AI Assistant from the upper-right corner, enter your prompt, and submit.
+1. Open Coworker from the upper-right corner, enter your prompt, and submit.
 
 Example prompts:
 
