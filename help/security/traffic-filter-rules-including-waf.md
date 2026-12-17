@@ -582,7 +582,7 @@ Below is a list of the field names used in CDN logs, along with a brief descript
  | *ttfb*  | Abbreviation for *Time To First Byte*. The time interval between the request started up to the point before the response body started being streamed. |
  | *cli_ip*  |  The client IP address. |
  | *cli_country* | Two-letter [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) alpha-2 country code for the client country. |
- | *rid* |  The value of the request header used to uniquely identify the request. |
+ | *rid* |  The value of the `X-Request-ID` request header. If the client or an upstream CDN sends a valid `X-Request-ID` header, that value is kept. Otherwise, a unique ID is generated. Because a client can reuse the same value across requests, *rid* is not guaranteed to be unique per request. |
  | *req_ua* |  The user agent responsible for making a given HTTP request. |
  | *host*  | The authority that the request is intended for.   |
  | *url*  | The full path, including query parameters.  |
