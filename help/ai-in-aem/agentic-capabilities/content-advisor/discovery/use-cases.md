@@ -43,7 +43,7 @@ Some of the key benefits of the Content Discovery Agentic Capability include:
 
 The Content Discovery Agentic Capability is also available while you author pages in the Universal Editor. From the Coworker side panel, describe the image you need in natural language, and the agentic capability searches your AEM assets and returns relevant matches, so you can locate the right image without leaving the editor or browsing the repository. The following video demonstrates this workflow.
 
->[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?playbacktype=hls&isletterboxed=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3510369/?learn=on&enablevpops)
 
 >[!NOTE]
 >
@@ -368,7 +368,6 @@ Sample prompts:
 * Find more results — next page.
 * Get the Dynamic Media delivery URL for asset #2.
 
--->
 
 ### AEM Sites pages {#content-discovery-agent-aem-sites-pages}
 
@@ -394,6 +393,8 @@ Sample prompts:
 
 * List all content fragments created in last 2 weeks.
 
+-->
+
 <!--
 
 
@@ -415,8 +416,6 @@ Note: Form discovery currently supports Edge Delivery Services forms only and ta
 
 
 ## Search Results {#content-discovery-agentic-capability-search-results}
-
-### Assets {#content-discovery-agentic-capability-search-results-assets}
 
 The Content Discovery Agentic Capability returns the top results for each query, sorted by relevance to ensure that the exact matches appear first. The agentic capability combines metadata-driven queries with semantic search to assemble a focused set of likely matches, then uses an LLM to rank them based on user intent. This blended approach delivers accurate, context-aware results without depending entirely on a direct keyword match.
 

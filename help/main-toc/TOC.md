@@ -27,6 +27,7 @@ user-guide-title: AEM as a Cloud Service
   + AEMaaCS Feature Release Notes {#release-notes}
     + [Current Release Notes](/help/release-notes/release-notes-cloud/release-notes-current.md)
     + 2026 {#2026}
+      + [Release Notes for 2026.11.0](/help/release-notes/release-notes-cloud/2026/2026-11-0.md)
       + [Release Notes for 2026.10.0](/help/release-notes/release-notes-cloud/2026/2026-10-0.md)
       + [Release Notes for 2026.9.0](/help/release-notes/release-notes-cloud/2026/2026-9-0.md)
       + [Release Notes for 2026.8.0](/help/release-notes/release-notes-cloud/2026/2026-8-0.md)
@@ -279,6 +280,7 @@ user-guide-title: AEM as a Cloud Service
     + [Current Release Notes for Universal Editor](/help/release-notes/universal-editor/current.md)
     + [Preview Release Notes for the Universal Editor](/help/release-notes/universal-editor/preview.md)
     + 2026 {#2026}
+      + [2026.12.03 Release Notes](/help/release-notes/universal-editor/2026/2026-12-03.md)
       + [2026.11.26 Release Notes](/help/release-notes/universal-editor/2026/2026-11-26.md)
       + [2026.11.19 Release Notes](/help/release-notes/universal-editor/2026/2026-11-19.md)
       + [2026.11.12 Release Notes](/help/release-notes/universal-editor/2026/2026-11-12.md)
@@ -376,6 +378,7 @@ user-guide-title: AEM as a Cloud Service
   + [Login Token Inactivity Timeout Support for AEM as a Cloud Service](/help/security/login-token-inactivity-timeout.md)
   + [OAuth2 Support for the mail Service](/help/security/oauth2-support-for-mail-service.md)
   + [Traffic Filter Rules including WAF Rules](/help/security/traffic-filter-rules-including-waf.md)
+  + [Restricted Access to Package Manager and Workflow Configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md)
   + {hide-from-toc} [AEM as a Cloud Service Security Considerations](/help/security/security-considerations.md)
   + [Open ID Connect Support for AEM as a Cloud Service on Publish Tier](/help/security/open-id-connect-support-for-aem-as-a-cloud-service-on-publish-tier.md)
   + [Setting Up IMS Integrations for AEM as a Cloud Service](/help/security/setting-up-ims-integrations-for-aem-as-a-cloud-service.md)
@@ -700,6 +703,7 @@ user-guide-title: AEM as a Cloud Service
     + [Developing with Content Automation by Firefly Services](/help/assets/developing-with-content-automation-by-firefly-services.md)
     + [Folder metadata schema](/help/assets/folder-metadata-schema.md)
     + [Generate Brand Aware metadata](/help/assets/brand-aware-metadata.md)
+    + [Manage prompt groups and access permissions](/help/assets/managing-prompt-groups.md)
     + [Work with image and video profiles](/help/assets/dynamic-media/about-image-video-profiles.md)
     + [Translate assets](/help/assets/translate-assets.md)
     + [Search facets](/help/assets/search-facets.md)
@@ -742,6 +746,7 @@ user-guide-title: AEM as a Cloud Service
     + [Preview - JSON Representation](/help/assets/content-fragments/content-fragments-json-preview.md)
     + [Reuse Content Fragments using MSM (for Assets)](/help/assets/content-fragments/content-fragments-msm.md)
   + Dynamic Media {#dynamicmedia}
+    + [What's New in Dynamic Media](/help/assets/dynamic-media/whats-new-dynamic-media.md)
     + Dynamic Media Journey: The Basics {#dm-journey}
       + [Part I: What is Dynamic Media - Use cases - How an asset flows through the system](/help/assets/dynamic-media/dm-journey-part1.md)
       + [Part II: Anatomy of a Dynamic Media URL - Fundamentals of image presets - About Image sets, Spin sets, and Mixed Media sets](/help/assets/dynamic-media/dm-journey-part2.md)
@@ -881,6 +886,8 @@ user-guide-title: AEM as a Cloud Service
     + [Brand Aware Metadata best practices: a WKND tutorial](/help/assets/brand-aware-metadata-best-practices.md)
     + [Metadata best practices: Plan, build, and govern](/help/assets/metadata-best-practices.md)
     + [Search best practices](/help/assets/search-best-practices.md)
+  + Dynamic Media Integrations {#dynamic-media-integrations}
+    + {hide-from-toc} [Dynamic Media integration with Adobe Journey Optimizer](/help/assets/dynamic-media/integrate-dynamic-media-ajo.md)
   + Integration with Figma {#integration-figma}
     + [Native integration with Figma](/help/assets/integrate-aem-assets-with-figma.md)
   + Integration with Adobe Workfront {#integrations}
@@ -1216,6 +1223,8 @@ user-guide-title: AEM as a Cloud Service
   + [Resolving Forms creation failures](/help/forms/form-creation-failing.md)
   + [502 Error Page in Custom Submit Action](/help/forms/custom-submit-action-troubleshooting.md)
   + [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
+  + {hide-from-toc} [Troubleshoot choice-field rules](/help/forms/troubleshooting/choice-field-rules.md)
+  + {hide-from-toc} [Troubleshoot custom Adaptive Forms components](/help/forms/troubleshooting/custom-component-from-scratch-checklist.md) 
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}

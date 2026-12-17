@@ -81,6 +81,8 @@ Configure the metadata fields that display to users while uploading or importing
 
 1. On the [Configurations](#access-configuration-options-content-hub) user interface, click **[!UICONTROL Import]**.
 
+   You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** to upload assets to the default folder or **[!UICONTROL Allow users to select a folder]** to choose the desired folder.
+
 1. Click **[!UICONTROL Add metadata]**.
 
 1. Specify a label for the property, map it to a property using the **[!UICONTROL Metadata]** field, and select the appropriate input type for the new asset metadata. The input type labels are updated to align with Adobe Experience Manager (AEM). The available input types include **Text**, **Tags**, **Date**, **Number**, **Dropdown**, **Multi Value Text**, **Smart Tags**, and **Smart Color Tags**. For certain metadata fields (**xcm:colorDistribution**, **xcm:machineKeywords**), the input type is automatically assigned and cannot be modified, because these system-managed fields rely on predefined data structures.
@@ -95,7 +97,7 @@ Similarly, click the ![Edit icon](assets/do-not-localize/edit_icon.svg) availabl
 
 ![Configuration UI upload details on [!DNL Content Hub]](assets/filter.png)
 
-**Auto-approval control:** Click the **[!UICONTROL Auto-approval]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
+**Auto-approve uploaded assets:** Click the **[!UICONTROL Auto-approve uploaded assets]** toggle if you need all assets that you add to the Experience Manager Assets repository to be auto-approved, so that they become available in [!DNL Content Hub] immediately without additional review. When auto-approval is disabled, Digital Asset Management (DAM) authors or administrators must manually approve the assets, and only after this approval do the assets become available on [!DNL Content Hub]. The toggle is set to the **Off** state by default.
 
 Click **[!UICONTROL Save]** after making all modifications to apply the changes.
 
