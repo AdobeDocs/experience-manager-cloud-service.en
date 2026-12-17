@@ -580,9 +580,9 @@ If forwarding CDN logs to a destination that restricts inbound connections by so
  | *pop*  | Datacenter of the CDN cache server.  |
  | *rules*  | The names of any matching [traffic filter rules](/help/security/traffic-filter-rules-including-waf.md) and WAF flags, also indicating if the match resulted in a block. Empty if no rules matched.  |
 
- >[!NOTE]
- >
- >CDN logs, for example those downloaded from Cloud Manager, can contain duplicate log records for the same request, with the same *rid* and otherwise identical field values. Treat such identical records as a single request. Records that share a *rid* but differ in other fields, such as *timestamp*, *url*, or *ttfb*, represent separate requests.
+>[!NOTE]
+>
+>CDN logs, for example those downloaded from Cloud Manager, can contain duplicate log records for the same request, with the same *rid* and otherwise identical field values. Treat such identical records as a single request. Records that share a *rid* but differ in other fields, such as *timestamp*, *url*, or *ttfb*, represent separate requests.
 
  The CDN logs can be extended with your own properties using [request/response transformations](/help/implementing/dispatcher/cdn-configuring-traffic.md#logproperty).
 
