@@ -191,7 +191,7 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 
 | **Flag ID**  | **Flag Name** | **Description**  |
 |---|---|---|
-| ATTACK | Attack | An aggregation of the following attack signals: `SQLI`, `TRAVERSAL`, `NOTUTF8`, `NULLBYTE`, `DATACENTER`, and `TORNODE`. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
+| ATTACK | Attack | An aggregation of the following attack signals: `SQLI`, `XSS`, `USERAGENT`, `BACKDOOR`, `CMDEXE`, `CMDEXE-NO-BIN`, `TRAVERSAL`, and `LOG4J-JNDI`. A request is flagged if it matches any of these signals. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | ATTACK-FROM-BAD-IP | Attack from bad IP | Similar to the ATTACK flag, but "logically AND-ed" with the `BAD-IP` flag so a request is flagged if it matched both ATTACK and BAD-IP. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | SQLI  | SQL Injection  | SQL Injection is the attempt to gain access to an application or obtain privileged information by executing arbitrary database queries.  |
 | BACKDOOR  |  Backdoor | A backdoor signal is a request which attempts to determine if a common backdoor file is present on the system.  |
@@ -208,7 +208,7 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 | **Flag ID**  | **Flag Name** | **Description**  |
 |---|---|---|
 | ABNORMALPATH  | Abnormal Path  | Abnormal Path indicates that the original path differs from the normalized path (for example, `/foo/./bar` is normalized to `/foo/bar`)  |
-| BAD-IP | Bad IP | Identifies requests originating from IP addresses known to be malicious, either due to inclusion in datasets such as `SANS` and `TORNODE`, or based on prior detection of malicious behavior by the WAF |
+| BAD-IP | Bad IP | Identifies requests originating from IP addresses known to be malicious, either due to inclusion in the `SANS`, `TORNODE` or `SIGSCI-IP` datasets, or because the IP was flagged after prior malicious behavior was detected on the site. |
 | BHH  | Bad Hop Headers | Bad Hop Headers indicate an HTTP smuggling attempt through either a malformed Transfer-Encoding (TE) or Content-Length (CL) header, or a well-formed TE and CL header  |
 | CODEINJECTION | Code Injection | Code Injection is the attempt to gain control or damage a target system through arbitrary application code commands by user input. |
 | COMPRESSED | Compression Detected    | The POST request body is compressed and cannot be inspected. For example, if a `Content-Encoding: gzip` request header is specified and the POST body is not plain text. |
