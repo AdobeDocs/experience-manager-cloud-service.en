@@ -33,6 +33,11 @@ These are the release notes for the 10 December 2026 release of the Universal Ed
 
 * Select fields can now load their options from a remote data source.
   * They show a loading state while options load and a load error no longer clears the stored value.
+* The new renderers announced behind feature toggles in [the 2026.10.01 release](/help/release-notes/universal-editor/2026/2026-10-01.md) have been activated for all users in this release.
+  * [`reference`](/help/implementing/universal-editor/field-types.md#reference) (FT_SITES-51117)
+  * [`aem-content`](/help/implementing/universal-editor/field-types.md#aem-content) (FT_SITES-51114)
+  * [`aem-content-fragment`](/help/implementing/universal-editor/field-types.md#content-fragment) (FT_SITES-51115)
+  * [`aem-experience-fragment`](/help/implementing/universal-editor/field-types.md#experience-fragment) (FT_SITES-51116)
 
 ## Other Improvements {#other-improvements}
 
