@@ -20,7 +20,7 @@ role_v2:
 
 [Content Hub users with rights to add assets](/help/assets/deploy-content-hub.md#onboard-content-hub-users-add-assets) can add assets to the [!DNL Content Hub] either from local file system or import assets from OneDrive or Dropbox data sources. All assets display at the top-level in [!DNL Content Hub] irrespective of the folder structure available on your local file system or OneDrive and Dropbox data sources. This flattened view removes navigation barriers and, as a result, enhances search capabilities across your entire asset library, because assets remain discoverable regardless of how they were originally organized in the source location.
 
->[!VIDEO](https://video.tv.adobe.com/v/3432980/?learn=on){transcript=true}
+>[!VIDEO](https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true)
 
 The assets marked as **`Approved`** in Assets as a Cloud Service are automatically available in [!DNL Content Hub]. For more information, see [Approve assets for [!DNL Content Hub]](/help/assets/approve-assets-content-hub.md).
 
@@ -99,7 +99,7 @@ To make assets visible when the **[!UICONTROL Auto-approval]** toggle is disable
 ![Content Hub approval process](/help/assets/assets/content-hub-approval.png)
 
 1. Navigate to the **`hydrated-assets`** folder in your Assets as a Cloud Service environment.
-2. [Bulk edit](#bulk-approve-assets-content-hub) the status of the pending assets and set it to **`Approved`**.
+2. [Bulk edit](approve-assets-content-hub.md#bulk-approve-assets-content-hub) the status of the pending assets and set it to **`Approved`**.
 
 As a result, the approved assets display in [!DNL Content Hub]. This approval workflow gives teams control over which uploaded assets become discoverable, ensuring that only reviewed, brand-approved content surfaces to end users.
 
