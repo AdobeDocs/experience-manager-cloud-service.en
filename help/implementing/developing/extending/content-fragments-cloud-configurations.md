@@ -57,7 +57,7 @@ To create a configuration for customizing the new Content Fragment editor:
 
 After creating your configuration you can open the **Properties** to define the settings for:
 
-* **Capabilites**
+* **Capabilities**
   * **[Disable Publishing](#disable-publishing)**
 * **Filters**
   * **[Configure the Rich Text Editor (RTE)](#configure-the-rte)**

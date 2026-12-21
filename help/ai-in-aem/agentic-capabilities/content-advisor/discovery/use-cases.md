@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilites}
+# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilities}
 
 The Content Discovery Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to deliver AEM content on demand through natural, conversational prompts for a streamlined, click-free discovery experience. It intelligently searches across Assets, Content Fragments, and AEM Sites pages to deliver relevant materials such as images, videos, PDF documents, and articles. Using natural language, you can search for content without building complex queries or applying filters in the AEM Assets interface. Based on your prompt, the agentic capability returns curated results along with asset metadata and delivery URLs, ready to be embedded in other applications.
 

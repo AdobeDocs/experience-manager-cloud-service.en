@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Brand Governance Agentic Capabilities {#brand-governance-agentic-capabilites}
+# Brand Governance Agentic Capabilities {#brand-governance-agentic-capabilities}
 
 The Brand Governance Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to safeguard brand integrity and compliance. It enforces security, regulatory, and brand policies to ensure every interaction and activation adheres to established standards.
 
