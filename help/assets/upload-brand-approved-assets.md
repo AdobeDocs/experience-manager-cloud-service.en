@@ -20,7 +20,7 @@ role_v2:
 
 [Content Hub users with rights to add assets](/help/assets/deploy-content-hub.md#onboard-content-hub-users-add-assets) can add assets to the [!DNL Content Hub] either from local file system or import assets from OneDrive or Dropbox data sources. All assets display at the top-level in [!DNL Content Hub] irrespective of the folder structure available on your local file system or OneDrive and Dropbox data sources. This flattened view removes navigation barriers and, as a result, enhances search capabilities across your entire asset library, because assets remain discoverable regardless of how they were originally organized in the source location.
 
->[!VIDEO](https://video.tv.adobe.com/v/3432980/?learn=on){transcript=true}
+>[!VIDEO](https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true)
 
 The assets marked as **`Approved`** in Assets as a Cloud Service are automatically available in [!DNL Content Hub]. For more information, see [Approve assets for [!DNL Content Hub]](/help/assets/approve-assets-content-hub.md).
 
@@ -64,11 +64,23 @@ To upload approved assets to [!DNL Content Hub] from your local file system, com
 
 1. Similarly, define values for the **[!UICONTROL Keywords]**, **[!UICONTROL Channels]**, **[!UICONTROL Timeframe]**, and **[!UICONTROL Region]** fields. Tagging and grouping assets by keywords, channels, and location makes approved company content easier to discover. As a result, everyone who uses these assets can locate them quickly and keep the library organized.
 
-1. Click **[!UICONTROL Upload]** to upload assets to the [!DNL Content Hub]. [!UICONTROL Review details] confirmation box appears. Click [!UICONTROL Continue].
+1. Select the folder where you want to upload the assets. Under **[!UICONTROL Destination]**, click **[!UICONTROL Select folder]**, and then choose the desired folder. If no folder is selected, the assets are uploaded to the **[!UICONTROL hydrated-assets]** folder by default.
 
-1. Assets begin uploading immediately. Click [!UICONTROL New Upload] to restart the upload procedure. Click [!UICONTROL Done] to complete uploading.
+   >[!NOTE]
+   >
+   >You can configure asset uploads from Content Hub. On the **[!UICONTROL Configuration]** user interface, click **[!UICONTROL Import]**. Under **[!UICONTROL Upload destination]**, select **[!UICONTROL Default folder only]** to upload assets to the default folder or **[!UICONTROL Allow users to select a folder]** to choose the desired folder. 
+
+   ![Content Hub configuration](/help/assets/assets/configurations.png)
+
+1. Click **[!UICONTROL Upload]** to upload assets to the [!DNL Content Hub]. [!UICONTROL Review details] confirmation box appears. Click **[!UICONTROL Continue]**.
+
+1. Assets begin uploading immediately. Click **[!UICONTROL New Upload]** to restart the upload procedure. Click **[!UICONTROL Done]** to complete uploading.
 
 Administrators can also configure the mandatory and optional fields that display while uploading assets, such as Campaign name, Keywords, Channels, and so on. For more information, see [Configure the [!DNL Content Hub] user interface](configure-content-hub-ui-options.md#configure-upload-options-content-hub).
+
+>[!NOTE]
+>
+>For asset uploads in Content Hub, ensure that non-administrator users or user groups have **rep:write** permissions on the target folders where asset uploads are intended to be enabled. For more information, see [AEM users, groups and permissions](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/accessing/aem-users-groups-and-permissions).
 
 ## Manage assets uploaded using [!DNL Content Hub] {#manage-assets-uploaded-using-content-hub}
 
@@ -87,7 +99,7 @@ To make assets visible when the **[!UICONTROL Auto-approval]** toggle is disable
 ![Content Hub approval process](/help/assets/assets/content-hub-approval.png)
 
 1. Navigate to the **`hydrated-assets`** folder in your Assets as a Cloud Service environment.
-2. [Bulk edit](#bulk-approve-assets-content-hub) the status of the pending assets and set it to **`Approved`**.
+2. [Bulk edit](approve-assets-content-hub.md#bulk-approve-assets-content-hub) the status of the pending assets and set it to **`Approved`**.
 
 As a result, the approved assets display in [!DNL Content Hub]. This approval workflow gives teams control over which uploaded assets become discoverable, ensuring that only reviewed, brand-approved content surfaces to end users.
 

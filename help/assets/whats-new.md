@@ -26,6 +26,18 @@ Watch a demo, or read the documentation for a deeper dive.
 <table>
 <tr>
 <th style="text-align:left">
+   <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6d709bc6-26b3-4ab1-8787-6b5f445ce56e/play?isletterboxed=true">
+   <img alt="Watch the Upload assets to a specific folder demo" src="./assets/whats-new-ch-upload-folder.jpg" />
+   </a>
+   <p>[GA · December 2026]{class="badge positive"}</p>
+   <p><strong>Upload Assets to a Specific Folder in DAM</strong></p>
+   <ul>
+      <li>Upload assets directly to the right folder, keeping content organized from the start.</li>
+      <li>Reduce the admin overhead of moving assets out of the default folder.</li>
+      <li>Improve collaboration between marketers, external partners, and DAM librarians.</li>
+   </ul>
+</th>
+<th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:01766262-ef00-40e9-8934-e49ef9b9a94b/play?isletterboxed=true">
    <img alt="Watch the Download &amp; Link Sharing Insights demo" src="./assets/whats-new-ch-insights.jpg" />
    </a>
@@ -38,6 +50,19 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Measure adoption with active users, peak activity, and page views by portal surface.</li>
    </ul>
 </th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/upload-brand-approved-assets.md"><strong>Read documentation →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:189cb5b8-f398-48ec-b3d9-acee8d23ea3b/play?isletterboxed=true">
    <img alt="Watch the Enhanced Public Link Sharing &amp; Governance demo" src="./assets/whats-new-ch-link-sharing.jpg" />
@@ -64,9 +89,6 @@ Watch a demo, or read the documentation for a deeper dive.
 </th>
 </tr>
 <tr>
-<td>
-   <p><a href="/help/assets/aem-assets-activation-report.md#manage-and-govern-quick-reference"><strong>Read documentation →</strong></a></p>
-</td>
 <td>
    <p><a href="/help/assets/share-assets-content-hub.md"><strong>Read documentation →</strong></a></p>
 </td>
@@ -102,6 +124,19 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Maintain visual consistency with brand-safe, approved transformations.</li>
    </ul>
 </th>
+</tr>
+<tr>
+<td>
+   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation →</strong></a></p>
+</td>
+<td>
+   <p><a href="/help/assets/generate-on-the-fly-dynamic-media-renditions.md"><strong>Read documentation →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <th style="text-align:left">
    <a href="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a4b76514-82c1-4213-8e9d-b1b89959a48a/play?isletterboxed=true">
    <img alt="Watch the Self-serve Governance (ABAC) using CX Co-Worker demo" src="./assets/whats-new-ch-abac-coworker.jpg" />
@@ -114,17 +149,13 @@ Watch a demo, or read the documentation for a deeper dive.
       <li>Enforce metadata-driven access without relying on folder hierarchies.</li>
    </ul>
 </th>
+<th></th>
 </tr>
 <tr>
 <td>
-   <p><a href="/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub"><strong>Read documentation →</strong></a></p>
-</td>
-<td>
-   <p><a href="/help/assets/generate-on-the-fly-dynamic-media-renditions.md"><strong>Read documentation →</strong></a></p>
-</td>
-<td>
    <p><a href="/help/ai-in-aem/agentic-capabilities/brand-governance/overview.md#permission-and-digital-rights-management"><strong>Read documentation →</strong></a></p>
 </td>
+<td></td>
 </tr>
 </table>
 

@@ -281,7 +281,9 @@ You can add pages, assets, or tags to the translation job of your translation pr
 
 >[!TIP]
 >
->This method adds pages/assets and their children to the project. Select **Asset/Page (without children)** if you only want to add the parents.
+>This method adds pages/assets and their children to the project. To add a page without its child pages in the content hierarchy, select **Asset/Page (without children)**.
+>
+>This option does not necessarily exclude referenced resources. When you create a language copy, referenced assets and Experience Fragments can still be included in the translation job. As a result, the page and asset counts can exceed the number of pages you selected.
 
 ### Adding i18n Dictionaries to a Translation Job {#adding-i-n-dictionaries-to-a-translation-job}
 

@@ -114,7 +114,7 @@ The Content Fragment Model effectively defines the structure of the resulting Co
 
      >[!NOTE]
      >
-     >When a field is defined as **Required**, the **Label** indicated in the middle pane is marked with an asterix (**&#42;**).
+     >When a field is defined as **Required**, the **Label** indicated in the middle pane is marked with an asterisk (**&#42;**).
 
 1. **To Remove a Field**
 

@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Content Optimization Agentic Capabilities {#content-optimization-agentic-capabilites}
+# Content Optimization Agentic Capabilities {#content-optimization-agentic-capabilities}
 
 The Content Optimization Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to transform how users refine and adapt assets by applying natural language instructions to create channel-ready variations. Whether generating new renditions, adjusting visual properties, changing backgrounds, or preparing assets for specific digital channels, the Content Optimization Agentic Capability interprets user intent and performs complex editing tasks automatically. It works seamlessly with [the Content Discovery agentic capability,](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md) taking the assets it finds and producing optimized variations using core [Dynamic Media with OpenAPI capabilities](/help/assets/dynamic-media-open-apis-overview.md) that meet brand, channel, and campaign requirements without manual design effort.
 
@@ -43,7 +43,7 @@ Some of the key benefits of the Content Optimization Agentic Capability include:
 
 Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) in Adobe Coworker to create personalized content variations from a single design. The following video demonstrates how reusable templates simplify content adaptation without creating a separate design for every variation.
 
->[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:97c98c24-838c-4ad8-a362-b593cc48edf7/play?playbacktype=hls&isletterboxed=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3510357/?learn=on&enablevpops)
 
 >[!NOTE]
 >
@@ -53,7 +53,7 @@ Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) 
 
 The Content Optimization Agentic Capability is also available while you author pages in the Universal Editor. Through the Coworker side panel, you can discover the right image, replace an existing image on the page, and generate a new rendition, all without leaving your authoring workflow. The following video walks through this process. For step-by-step instructions, see [Replace and transform an image using Coworker](/help/sites-cloud/authoring/universal-editor/authoring.md#replace-and-transform-an-image-using-coworker).
 
->[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?playbacktype=hls&isletterboxed=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3510369/?learn=on&enablevpops)
 
 >[!IMPORTANT]
 >

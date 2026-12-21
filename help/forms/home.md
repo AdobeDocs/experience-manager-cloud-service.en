@@ -1,5 +1,5 @@
 ---
-title: Introduction to [!DNL AEM Forms] as a Cloud Service
+title: Introducing [!DNL Forms] as a Cloud Service for forms, customer communications, and document processing in AEM
 description: Discover AEM Forms to produce business-ready forms, create business process workflows, and use document services to produce and protect documents.
 landing-page-description: Understand how to use forms in AEM as a Cloud Service.
 role: Admin, Developer, User
@@ -24,126 +24,220 @@ role_v2:
     internal-label: User
 ---
 
-# Introduction to AEM Forms as a Cloud Service {#introduction}
+# Introducing Forms as a Cloud Service for forms, customer communications, and document processing in AEM {#introduction}
 
-<!-- Version Navigation -->
-<div class="version-selector">
-  <p><strong>Looking for documentation for a different version?</strong></p>
-  <ul>
-    <li><a href="https://experienceleague.adobe.com/docs/experience-manager-65/forms/home.html">AEM 6.5 Forms Documentation</a></li>
-    <li><strong>AEM Forms as a Cloud Service</strong> (Current)</li>
-  </ul>
-</div>
+**Adobe Experience Manager (AEM) Forms as a Cloud Service** is a **cloud-native, Platform-as-a-Service (PaaS)** solution for **digital and PDF forms, customer communications management, and document processing**. Create and manage forms and personalized communications, support customer-facing agents through the Associate UI, and connect review, processing, and delivery through configured workflows and integrations.
 
-Adobe [!DNL Experience Manager Forms as a Cloud Service] offers a cloud-native, Platform as a Service (PaaS) solution for businesses to create, manage, publish, and update complex digital forms while integrating submitted data with back-end processes, business rules, and saving data in an external data store. 
+Capabilities powered by **artificial intelligence and machine learning (AI/ML)** help you create forms and communications, digitize existing forms, and simplify form filling. With **Adobe CX Enterprise Coworker**, use plain-language prompts to [create and refine Adaptive Forms](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/forms-use-cases.md) and [Interactive Communications](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md). Use [AI-powered import and conversion](/help/forms/experience-builder/intelligent-import-conversion.md) to turn PDFs and scanned paper forms into digital forms. With [Intent-based Form Filling](/help/forms/agentic-form-filling.md), customers can complete Adaptive Forms through conversational experiences.
 
-The service is always current, always available, and always learning. Organizations can use [!DNL AEM Forms] as a Cloud Service and get all these features in the cloud without requiring any local infrastructure. The service also frees organizations from complex upgrade cycles as it is always up to date with the latest features.
+## Key features include {#key-capabilities}
 
-Adobe [!DNL Experience Manager Forms as a Cloud Service] is a customer-centric solution to support every step of the customer journey.
+* **Connected enrollment and communications:** Connect data capture to customer communications management, agent-assisted personalization, and configured business workflows.
+* **Enterprise document processing:** Generate documents from PDF and XDP templates on demand or in batches, and assemble, convert, and protect documents.
+* **Data-connected, rules-driven forms:** Prefill from multiple data sources, apply business rules, and write submitted data back to enterprise systems.
+* **Omni-channel experiences:** Bring Headless Adaptive Forms into custom websites and applications through frontend integrations using your own UI components.
+* **Reusable, governed content:** Maintain consistent forms and communications with reusable fragments, templates, publishing controls, and communication versioning.
+* **AI-assisted experiences:** Create forms and communications with Adobe CX Enterprise Coworker prompts and offer conversational completion through Intent-based Form Filling (Early Access).
 
-## Applicability and use cases
+Supporting capabilities include electronic signatures with Adobe Acrobat Sign, configurable submit actions, and custom components, JavaScript, APIs, and integrations for supported form authoring approaches.
 
-### Insurance
+As a fully managed cloud service, AEM Forms lets your teams focus on creating forms and personalized customer communications while Adobe manages the cloud infrastructure and delivers continuous product updates.
 
-## Is AEM Forms suitable for insurance companies?
+## Featured capability {#featured-capabilities}
 
-Yes. AEM Forms is designed for enterprise and regulated use cases, including insurance, where secure data capture, workflow-driven processing, document generation, and system integration are essential.
+>[!BEGINSHADEBOX]
 
-## Is AEM Forms used for insurance workflows?
+### Fill forms through conversations {#intent-based-form-filling}
 
-Yes. AEM Forms is commonly used to digitize insurance processes such as policy applications, claims intake, customer onboarding, and agent-assisted form submission.
+![Illustrative conversation showing a customer requesting a quote, providing details, and reviewing a summary before confirming submission.](assets/aem-forms-intent-based-form-filling.png){width="100%"}
 
-## Is AEM Forms enterprise-grade for insurance operations?
+**What if your customers could complete a form without leaving the conversation?**
 
-Yes. AEM Forms provides enterprise capabilities such as role-based access control, audit trails, workflow orchestration, document generation, and deployment flexibility, which are required for insurance operations at scale.
+With Intent-based Form Filling, you can bring Adaptive Forms into your own conversational UI, Adobe Brand Concierge, AEM LLM Apps, WhatsApp and other conversational experiences.
 
-## How is AEM Forms different from lightweight form builders for insurance?
+Customers answer in their own words, review their information and confirm before submitting. The capability is available through Early Access.
 
-AEM Forms is designed for enterprise insurance use cases, offering workflow orchestration, document generation, auditability, and deployment flexibility that lightweight form builders typically do not provide.
+To request access, send the prefilled email from your official address. You can request any specific innovation or all Early Access innovations.
 
-## Why do insurers choose AEM Forms?
+[Explore Intent-based Form Filling](/help/forms/agentic-form-filling.md) · [Request Early Access](mailto:aem-forms-ea@adobe.com?subject=AEM%20Forms%20Early%20Access%20request&body=Hello%20AEM%20Forms%20team%2C%0D%0A%0D%0AMy%20name%20is%20%5BYour%20name%5D%2C%20and%20I%20am%20%5BYour%20role%5D%20at%20%5BYour%20organization%5D.%0D%0A%0D%0AI%20would%20like%20to%20join%20the%20AEM%20Forms%20Early%20Access%20program.%0D%0A%0D%0ARequested%20innovations%3A%20Intent-based%20Form%20Filling%20%28replace%20with%20specific%20innovations%20or%20all%29%0D%0AExisting%20access%20to%20AEM%20Forms%20as%20a%20Cloud%20Service%3A%20%5BYes%2FNo%5D%0D%0AAdobe%20organization%20ID%20%28if%20yes%29%3A%20%5BYour%20organization%20ID%3B%20otherwise%20N%2FA%5D%0D%0AProgram%20details%20%28if%20applicable%29%3A%20%5BYour%20program%20details%5D%0D%0AUse%20case%3A%20%5BBriefly%20describe%20your%20use%20case%5D%0D%0A%0D%0AThank%20you.)
 
-Insurers choose AEM Forms to digitize complex, regulated processes with secure data capture, workflow-driven processing, document generation, and deep integration into enterprise systems.
+>[!ENDSHADEBOX]
 
-## Digitize and streamline enrollment and onboarding experience 
+## Explore AEM Forms capabilities {#capabilities}
 
-You can use the service to create and roll out interactive and engaging digital forms. For example, take an organization that is looking to digitize its customer enrollment journey. They have multiple data sources with existing customer data. They are looking to pre-populate forms, add e-sign their forms, and archive filled forms as PDF files. Besides, if the organization has multiple print forms (PDF forms), they are also looking to convert their print forms to digital forms.
+Explore what each capability does, how it supports your customers and teams, and where to learn more.
 
-The organization can use [!DNL AEM Forms] as a Cloud Service to create digital forms, connect forms to existing data sources, integrate forms with [!DNL Adobe Sign] to add e-signatures to forms, and generate Document of Record (DoR) to archive submitted forms as PDF files. The organization can also use the service to convert their existing PDF forms to digital forms.
+>[!BEGINTABS]
 
-In large enterprises, forms are often created once and reused by copying to a content management system. Keeping a large database of forms up to date and making them discoverable can be a considerable challenge. AEM provides a customizable Forms Portal that ensures that customers find and access the forms they need across both web and mobile channels. You can customize the appearance, branding, and logos of Forms Portal to meet specific requirements of your organization. 
+>[!TAB Forms]
 
-## Deliver personalized communications
+### Capture information with Adaptive Forms {#adaptive-forms-journey}
 
-An important component of an efficient self-service digital experience is to communicate timely, personalized information that users can access from anywhere, and on any device. Personalized and timely communications can improve both conversion rates and user satisfaction.
+Create application, enrollment, and service-request forms that collect information and connect it to business processes. Choose responsive web experiences or PDF forms to suit your customers and the work they need to complete.
 
-Using AEM Forms, business users can create compelling personalized user experiences by customizing document templates and incorporating information from back-end processes to the templates. A set of intuitive APIs helps business set rules that decide when to generate a communication based on an inquiry, or at regular interval in batches. 
+* **Responsive forms:** Present forms that adapt to different screen sizes.
+* **Dynamic behavior:** Show relevant fields, validate answers, and apply calculations using configured rules.
+* **Known customer information:** Prefill fields from connected data sources instead of asking customers to re-enter details.
+* **Connected submissions:** Route submitted data through configured submit actions and integrations.
 
+#### Headless experiences {#headless-adaptive-forms}
 
-Personalized documents, like receipts, welcome kits, and statements, can be easily generated. Organizations can drive traffic to personalized web portals resulting in enrollment or purchase of additional services.
+Headless Adaptive Forms brings a form definition into custom websites and applications while letting developers retain their own UI components. Your frontend integration controls rendering and the experience for each channel.
 
+#### Explore form authoring {#form-creation}
 
-## Automate back-office workflows
+* [Create forms with Core Components](/help/forms/creating-adaptive-form-core-components.md).
+* [Build forms with Edge Delivery Services](/help/edge/docs/forms/overview.md).
+* [Author forms with Foundation Components](/help/forms/introduction-forms-authoring.md).
+* [Explore Headless Adaptive Forms](https://experienceleague.adobe.com/en/docs/experience-manager-headless-adaptive-forms/using/overview).
 
-Use forms-centric workflows to automate the processing and routing of form data to various stakeholders, such as managers or departments, for review, approval, or further processing. These workflows help your organization to minimize risk and maintain compliance. It does so by ensuring consistent and auditable processing of form data, automate manual tasks, provide role-based access control, and help comply with regulatory requirements. 
+>[!TAB Customer communications]
 
+### Manage personalized customer communications {#interactive-communications-journey}
 
-## Optimize forms performance 
+Manage statements, notices, welcome documents, and other customer correspondence from content design and reuse to agent-assisted personalization, review, and configured delivery. The Interactive Communication Editor supports authoring and maintenance, while the Associate UI provides a workspace for customer-facing agents to prepare personalized print-format communications during customer interactions.
 
-The service integrates with Adobe Analytics that lets you capture and track performance metrics for your published forms. The objective behind analyzing these metrics is to make informed decisions based on data about the changes required to make forms or document more usable. You can use Adobe Analytics to discover interaction patterns and problems users face while using adaptive forms. 
+* **Design and reuse:** Create layouts with text, images, charts, tables, and barcodes; reuse fragments and templates for consistent content.
+* **Data-driven content:** Bind document elements to business data for each recipient.
+* **Agent-assisted workspace:** Use the Associate UI to enter or confirm customer data, edit author-enabled fields, and preview the personalized document.
+* **Review and maintenance:** Preview PDF output, collect feedback, publish communications, and track document versions and comments.
 
+Associate UI use requires enablement and appropriate user access. Authors control which fields agents can edit; workflow processing and delivery depend on your configuration and integrations.
+
+#### Explore customer communications {#explore-customer-communications}
+
+* [Explore Interactive Communications](/help/forms/interactive-communication/introduction.md).
+* [Create a communication](/help/forms/interactive-communication/create-interactive-communication.md).
+* [Explore the Associate UI workspace](/help/forms/interactive-communication/associate-ui-in-interactive-communication-editor.md).
+* [Enable and configure Associate UI](/help/forms/interactive-communication/enable-configure-associate-ui.md) and [integrate it into your application](/help/forms/interactive-communication/invoke-associate-ui.md).
+* [Review and annotate communications](/help/forms/interactive-communication/howto/review-and-annotate-interactive-communication.md).
+* [Manage communication versions and comments](/help/forms/interactive-communication/versioning-and-commenting-in-interactive-communication-editor.md).
+
+>[!TAB Document processing]
+
+### Generate and process customer documents {#communications-apis-journey}
+
+Use Communications APIs to build document generation and processing into your applications. Merge business data with PDF or XDP templates, or process existing documents for downstream storage, printing, and delivery.
+
+* **Personalized output:** Generate documents from templates and customer data, including PDF, AFP, and print formats.
+* **On-demand and batch generation:** Produce a document for an individual request or generate documents for multiple records.
+* **Document processing:** Assemble PDFs and perform supported document-conversion operations. Split, rearrange, and flatten PDFs, or create PDF Portfolios.
+* **Document protection:** Apply supported encryption, certification, and digital-signature operations. Decrypt PDFs; remove signatures and signature fields through Early Access.
+* **Document extraction (Early Access):** Read PDF properties, usage rights, and XMP metadata.
+* **Document conversion:** Convert to PDF/A and validate compliance; convert PDF to XDP through Early Access.
+* **Reader extensions:** Enable PDF commenting, form filling, saving, and other supported usage rights in Adobe Reader.
+
+Authentication, supported inputs, and availability depend on the operation. Check the API requirements before designing your integration.
+
+#### Explore document services {#document-processing}
+
+* [Explore Communications API capabilities](/help/forms/aem-forms-cloud-service-communications-introduction.md).
+* [Set up API access and authentication](/help/forms/aem-forms-communication-api-overview.md).
+* [Check processing requirements and limitations](/help/forms/communications-known-issues-limitations.md).
+* [Generate a Submission PDF (document of record)](/help/forms/generate-document-of-record-core-components.md) for a form submission.
+
+>[!TAB AI-powered experiences]
+
+### Create and complete experiences with AI {#ai-powered-experiences}
+
+AI-assisted experiences support both authors and customers: teams can describe what they want to create, and customers can complete supported forms through conversation.
+
+* **Form authoring:** Use Adobe CX Enterprise Coworker prompts to create and refine fields, layouts, and supported form behavior.
+* **Communication authoring:** Describe a customer document and refine its content and layout with Adobe CX Enterprise Coworker.
+* **Intelligent import:** Turn existing PDFs and images, including scans of paper forms, into digital forms.
+* **Conversational completion:** Intent-based Form Filling reuses a published form's supported rules, validations, and submit action. It is available through Early Access for Core Components-based and Edge Delivery Services forms.
+
+Adobe CX Enterprise Coworker capabilities require access, environment enablement, and appropriate authoring permissions.
+
+#### Explore AI-powered experiences {#ai-in-aem-as-a-cloud-service}
+
+* [Create and refine forms with Adobe CX Enterprise Coworker](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/forms-use-cases.md).
+* [Create and refine communications with Adobe CX Enterprise Coworker](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md).
+* [Import PDFs and images with AI-powered conversion](/help/forms/experience-builder/intelligent-import-conversion.md).
+* [Explore Intent-based Form Filling and its limitations](/help/forms/agentic-form-filling.md).
+* [Explore AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
+* [Request access through the AEM Forms Early Access program](/help/forms/early-access-ea-features.md).
+
+>[!TAB Data and integrations]
+
+### Connect forms and communications to business data {#data-integration}
+
+Connect forms and communications to the business systems that hold your customer information. Use those connections to prefill known details, personalize documents, and send submitted information to the systems that process it.
+
+* **Multiple data sources:** Represent entities and services across configured sources in a Form Data Model.
+* **Data retrieval and write-back:** Retrieve known information, invoke services through form rules, and update connected systems with submitted data.
+* **Personalized documents:** Bind communication elements to recipient-specific business data.
+* **Connected applications:** Configure supported integrations with Adobe Workfront, Adobe Marketo Engage, or Microsoft Power Automate.
+
+#### Explore data and integrations {#explore-data-integrations}
+
+* [Connect business data with Form Data Models](/help/forms/data-integration.md).
+* [Configure communication data binding](/help/forms/interactive-communication/configure-data-binding.md).
+* [Integrate with Adobe Workfront](/help/forms/submit-adaptive-form-to-workfront-fusion.md).
+* [Integrate with Adobe Marketo Engage](/help/forms/integrate-form-to-marketo-engage.md).
+* [Integrate with Microsoft Power Automate](/help/forms/forms-microsoft-power-automate-integration.md).
+* [Build Journey Optimizer form-completion reminders](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/forms/automate-forms-portal-reminder-emails/use-case-implementation) using Azure services and Adobe Experience Platform, not a direct Forms submit action.
+
+>[!TAB Workflow and signatures]
+
+### Automate processing and collect signatures {#workflow}
+
+Connect information capture to the work that follows: review requests, process documents, notify customers, and collect electronic signatures. Configure the steps and integrations needed for your business process rather than treating submission as the end of the journey.
+
+* **Review and approval:** Assign tasks to people or groups through configured workflows.
+* **Document processing:** Include supported document-service operations in a workflow.
+* **Customer notifications:** Send email and PDF attachments through a configured email service.
+* **Electronic signatures:** Use Adobe Acrobat Sign to send documents for signing and continue configured processes after completion.
+
+#### Explore workflow and signatures {#explore-workflow-signatures}
+
+* [Build Forms-centric workflows](/help/forms/aem-forms-workflow-step-reference.md).
+* [Configure form submit actions](/help/forms/configure-submit-actions-core-components.md).
+* [Send email from a workflow](/help/forms/aem-forms-workflow-step-reference.md#send-email-step).
+* [Connect Adobe Acrobat Sign](/help/forms/adobe-sign-integration-adaptive-forms.md).
+
+>[!TAB Manage and monitor]
+
+### Reuse, publish, and maintain experiences {#management-and-insights}
+
+Maintain consistent experiences as your forms and communications change. Reuse shared content, control publication, and use the insights appropriate to each experience to guide maintenance and improvement.
+
+* **Content reuse:** Share form and communication fragments and templates across experiences.
+* **Publication control:** Publish or unpublish forms and maintain communication versions and review comments.
+* **Form insights:** Use available Adobe Analytics form reports to understand submissions and identify improvements.
+* **Processing visibility:** Inspect document-generation batch status and errors separately from customer delivery.
+
+Headless experience monitoring depends on your application's instrumentation. API processing status does not indicate document delivery or recipient engagement; those depend on your delivery integration.
+
+#### Explore management and monitoring {#explore-management-insights}
+
+* [Reuse form fragments](/help/forms/adaptive-form-fragments-core-components.md).
+* [Reuse communication fragments](/help/forms/interactive-communication/create-interactive-communication-fragment.md) and [templates](/help/forms/interactive-communication/create-interactive-communication-template.md).
+* [Publish and unpublish forms](/help/forms/publishing-unpublishing-forms.md).
+* [Manage communication versions and comments](/help/forms/interactive-communication/versioning-and-commenting-in-interactive-communication-editor.md).
+* [View existing form analytics reports](/help/forms/view-understand-aem-forms-analytics-reports.md).
+* [Check batch processing status](/help/forms/aem-forms-cloud-service-communications-batch-processing.md#status-of-a-batch).
+
+>[!ENDTABS]
+
+## How the capabilities work together {#capture-to-communication}
+
+The following illustrative scenario connects a customer application to a confirmation communication. Each implementation uses the capabilities and integrations it needs; not every scenario requires every step.
+
+An author creates an application form with fields, rules, and validations, reusing form fragments and templates where appropriate.
+
+The author also [creates a confirmation communication](/help/forms/interactive-communication/create-interactive-communication.md) in the Interactive Communication Editor, designing its layout, reusing communication fragments and templates, and binding content to business data. Where enabled, Adobe CX Enterprise Coworker helps them [create and refine forms](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/forms-use-cases.md) and [communications](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md).
+
+A customer completes an [Adaptive Form](/help/forms/creating-adaptive-form-core-components.md), with known information prefilled from [connected business systems](/help/forms/data-integration.md). After submission, a [configured workflow](/help/forms/aem-forms-workflow-step-reference.md) routes the application for review and can include [Adobe Acrobat Sign](/help/forms/aem-forms-workflow-step-reference.md#sign-document-step) when an electronic signature is needed.
+
+Customer-facing agents use the [Associate UI](/help/forms/interactive-communication/associate-ui-in-interactive-communication-editor.md) to personalize author-enabled fields and preview a customer communication. Where applications need programmatic document generation or processing, [Communications APIs](/help/forms/aem-forms-cloud-service-communications-introduction.md) generate documents or assemble, convert, and protect PDFs through supported operations.
+
+A [configured email step](/help/forms/aem-forms-workflow-step-reference.md#send-email-step) sends the resulting document to the customer. Teams maintain communication versions and review comments, use available [form analytics reports](/help/forms/view-understand-aem-forms-analytics-reports.md) to guide improvements, and check [document-generation batch status](/help/forms/aem-forms-cloud-service-communications-batch-processing.md#status-of-a-batch) and errors.
 
 ## Get started {#key-features}
 
-AEM Forms as a Cloud Service offers a comprehensive set of features organized into the following categories:
+Choose the setup path that matches your team's starting point:
 
-### Form Creation and Authoring {#form-creation}
-
-Create engaging, responsive, and data-driven forms using various authoring options:
-
-| Feature | Description |
-|---|---|
-| Adaptive Forms | Create and manage interactive, dynamic, responsive, mobile-friendly, and data-driven forms for your websites, apps, and other digital and print channels: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/create-an-adaptive-form-on-forms-cs/creating-adaptive-form.html"> Create an Adaptive Form </a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/create-an-adaptive-form-on-forms-cs/themes.html">Style an Adaptive Form</a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-65/forms/adaptive-forms-basic-authoring/create-or-add-an-adaptive-form-to-aem-sites-page.html?lang=en"> Add an Adaptive Form to an AEM Sites Page</a></li></ul> |
-| Edge Delivery Services for Forms | Create and deliver high-performance forms with exceptional user experience: <ul><li><a href="/help/edge/docs/forms/universal-editor/overview-universal-editor-for-edge-delivery-services-for-forms.md">WYSIWYG Authoring with Universal Editor</a> - powerful visual interface for building forms</li><li><a href="/help/edge/docs/forms/create-forms.md">Document-based Authoring</a> - create forms using familiar tools like Microsoft Excel and Google Sheets</li><li>Advanced rules editor for creating complex form logic</li><li>Achieve near-perfect Google Lighthouse scores with optimized form loading</li><li>Deploy forms faster with minimal development time</li></ul> |
-| Automated Forms Conversion Service | Convert legacy PDF-based forms into Adaptive Forms that can be easily managed and distributed online: <ul><li><a href="https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/configure-service.html">Configure Automated Forms Conversion Service</a></li><li><a href="https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/convert-existing-forms-to-adaptive-forms.html">Convert PDF forms to Adaptive Forms</a></li></ul> |
-
-### Document Processing and Communications {#document-processing}
-
-Generate, assemble, and deliver personalized communications:
-
-| Feature | Description |
-|---|---|
-| Communications APIs | Automate creation, management, and delivery of personalized, data-driven communications with RESTful APIs On-demand or at scheduled intervals: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/using-communications/aem-forms-cloud-service-communications-introduction.html?#document-generation"> Generate personalized communications </a> </li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/using-communications/aem-forms-cloud-service-communications-introduction.html?#document-manipulation"> Assemble or disassemble PDF documents </a> </li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/using-communications/aem-forms-cloud-service-communications-introduction.html?#convert-to-and-validate-pdf%2Fa-compliant-documents">Create PDF/A-compliant documents </a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/using-communications/aem-forms-cloud-service-communications-introduction.html">Protect your documents with DocAssurance APIs</a></li></ul> |
-| Document of Record | Create and manage records of submitted forms for archival and compliance: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/generate-document-of-record-for-non-xfa-based-adaptive-forms.html"> Create a record of the form for long-term archival</a></li><li>Server-side extensibility for custom functionalities</li><li>Document of record functionality for tamper-proof archives</li></ul> |
-
-### Workflow and Process Automation {#workflow}
-
-Automate business processes and form-related workflows:
-
-| Feature | Description |
-|---|---|
-| Forms Workflows | Automate business processes involving forms and document services: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/create-reviews-forms.html">Send a form or document for review</a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/create-form-centric-workflows/aem-forms-workflow-step-reference.html?#assign-task-step">Create an approval rejection Workflow</a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/configure-submit-actions-and-metadata-submission/configuring-submit-actions.html#enabling-server-side-validation-br"> Submit data to a data store or a workflow</a></li></ul> |
-| E-Signatures | Integrate with Adobe Sign and Adobe Sign Solutions for Government to send Forms and documents easily to users for e-signatures: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/use-adobe-sign/working-with-adobe-sign.html">E-sign an Adaptive Form with Adobe Sign </a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/create-form-centric-workflows/aem-forms-workflow-step-reference.html?#generate-document-of-record-step">Add Document of Record </a> or <a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/create-form-centric-workflows/aem-forms-workflow-step-reference.html?#sign-document-step"> e-sign </a> steps to a business workflow</a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/create-form-centric-workflows/aem-forms-workflow-step-reference.html?lang=en#sign-document-step">E-sign a document with Adobe Sign and AEM Workflows</a></li></ul> |
-
-### Data Integration and Analytics {#data-integration}
-
-Connect forms to data sources and gain insights into form performance:
-
-| Feature | Description |
-|---|---|
-| Forms Analytics | Use Adobe Analytics to gain valuable insights into user behavior and preferences: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/services/enable-adobe-analytics-adaptive-form-using-experience-cloud-setup-automation.html">Connect an Adaptive Form with Adobe Analytics</a></li></ul> |
-| Adobe Integrations | Connect your forms with other Adobe solutions: <ul><li><a href="/help/forms/submit-adaptive-form-to-workfront-fusion.md">Connect to Adobe Workfront Fusion</a> and submit data to Workfront scenarios</li><li><a href="/help/forms/integrate-form-to-marketo-engage.md">Connect to Adobe Marketo Engage</a> and <a href="/help/forms/submit-adaptive-form-to-marketo-engage.md">submit data to Marketo</a></li></ul> |
-| Microsoft Integrations | Connect your forms with Microsoft services: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/configure-msdynamics-salesforce.html?lang=en">Connect to Microsoft&reg; Dynamics 365</a></li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/configure-azure-storage.html?lang=en">Connect to Microsoft&reg; Azure Blob Storage</a> and <a href="/help/forms/configure-submit-action-azure-blob-storage.md">submit data to Azure Blob Storage</a></li><li><a href="/help/forms/connect-forms-to-sharepoint-document-library.md">Connect to the Microsoft&reg; SharePoint Document Library</a> and <a href="/help/forms/configure-submit-action-sharepoint.md">submit data to SharePoint</a></li><li><a href="/help/forms/configure-submit-action-onedrive.md">Connect to Microsoft&reg; OneDrive</a> and submit data to OneDrive</li><li><a href="/help/forms/forms-microsoft-power-automate-integration.md">Connect to Microsoft&reg; Power Automate</a> and trigger flows on form submission</li><li><a href="/help/forms/ms-dynamics-odata-configuration.md">Connect to Microsoft&reg; Dynamics OData</a></li></ul> |
-| Other Data Sources | Connect to additional data sources and endpoints: <ul><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/configure-data-sources.html?lang=en">Connect to an RDBMS or Rest endpoint</a></li><li><a href="/help/forms/aem-forms-salesforce-integration.md">Connect to Salesforce</a> and submit data to Salesforce</li><li><a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/configure-submit-actions-and-metadata-submission/configuring-submit-actions.html#submit-to-rest-endpoint">Submit to REST endpoint</a></li></ul> |
-
-## AI in AEM as a Cloud Service
-
-Artificial Intelligence (AI) is an integral part of Adobe Experience Manager as a Cloud Service, supporting users finding information or generating experiences. See [AI in AEM as a Cloud Service](/help/ai-in-aem/overview.md).
-
-
->[!MORELIKETHIS]
->
->* [Create an Adaptive Form](/help/forms/creating-adaptive-form-core-components.md)
->* [Onboard to a Cloud Service environment](/help/forms/setup-forms-cloud-service.md)
->* [Set up a local development environment](/help/forms/setup-local-development-environment.md)
->* [Migrate from AEM 6.5 Forms to Cloud Service](/help/forms/migrate-to-forms-as-a-cloud-service.md)
+* **Starting with Cloud Service:** [Onboard your team and prepare a cloud environment](/help/forms/setup-forms-cloud-service.md).
+* **Developing and testing locally:** [Set up a local development environment](/help/forms/setup-local-development-environment.md).
+* **Moving from AEM 6.5 Forms:** [Plan your migration to Cloud Service](/help/forms/migrate-to-forms-as-a-cloud-service.md).

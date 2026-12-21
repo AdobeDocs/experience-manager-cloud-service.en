@@ -76,7 +76,7 @@ The AEM SPA Editor allows front-end developers to create SPAs that can be integr
 
 By being faster, fluid, and more like a native application, a SPA becomes an attractive experience. It is good not only for the visitor of the webpage, but also for marketers and developers due to the nature of how SPAs work.
 
-For a full description of SPAs and why you would use them, see the [additional resources](#additional-resources) section for links to more in-dept documentation.
+For a full description of SPAs and why you would use them, see the [additional resources](#additional-resources) section for links to more in-depth documentation.
 
 ## How AEM Handles SPAs
 
@@ -87,7 +87,7 @@ Developing single page applications on AEM assumes that the front-end developer 
 * **Dynamic Rendering** - All rendering should be dynamic.
 * **Dynamic Routing** - The SPA is responsible for the routing and AEM listens to it and fetches based on it. Any routing should be dynamic as well.
 
-For a full description of how AEM handles SPAs, see the [additional resources](#additional-resources) section for links to more in-dept documentation.
+For a full description of how AEM handles SPAs, see the [additional resources](#additional-resources) section for links to more in-depth documentation.
 
 ## The AEM SPA Editor {#aem-spa-editor}
 
@@ -97,7 +97,7 @@ To enable the editing of SPAs within AEM, a mapping between the JSON output of t
 
 SPA support in AEM introduces a thin JavaScript layer that interacts with the SPA JavaScript code when loaded in the Page Editor with which events can be sent. The location for the edit controls can be activated to allow in-context editing. This feature builds on the Content Services API Endpoint concept because the content from the SPA must be loaded by way of Content Services.
 
-For a full description of the AEM SPA Editor, see the [additional resources](#additional-resources) section for links to more in-dept documentation.
+For a full description of the AEM SPA Editor, see the [additional resources](#additional-resources) section for links to more in-depth documentation.
 
 ## Accommodating Existing SPAs {#existing-spas}
 
@@ -107,7 +107,7 @@ Also, with only small changes, you can enable certain editing ability to the ext
 
 The RemotePage component allows rendering of an external SPA in AEM.
 
-For a full description of how to make an external SPA editable in AEM, see the [additional resources](#additional-resources) section for links to more in-dept documentation.
+For a full description of how to make an external SPA editable in AEM, see the [additional resources](#additional-resources) section for links to more in-depth documentation.
 
 ## What's Next {#what-is-next}
 
