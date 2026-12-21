@@ -49,7 +49,7 @@ The 2026.12.0 feature activation will provide the full feature set for this main
 
 ### Known Issues {#known-issues-29643}
 
-None.
+* The related AEM SDK carries a different release ID (30337) and is available via the Software Distribution portal.
 
 ### Deprecated Features and APIs {#deprecated-29643}
 
