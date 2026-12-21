@@ -50,7 +50,7 @@ Ensure that you fulfill the following requirements before starting the activatio
 1. [Your program includes [!DNL Dynamic Media] solutions](#configure-dynamic-media-solutions).
 1. You have a [!DNL Dynamic Media] Prime or Ultimate license.
 
-#### Enable [!DNL Dynamic Media with OpenAPI] capabilities in your Cloud Service environment {#enable-dynamic-media-with-openapi-capabilites-in-your-CS-environment}
+#### Enable [!DNL Dynamic Media with OpenAPI] capabilities in your Cloud Service environment {#enable-dynamic-media-with-openapi-capabilities-in-your-CS-environment}
 
 1. [Navigate to the Cloud Manager UI](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/onboarding/journey/cloud-manager). 
 

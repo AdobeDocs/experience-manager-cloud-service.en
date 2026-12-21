@@ -51,7 +51,7 @@ Have a look at the March 2024 Release Overview video for a summary of the featur
 
 **AEM Authoring for Edge Delivery Services**
 
-AEM Sites can now be used as a content source for Edge Delivery Services. Authors manage their websites in AEM using the new Universal Editor with in-context wysiwyg authoring. This enables companies to build fast high performance webpages with Edge Delivery Services while leveraging AEM's powerful capabilites for content management.
+AEM Sites can now be used as a content source for Edge Delivery Services. Authors manage their websites in AEM using the new Universal Editor with in-context wysiwyg authoring. This enables companies to build fast high performance webpages with Edge Delivery Services while leveraging AEM's powerful capabilities for content management.
 
   ![AEM Authoring](/help/edge/assets/universal_editor_edge_delivery_services.png)
   
