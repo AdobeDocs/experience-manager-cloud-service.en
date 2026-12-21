@@ -82,7 +82,7 @@ The content fragment model effectively defines the structure of the resulting co
 
    >[!NOTE]
    >
-   >When a field as **Required**, the **Label** indicated in the left pane is marked with an asterix (**&#42;**).
+   >When a field as **Required**, the **Label** indicated in the left pane is marked with an asterisk (**&#42;**).
 
   ![properties](assets/cfm-models-03.png)
 
