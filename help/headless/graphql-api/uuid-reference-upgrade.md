@@ -55,7 +55,7 @@ The following references are not upgraded:
 
   * Invalid references are not upgraded, as if the Content Fragment path, or Asset path, is invalid there is not a corresponding UUID to assign. The original reference remains untouched.
 
-  * Use a [dry run](#execute-a-dry-run) to detact any invalid references.
+  * Use a [dry run](#execute-a-dry-run) to detect any invalid references.
 
   >[!NOTE]
   >
