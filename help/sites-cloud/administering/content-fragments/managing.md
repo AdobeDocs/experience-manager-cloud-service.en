@@ -307,7 +307,7 @@ To open your fragment for editing:
 1. Use the **Content Fragments** console to navigate to the location of your content fragment.
 1. Open the fragment for editing, by selecting the fragment, then **Open in new Editor** from the toolbar.
 
-1. The fragment editor opens. Select your required **Variation** amd make your changes as required (they will be auto-saved):
+1. The fragment editor opens. Select your required **Variation** and make your changes as required (they will be auto-saved):
 
    ![Fragment editor](/help/sites-cloud/administering/content-fragments/assets/cf-managing-editor.png)
 

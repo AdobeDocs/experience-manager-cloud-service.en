@@ -106,7 +106,7 @@ Nested content is of particular interest in conjunction with GraphQL. Data types
 
   * Lets you retrieve structured data.
 
-    * When defined as a **multifeed**, multiple sub-fragments can be referenced (retrieved) by the prime fragment.
+    * When defined as a **multifield**, multiple sub-fragments can be referenced (retrieved) by the prime fragment.
 
 * **[Composite](/help/assets/content-fragments/content-fragments-models.md#composite-data)** 
 
