@@ -346,7 +346,7 @@ These can be overwritten:
 
 * [with Cloud Manager variables](#cache-cloud-manager-variables)
 
-* [with an OSGi configuration](#cache-osgi-configration)
+* [with an OSGi configuration](#cache-osgi-configuration)
 
 ### Managing HTTP Cache Headers in the GraphiQL IDE {#http-cache-headers-graphiql-ide}
 
@@ -387,7 +387,7 @@ The `cache-control` can be set at the creation time (PUT) or later on (for examp
 
 {style="table-layout:auto"}
 
-### Managing Cache with an OSGi configuration {#cache-osgi-configration}
+### Managing Cache with an OSGi configuration {#cache-osgi-configuration}
 
 To manage the cache globally, you can [configure the OSGi settings](/help/implementing/deploying/configuring-osgi.md) for the **Persisted Query Service Configuration**.
 
@@ -422,7 +422,7 @@ You can [configure the OSGi settings](/help/implementing/deploying/configuring-o
 
 >[!NOTE]
 >
->The **Persisted Query Service Configuration** is also used for [managing cache](#cache-osgi-configration).
+>The **Persisted Query Service Configuration** is also used for [managing cache](#cache-osgi-configuration).
 
 The field `Respond with application/graphql-response+json` (`responseContentTypeGraphQLResponseJson`) can be defined as required:
 
