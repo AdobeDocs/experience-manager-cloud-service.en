@@ -1226,6 +1226,7 @@ user-guide-title: AEM as a Cloud Service
   + {hide-from-toc} [Troubleshoot choice-field rules](/help/forms/troubleshooting/choice-field-rules.md)
   + {hide-from-toc} [Troubleshoot custom Adaptive Forms components](/help/forms/troubleshooting/custom-component-from-scratch-checklist.md) 
   + [Troubleshoot Wizard and Tabs navigation](/help/forms/troubleshooting/wizard-and-tabs-navigation.md)
+  + [Troubleshoot nested rules and custom functions](/help/forms/troubleshooting/rule-editor-nested-conditions-custom-functions.md)
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}
