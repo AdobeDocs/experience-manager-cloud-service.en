@@ -33,6 +33,10 @@ The Development Agentic Capability of Adobe Experience Manager (AEM) as a Cloud 
 
 A range of use-cases are covered.
 
+>[!TIP]
+>
+>In addition to the development-focused agentic capabilities in the sections below, please also be aware of the `aem-governance` skill, which lists vulnerabilities in your AEM application code. See the *List vulnerabilities across instances* and *Filter and prioritize vulnerability findings* use cases in [Brand Governance Agentic Capabilities](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases#use-cases).
+
 ### Manage Cloud Manager Pipelines {#aem-cloud-manager-pipeline-management}
 
 The AEM Cloud Manager Pipeline Management skill lets you manage your CI/CD pipelines directly through natural language, without switching between Cloud Manager screens to find the information or controls you need. You can list and create pipelines, kick off or cancel executions, and check status and history — all from a single conversation.

@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Content Optimization Agentic Capabilities {#content-optimization-agentic-capabilites}
+# Content Optimization Agentic Capabilities {#content-optimization-agentic-capabilities}
 
 The Content Optimization Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to transform how users refine and adapt assets by applying natural language instructions to create channel-ready variations. Whether generating new renditions, adjusting visual properties, changing backgrounds, or preparing assets for specific digital channels, the Content Optimization Agentic Capability interprets user intent and performs complex editing tasks automatically. It works seamlessly with [the Content Discovery agentic capability,](/help/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases.md) taking the assets it finds and producing optimized variations using core [Dynamic Media with OpenAPI capabilities](/help/assets/dynamic-media-open-apis-overview.md) that meet brand, channel, and campaign requirements without manual design effort.
 

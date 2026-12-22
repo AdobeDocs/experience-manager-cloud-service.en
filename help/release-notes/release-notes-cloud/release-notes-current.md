@@ -319,6 +319,10 @@ A sample prompt: *I published a page, but it hasn't appeared. Can you check whet
 
 Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
 
+>[!NOTE]
+>
+>Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21 or lower. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
+
 The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. See the timeline [further below](#java25-announcement) and learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}

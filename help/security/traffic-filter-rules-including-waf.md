@@ -191,7 +191,7 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 
 | **Flag ID**  | **Flag Name** | **Description**  |
 |---|---|---|
-| ATTACK | Attack | An aggregation of flags related to malicious traffic (SQLI, CMDEXE, XSS, etc). See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
+| ATTACK | Attack | An aggregation of the following attack signals: `SQLI`, `XSS`, `USERAGENT`, `BACKDOOR`, `CMDEXE`, `CMDEXE-NO-BIN`, `TRAVERSAL`, and `LOG4J-JNDI`. A request is flagged if it matches any of these signals. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | ATTACK-FROM-BAD-IP | Attack from bad IP | Similar to the ATTACK flag, but "logically AND-ed" with the `BAD-IP` flag so a request is flagged if it matched both ATTACK and BAD-IP. See the [Recommended WAF rules section](#recommended-waf-starter-rules) for how this flag may be used effectively. |
 | SQLI  | SQL Injection  | SQL Injection is the attempt to gain access to an application or obtain privileged information by executing arbitrary database queries.  |
 | BACKDOOR  |  Backdoor | A backdoor signal is a request which attempts to determine if a common backdoor file is present on the system.  |
@@ -208,7 +208,7 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 | **Flag ID**  | **Flag Name** | **Description**  |
 |---|---|---|
 | ABNORMALPATH  | Abnormal Path  | Abnormal Path indicates that the original path differs from the normalized path (for example, `/foo/./bar` is normalized to `/foo/bar`)  |
-| BAD-IP | Bad IP | Identifies requests originating from IP addresses known to be malicious, either due to inclusion in datasets such as `SANS` and `TORNODE`, or based on prior detection of malicious behavior by the WAF |
+| BAD-IP | Bad IP | Identifies requests originating from IP addresses known to be malicious, either due to inclusion in the `SANS`, `TORNODE` or `SIGSCI-IP` datasets, or because the IP was flagged after prior malicious behavior was detected on the site. |
 | BHH  | Bad Hop Headers | Bad Hop Headers indicate an HTTP smuggling attempt through either a malformed Transfer-Encoding (TE) or Content-Length (CL) header, or a well-formed TE and CL header  |
 | CODEINJECTION | Code Injection | Code Injection is the attempt to gain control or damage a target system through arbitrary application code commands by user input. |
 | COMPRESSED | Compression Detected    | The POST request body is compressed and cannot be inspected. For example, if a `Content-Encoding: gzip` request header is specified and the POST body is not plain text. |
@@ -238,6 +238,8 @@ The `wafFlags` property, used in the licensable WAF traffic filter rules, refere
 * When two conflicting rules are created, the allowed rules always take precedence over the block rules. For example, if you create a rule to block a specific path and a rule to allow one specific IP address, requests from that IP address on the blocked path are allowed.
 
 * If a rule is matched and blocked, the CDN responds with a `406` return code.
+
+* Access to Package Manager, and to changes to workflow models and launchers, is controlled by `globalSettings`, not by traffic filter rules. An `allow` rule does not restore it. See [Restricted access to Package Manager and workflow configuration at the CDN](/help/security/restricted-access-package-manager-workflow.md).
 
 * The configuration files contain no secrets because they are readable by anyone who has access to the git repository.
 
@@ -580,7 +582,7 @@ Below is a list of the field names used in CDN logs, along with a brief descript
  | *ttfb*  | Abbreviation for *Time To First Byte*. The time interval between the request started up to the point before the response body started being streamed. |
  | *cli_ip*  |  The client IP address. |
  | *cli_country* | Two-letter [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) alpha-2 country code for the client country. |
- | *rid* |  The value of the request header used to uniquely identify the request. |
+ | *rid* |  The value of the `X-Request-ID` request header. If the client or an upstream CDN sends a valid `X-Request-ID` header, that value is kept. Otherwise, a unique ID is generated. Because a client can reuse the same value across requests, *rid* is not guaranteed to be unique per request. |
  | *req_ua* |  The user agent responsible for making a given HTTP request. |
  | *host*  | The authority that the request is intended for.   |
  | *url*  | The full path, including query parameters.  |

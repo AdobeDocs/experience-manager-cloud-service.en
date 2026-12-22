@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Forms Agentic Capabilities {#forms-agentic-capabilites}
+# Forms Agentic Capabilities {#forms-agentic-capabilities}
 
 Create and update [Adaptive Forms](/help/forms/introduction-forms-authoring.md) in Adobe Experience Manager (AEM) Forms by telling [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview) what you need in plain language, then refine the result through conversation. Describe the fields, layout, validation, and business rules you need, then review and customize the result in the form editor.
 

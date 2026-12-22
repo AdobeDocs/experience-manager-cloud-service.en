@@ -51,7 +51,7 @@ Have a look at the March 2024 Release Overview video for a summary of the featur
 
 **AEM Authoring for Edge Delivery Services**
 
-AEM Sites can now be used as a content source for Edge Delivery Services. Authors manage their websites in AEM using the new Universal Editor with in-context wysiwyg authoring. This enables companies to build fast high performance webpages with Edge Delivery Services while leveraging AEM's powerful capabilites for content management.
+AEM Sites can now be used as a content source for Edge Delivery Services. Authors manage their websites in AEM using the new Universal Editor with in-context wysiwyg authoring. This enables companies to build fast high performance webpages with Edge Delivery Services while leveraging AEM's powerful capabilities for content management.
 
   ![AEM Authoring](/help/edge/assets/universal_editor_edge_delivery_services.png)
   
@@ -81,7 +81,7 @@ The new Content Fragment Editor now allows content authors to compare and view d
 
 **Generate Variations**
 
-Leverage GenAI through AEM's new feature, [generate variations](/help/generative-ai/generate-variations.md), accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
+Leverage GenAI through AEM's new feature, generate variations, accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
 
 **Asset browsing in Content Fragment Console**
 
