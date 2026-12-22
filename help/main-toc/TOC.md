@@ -1225,6 +1225,7 @@ user-guide-title: AEM as a Cloud Service
   + [Troubleshoot custom locale dictionaries](/help/forms/troubleshooting/locale-dictionary-setup.md)
   + {hide-from-toc} [Troubleshoot choice-field rules](/help/forms/troubleshooting/choice-field-rules.md)
   + {hide-from-toc} [Troubleshoot custom Adaptive Forms components](/help/forms/troubleshooting/custom-component-from-scratch-checklist.md) 
+  + [Troubleshoot Wizard and Tabs navigation](/help/forms/troubleshooting/wizard-and-tabs-navigation.md)
 + AI in AEM {#ai-in-aem}
   + [Overview](/help/ai-in-aem/overview.md)
   + MCP Support {#mcp-support}
