@@ -59,7 +59,7 @@ The following AEM Sites page events are now available as externally consumable e
 
 **Generate Variations**
 
-Leverage GenAI through AEM's new feature, [generate variations](/help/generative-ai/generate-variations.md), accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
+Leverage GenAI through AEM's new feature, generate variations, accessible now in Cloud Service. Generate variations helps you generate and scale content creation through the use of generative AI. Reach out to your Adobe account team for consideration in the program.
 
 **AEM REST OpenAPI for Content Fragment Delivery**
 

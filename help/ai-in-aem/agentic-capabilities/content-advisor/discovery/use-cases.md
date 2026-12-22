@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilites}
+# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilities}
 
 The Content Discovery Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to deliver AEM content on demand through natural, conversational prompts for a streamlined, click-free discovery experience. It intelligently searches across Assets, Content Fragments, and AEM Sites pages to deliver relevant materials such as images, videos, PDF documents, and articles. Using natural language, you can search for content without building complex queries or applying filters in the AEM Assets interface. Based on your prompt, the agentic capability returns curated results along with asset metadata and delivery URLs, ready to be embedded in other applications.
 
@@ -368,7 +368,6 @@ Sample prompts:
 * Find more results — next page.
 * Get the Dynamic Media delivery URL for asset #2.
 
--->
 
 ### AEM Sites pages {#content-discovery-agent-aem-sites-pages}
 
@@ -394,6 +393,8 @@ Sample prompts:
 
 * List all content fragments created in last 2 weeks.
 
+-->
+
 <!--
 
 
@@ -415,8 +416,6 @@ Note: Form discovery currently supports Edge Delivery Services forms only and ta
 
 
 ## Search Results {#content-discovery-agentic-capability-search-results}
-
-### Assets {#content-discovery-agentic-capability-search-results-assets}
 
 The Content Discovery Agentic Capability returns the top results for each query, sorted by relevance to ensure that the exact matches appear first. The agentic capability combines metadata-driven queries with semantic search to assemble a focused set of likely matches, then uses an LLM to rank them based on user intent. This blended approach delivers accurate, context-aware results without depending entirely on a direct keyword match.
 

@@ -1301,8 +1301,8 @@ The basic operation of queries with GraphQL for AEM adhere to the standard Graph
 
     * See [Sample Query - Names of All Cities Tagged as City Breaks](/help/headless/graphql-api/sample-queries.md#sample-names-all-cities-tagged-city-breaks)
     * See [Sample Query for Content Fragment Variations of a given Model that have a specific tag attached](/help/headless/graphql-api/sample-queries.md#sample-wknd-fragment-variations-given-model-specific-tag)
-    * See [Sample Query with filtering by _tags ID and excluding variatons](/help/headless/graphql-api/sample-queries.md#sample-filtering-tag-not-variations)
-    * See [Sample Query with filtering by _tags ID and including variatons](/help/headless/graphql-api/sample-queries.md#sample-filtering-tag-with-variations)
+    * See [Sample Query with filtering by _tags ID and excluding variations](/help/headless/graphql-api/sample-queries.md#sample-filtering-tag-not-variations)
+    * See [Sample Query with filtering by _tags ID and including variations](/help/headless/graphql-api/sample-queries.md#sample-filtering-tag-with-variations)
 
     >[!NOTE]
     >

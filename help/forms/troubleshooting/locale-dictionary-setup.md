@@ -32,7 +32,7 @@ After adding a locale, recheck related locales for unexpected changes.
 
 >[!NOTE]
 >
->On a local Cloud Service SDK with Forms 2026.10.6.04 and Core Components 3.0.172, requesting `ar-ae` returned `lang=en` before registration and `lang=ar-ae` after registration. The project dictionary returned HTTP 200 and supplied a translated required-field message even though the built-in `ar-ae.json` request returned HTTP 404. This verified dictionary loading and that validation message only, not complete label or date, number, and currency localization, or hosted Cloud Service delivery through Dispatcher and CDN.
+>On a local Cloud Service SDK with Forms 2026.10.6.04 and Core Forms Components 3.0.172, requesting `ar-ae` returned `lang=en` before registration and `lang=ar-ae` after registration. The project dictionary returned HTTP 200 and supplied a translated required-field message even though the built-in `ar-ae.json` request returned HTTP 404. This verified dictionary loading and that validation message only, not complete label or date, number, and currency localization, or hosted Cloud Service delivery through Dispatcher and CDN.
 
 ## Resolution
 
@@ -140,6 +140,6 @@ Example path: `ui.config/src/main/content/jcr_root/apps/myproject/osgiconfig/con
 
 The archive contains client library source, a configuration example, an English dictionary template, an illustrative translated-message snippet, integration instructions, and license notices. It is not a turnkey installer or a complete Arabic form.
 
-The template is copied from the English dictionary in Core Forms Components 1.1.78. Its values are untranslated; compare its complete key set with your installed runtime and translate the values before deployment. Tested on the AEM SDK with Core Components 3.0.172: the dictionary loads and translates the required-field message. This does not verify the archive as a complete hosted deployment or all localized formats.
+The template is copied from the English dictionary in Core Forms Components 1.1.78. Its values are untranslated; compare its complete key set with your installed runtime and translate the values before deployment. Tested on the AEM SDK with Core Forms Components 3.0.172: the dictionary loads and translates the required-field message. This does not verify the archive as a complete hosted deployment or all localized formats.
 
 Follow the archive's `README.md` to integrate the source into your project. Preserve existing configuration and `/etc/languages` values, follow the setup guide for any required language registration, and deploy through your project's pipeline.

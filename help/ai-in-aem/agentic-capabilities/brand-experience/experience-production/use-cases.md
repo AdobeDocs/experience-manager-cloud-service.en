@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Experience Production Agentic Capabilities {#experience-production-agentic-capabilites}
+# Experience Production Agentic Capabilities {#experience-production-agentic-capabilities}
 
 The Experience Production Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview) ![CoWorker Chat icon](forms/assets/spectrum-ai-mark.svg){width="20"} to help you accelerate your content creation and automatically orchestrate changes.
 

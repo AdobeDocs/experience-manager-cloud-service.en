@@ -83,7 +83,7 @@ The `ImsAuthService` class handles the authentication flow for the Content Fragm
 
 ## ContentFragmentSelection Type {#contentfragmentselection-type}
 
-The `ContentFragmentSelection` type represents the structure of Content Cragments returned by the Content Fragment Selector when a user selects fragments.
+The `ContentFragmentSelection` type represents the structure of Content Fragments returned by the Content Fragment Selector when a user selects fragments.
 
 ### Type Definitions {#type-definitions}
 
