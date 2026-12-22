@@ -333,7 +333,7 @@ Your building block is visible in the **Building Blocks** tab. For each block, t
 
 You can drag your building block to the paragraph system of any fragment, as with any component.
 
-When editing an Experience Fragment available Building Blocks are displayed in the left-hanf tab. You can filter according to:
+When editing an Experience Fragment available Building Blocks are displayed in the left-hand tab. You can filter according to:
 
 * **Local** - Building Blocks from the current Experience Fragment
 * **All** - Building Blocks from all fragments
