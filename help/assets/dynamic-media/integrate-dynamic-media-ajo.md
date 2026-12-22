@@ -4,6 +4,7 @@ description: Learn how Dynamic Media in AEM Assets integrates with Adobe Journey
 feature: Dynamic Media, Collaboration
 role: User
 hide: true
+index: false
 badgeSaas: label="AEM Assets" type="Positive" tooltip="Applies to AEM Assets)."
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
@@ -33,18 +34,19 @@ The integration delivers value in three areas:
 
 * **[Governance](#governance)**: Marketers use only approved, on-brand assets from [!DNL AEM Assets], without leaving AJO.
 * **[Personalization](#personalization)**: [!DNL Dynamic Media] templates turn one design into 1:1 personalized content for every recipient.
-* **[Productivity](#productivity)**: [!DNL Adobe Coworker] automates the work of building, reviewing, and activating content variations at scale.
+* **[Productivity](#productivity)**: [!DNL Adobe Coworker] automates the work of building and activating content variations at scale.
 
 ## Keep every campaign on brand with approved assets {#governance}
 
-[Content Advisor](/help/assets/integrate-adobe-non-adobe-applications.md) is the unified asset selector for accessing [!DNL AEM Assets] content from within AJO. When marketers browse for an image or template in the AJO Email Designer, Content Advisor opens directly in AJO, so they work with approved assets without switching to AEM.
+[Content Advisor](/help/assets/integrate-adobe-non-adobe-applications.md) brings [!DNL AEM Assets] content directly into AJO. When marketers browse for an image or template in the AJO Email Designer, Content Advisor opens within AJO, so they discover and use approved, brand-compliant content without switching to AEM.
 
-Content Advisor helps marketers find and use the right content in the following ways:
+In AJO, Content Advisor supports the following [capabilities](/help/assets/integrate-adobe-non-adobe-applications.md#content-advisor-feature-support-adobe-applications):
 
-* **Suggestions from a campaign brief**: Marketers upload a campaign brief, and Content Advisor suggests the [!DNL AEM Assets] content that matches it.
-* **Semantic search**: Marketers describe what they need in natural language, such as "coffee in the mountains," and Content Advisor returns relevant assets from [!DNL AEM Assets].
-* **Asset details**: The details panel shows the metadata of each asset, such as its width, height, and approval status, so marketers can confirm that an asset is ready to use.
-* **[!DNL Dynamic Media] renditions**: Marketers choose a preconfigured rendition, such as a Smart Crop, or apply [!DNL Dynamic Media] image modifiers, such as brightness, rotation, or grayscale. The selected rendition is added to the message without any changes to the original asset in AEM.
+* **[Campaign briefs to discover relevant assets](/help/assets/integrate-adobe-non-adobe-applications.md#campaign-briefs-content-advisor)**: Marketers upload a campaign brief, and Content Advisor analyzes its intent to recommend relevant assets from [!DNL AEM Assets], without manually entering search keywords.
+* **[[!DNL Dynamic Media] renditions](/help/assets/integrate-adobe-non-adobe-applications.md#dynamic-media-renditions-content-advisor)**: Marketers select ready-to-use, channel-optimized renditions, such as image presets and Smart Crops, and apply [!DNL Dynamic Media] modifiers to preview adjustments in real time. The selected rendition is added to the message without editing or duplicating the original asset.
+* **[Discovery of Content Fragments](/help/assets/integrate-adobe-non-adobe-applications.md#content-fragments-discovery-content-advisor)**: Marketers browse Content Fragments and add the most relevant content to their campaign without leaving AJO.
+
+Marketers also use [AI Search](/help/assets/integrate-adobe-non-adobe-applications.md#content-advisor-ai-search) to describe what they need in natural language, such as "coffee in the mountains," and review [asset metadata](/help/assets/integrate-adobe-non-adobe-applications.md#asset-metadata-content-advisor) consistent with the Assets view, so they choose the correct and approved asset for their content.
 
 Governance also extends to [!DNL Dynamic Media] templates. When a marketer adds a published template to an email, all of its published parameters are available in the AJO editor. Marketers can update a value, such as the end date of a countdown timer, and preview the change immediately, without going back to [!DNL Dynamic Media].
 
@@ -52,51 +54,39 @@ Governance also extends to [!DNL Dynamic Media] templates. When a marketer adds 
 
 Use [[!DNL Dynamic Media] templates](https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates), a WYSIWYG template editor, to create real-time customizable templates for your banners and flyers. Add parameters to the image, text, shape, and countdown timer layers of a template, then publish it and use [!DNL Dynamic Media] URLs to reposition and resize each layer and update its content in real time. Templates help you deliver 1:1 personalization, reduce manual effort, keep experiences consistent across channels, and update pricing, discounts, and links without recreating the design.
 
-When you activate a published template natively in AJO, a single design becomes many personalized outputs. The following video demonstrates the end-to-end workflow for a Black Friday travel campaign in four stages.
+The following video shows how one template powers a personalized Black Friday travel campaign, from design in AEM to delivery in AJO.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3510473/?learn=on){transcript=true}
 
-**Create a reusable template in AEM**: The workflow starts in AEM, where the design team imports a layered [!DNL Adobe Photoshop] design. AEM automatically extracts the layers and turns the design into a reusable [!DNL Dynamic Media] template, so the team does not have to rebuild the banner for every request. In the [template editor](/help/assets/dynamic-media/manage-dynamic-media-templates.md), the team adds a countdown timer that matches the design and creates parameters for the elements that change per customer, such as the name, loyalty tier, coupon code, discount, and background image.
+The design team builds the template once. They import a layered [!DNL Adobe Photoshop] design into AEM, which extracts the layers and turns the design into a [!DNL Dynamic Media] template, so the banner never has to be rebuilt for a new request. In the [template editor](/help/assets/dynamic-media/manage-dynamic-media-templates.md), the team adds parameters for every element that changes per customer, such as the name, loyalty tier, offer, and product images. The template can also be auto-translated into other languages, such as French and Spanish, in seconds. Publishing the template makes it available to marketers in AJO.
 
-The same template can be auto-translated into other languages, such as French and Spanish, in seconds, without recreating the design. After a quick preview, the team publishes the template, which makes it available to marketers in AJO.
+In the AJO Email Designer, marketers add an [!UICONTROL HTML] component and select the published template with Content Advisor. The template parameters load automatically, and each one can draw from a different source. [Content Fragments](/help/assets/content-fragments/content-fragments.md) supply campaign copy such as the tagline and call to action, [!DNL Adobe Experience Platform] profile attributes supply values such as the first name and loyalty tier, decision policies supply offers, and external APIs supply business data such as recommended products and prices.
 
-**Personalize the template in AJO**: In the AJO Email Designer, marketers drag an [!UICONTROL HTML] component onto the email and use Content Advisor to select the published [!DNL Dynamic Media] template from the [!DNL AEM Assets] repository. When the template is selected, its parameters load automatically, ready to be connected to the data that drives personalization.
+Before sending, marketers simulate the email for different customer profiles to confirm that each recipient sees the right language, offer, and recommendations, without building separate versions of the email. The same template can also be used beyond email, for example in a mobile push notification.
 
-Each parameter can draw from a different source, so one template combines campaign content, customer data, and offers. [Content Fragments](/help/assets/content-fragments/content-fragments.md) from AEM supply campaign copy such as the tagline and call to action, [!DNL Adobe Experience Platform] profile attributes supply values such as the first name and loyalty tier, and decision policies supply personalized coupon codes and discounts. External APIs can also feed business data, such as recommended destinations, prices, and available seats, into the template.
-
-**Simulate and review the personalized email**: Before sending, marketers simulate the email for different customer profiles to confirm that each recipient receives the right content. This lets teams check language, offers, and recommendations for each audience without building separate versions of the email.
-
-In the video, the same template renders in Spanish and French for different profiles, each with its own destination recommendations, coupon code, and discount.
-
-**Deliver and keep content current at open time**: After the campaign is sent, values such as the customer's name and assigned offer are applied at send time. The countdown timer is rendered each time the message is opened, so it always reflects the time remaining. Refreshing live data such as prices, availability, and recommendations at open time is coming soon. With it, a customer who opens the email days later sees the latest values without the campaign being resent.
-
-The same templates also work beyond email. For example, an animated countdown timer template can be used in a mobile push notification. Teams spend less time on repetitive production, launch campaigns faster, and deliver consistent, personalized experiences across email, web, and mobile.
+The following use cases show what a single template can deliver.
 
 ### Promotional offer {#promotional-offer}
 
-Instead of showing the same offer to everyone, brands tailor promotions to each customer's profile or context. In the template, the coupon code is a text parameter, and string and substring values let each recipient receive a unique code.
+Instead of showing the same offer to everyone, brands tailor promotions to each customer's profile or context. A text parameter with string and substring support gives each recipient a unique coupon code.
 
-In AJO, marketers can run the same campaign across regions with conditional content. Enabling conditional content on a template block creates variants of that block, each shown to the audience that meets its condition. For example, customers whose profile country is the United States receive one coupon code, and customers in Canada receive another, all from a single template.
+To run the same campaign across regions, marketers enable conditional content on a template block in AJO. Each variant of the block is shown to the audience that meets its condition. For example, customers whose profile country is the United States receive one coupon code, and customers in Canada receive another, all from a single template.
 
 ### Product recommendations {#product-recommendations}
 
-Brands showcase the products that are most relevant to each customer, based on preferences and behavior. In the template, the product image, name, and price layers are parameterized, so every recipient can see a different set of products in the same design.
+Brands showcase the products that are most relevant to each customer, based on preferences and behavior. The product image, name, and price layers of the template are parameterized, so every recipient can see a different set of products in the same design.
 
-When recommendations come from a platform outside the Adobe ecosystem, AJO connects to it through integrations. A technical user configures the integration once in AJO, with the API endpoint, headers, and query parameters. Marketers then select the integration in the personalization editor and map fields from its response, such as the product name, price, and image, to the template parameters. Simulating content variations calls the API at preview time, so marketers can review the actual recommendations for each profile before sending.
-
-A default image can be set for each [!DNL Dynamic Media] template, so the email still renders correctly if the API call does not return an image.
+When recommendations come from a platform outside the Adobe ecosystem, AJO connects to it through integrations. A technical user configures the integration once with the API endpoint, headers, and query parameters. Marketers then select the integration in the personalization editor and map fields from its response, such as the product name, price, and image, to the template parameters. Simulating content variations calls the API at preview time, so marketers review the actual recommendations for each profile before sending. A default image set on the template keeps the email intact if the API does not return an image.
 
 ### Cart abandonment {#cart-abandonment}
 
-When a customer leaves the purchase funnel, brands send personalized reminders that feature the exact products left in the cart, to re-engage the customer and recover potentially lost revenue. The same parameterized product layers that power recommendations can display the abandoned items.
+When a customer leaves the purchase funnel, brands send personalized reminders that feature the exact products left in the cart, to re-engage the customer and recover potentially lost revenue. The same parameterized product layers that power recommendations display the abandoned items. To add urgency, the reminder can include a GIF-based countdown timer that shows the remaining seconds of a time-bound offer.
 
-To add urgency, a cart abandonment message can include a GIF-based countdown timer that shows the remaining seconds of a time-bound offer.
+### Countdown timer and open-time personalization {#countdown-timer}
 
-### Countdown timer {#countdown-timer}
+A countdown timer layer creates a sense of scarcity, such as the hours left in a Black Friday sale. The design team styles the timer to match the design and sets its end time in the template editor.
 
-The countdown timer is a template layer that creates a sense of scarcity, such as the hours left in a Black Friday sale. The design team styles the timer to match the design and sets its end time in the template editor, and marketers can change the end time in AJO.
-
-The countdown timer is open-time personalization. [!DNL Dynamic Media] renders the timer when the customer opens the message, so it shows the actual time remaining rather than the time at send. All other personalization in a template, including values from APIs, is currently applied at send time.
+Most parameters are applied when the message is sent. The countdown timer is different: [!DNL Dynamic Media] renders it each time the customer opens the message, so it always shows the actual time remaining. Refreshing live data such as prices, availability, and recommendations at open time is coming soon. With it, a customer who opens the email days later sees the latest values without the campaign being resent.
 
 ## Scale content production from brief to send with [!DNL Adobe Coworker] {#productivity}
 
@@ -104,21 +94,21 @@ The countdown timer is open-time personalization. [!DNL Dynamic Media] renders t
 
 >[!VIDEO](https://video.tv.adobe.com/v/3510357/?learn=on){transcript=true}
 
-**Generate content variations from one template**: The workflow starts with a [!DNL Photoshop] template and a CSV file that defines the content variations, such as languages, discounts, coupon codes, and product images. A single prompt to [!DNL Adobe Coworker] specifies where to create the content in AEM and which review tasks to set up.
+### Generate content variations from one template {#generate-variations}
 
-[!DNL Adobe Coworker] maps the template layers to the CSV inputs, parameterizes them, and generates the variants, such as French and Spanish versions, in parallel along with their preview links. This removes the repetitive work of building each variation by hand, and the team previews and publishes each variant before it is used in a campaign.
+The workflow starts with a [!DNL Photoshop] template and a CSV file that defines the content variations, such as languages, discounts, coupon codes, and product images. From a single prompt that specifies where to create the content in AEM, [!DNL Adobe Coworker] maps the template layers to the CSV inputs, parameterizes them, and generates the variants, such as French and Spanish versions, in parallel along with their preview links. The repetitive work of building each variation by hand disappears.
 
-**Personalize campaigns at scale in AJO**: With approved templates in place, a simple campaign brief in [!DNL Adobe Coworker] starts a personalized AJO campaign, such as a Black Friday email. [!DNL Adobe Coworker] maps the template parameters to the target audience's profile attributes to personalize elements such as the greeting and product imagery, while API-driven data supplies real-time pricing and availability.
+### Personalize campaigns at scale in AJO {#personalize-at-scale}
 
-Before sending, [!DNL Adobe Coworker] previews the same email for different customers, so marketers can confirm that each recipient receives content tailored to them.
+With the templates in place, a simple campaign brief in [!DNL Adobe Coworker] starts a personalized AJO campaign, such as a Black Friday email. [!DNL Adobe Coworker] maps the template parameters to the profile attributes of the target audience to personalize elements such as the greeting and product imagery, while API-driven data supplies pricing and availability. Before sending, it previews the email for different customers, so marketers can confirm that each recipient receives content tailored to them.
 
-**Deliver open-time personalization**: Each customer receives an email with a personalized greeting, relevant product imagery, and an exclusive offer. Open-time personalization of live data from [!DNL Dynamic Media] templates is coming soon. With it, the same email reflects live customer data whenever it is opened.
+### Deliver open-time personalization {#deliver-open-time}
 
-For example, the promotional price shown in an email can change between opens, while the brand experience stays consistent. Each customer sees the most current offer when they open the message.
+Each customer receives an email with a personalized greeting, relevant product imagery, and an exclusive offer. With open-time personalization of live data, which is coming soon, the same email reflects the latest values whenever it is opened. For example, the promotional price can change between opens while the brand experience stays consistent.
 
-**Learn from content-level insights**: [!DNL Adobe Coworker] goes beyond traditional email analytics to surface insights at the individual content level, showing what actually drives customer engagement.
+### Learn from content-level insights {#content-insights}
 
-These insights can feed directly into future personalization rules, helping marketers continuously optimize their campaigns and improve each subsequent experience.
+After delivery, [!DNL Adobe Coworker] goes beyond traditional email analytics to surface insights at the level of individual content, showing what actually drives engagement. These insights feed into future personalization rules, so each campaign improves on the last.
 
 >[!NOTE]
 >
@@ -131,6 +121,7 @@ Keep the following in mind when planning to use [!DNL Dynamic Media] with AJO:
 * The integration is available to customers who use [!DNL Dynamic Media] with [!DNL AEM Assets] as a Cloud Service. [Dynamic Media with OpenAPI capabilities](/help/assets/dynamic-media-open-apis-overview.md) must be enabled.
 * [!DNL Dynamic Media] templates and text overlay personalization in AJO are available exclusively in [!DNL Dynamic Media] Scene7 mode.
 * The dedicated [!UICONTROL Dynamic Media Template] component in [AJO](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/combine/aem-dynamic) is in Limited Availability. If your organization does not have access, you can add templates using the [!UICONTROL Image] or [!UICONTROL HTML] component. Contact your Adobe representative for access.
+* Uploading a campaign brief in Content Advisor requires a signed GenAI Rider, and the [!DNL Dynamic Media] renditions panel requires a valid [!DNL Dynamic Media] license.
 * Creating a [!DNL Dynamic Media] template by importing an [!DNL Adobe Photoshop] file and the GIF-based countdown timer are in beta.
 * The countdown timer is the only open-time personalization available today. Values from integrations and other parameters are applied at send time. Open-time refresh of live data, such as prices and inventory, is coming soon.
 * Customers with subscriptions to the Enhanced Security SKU cannot use any [!DNL Dynamic Media] capabilities, including [!DNL Dynamic Media] templates, on that Cloud Services program.
