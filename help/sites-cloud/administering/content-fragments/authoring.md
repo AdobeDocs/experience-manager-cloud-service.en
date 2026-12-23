@@ -33,6 +33,7 @@ There are two editors available for Content Fragments. The editor described in t
 This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
+* [Undo and redo](#undo-redo-changes) for field changes.
 * [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
@@ -64,6 +65,7 @@ When you first open the Content Fragment Editor, you see four main areas:
   * an option to show all **Parent References** (link icon)
   * an option to show details of the ongoing and completed [workflows](#view-workflows) that have been applied to the fragment
   * the fragment **[Status](/help/sites-cloud/administering/content-fragments/managing.md#statuses-content-fragments)**, and last saved information
+  * **[Undo and Redo](#undo-redo-changes)** buttons next to the save indicator
   * a toggle to switch to the original (/help/sites-cloud/administering/content-fragments/assets-based) editor
 
     >[!WARNING]
@@ -142,6 +144,36 @@ To view, open the **JSON preview** tab:
 <!-- CHECK: cannot be saved, no undo, redo -->
 
 With every update that you make, the Content Fragment is automatically saved. The last time saved is shown in the top toolbar.
+
+## Undo and redo changes {#undo-redo-changes}
+
+Use **Undo** to reverse changes in the Content Fragment Editor. Use **Redo** to reapply changes you have undone. Changes made with these actions are [automatically saved](#saving-autosaving).
+
+Select **Undo** or **Redo** from the top toolbar. The actions are disabled when no change is available for that action. 
+
+![Content Fragment Editor - Undo and Redo](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-undo-redo.png)
+
+You can also use [keyboard shortcuts](/help/sites-cloud/administering/content-fragments/keyboard-shortcuts.md#content-fragment-editor-keyboard-shortcuts).
+
+Be aware that:
+
+* The editor records changes per field, rather than individual keystrokes. 
+
+  * For on-blurable fields such as text, number, JSON fields (fields that you can de-focus), using the keyboard shortcuts will use the default browser behavior, and only once the field loses focus will the change be recorded in the editor changes history.
+  
+  * For the non-on-blurable fields such as references, tags, enumeration, boolean fields, the changes are recorded automatically in the editor changes history.
+
+  * Both the header buttons and keyboard shortcuts with no canvas field focused, will automatically pick the changes from the editor history stack, not the browser history.
+
+  * For example, if there are changes in the history and the user edits a text field, undoing a few times will undo the current changes using the browser default history (that are not already available in the editor history stack). Once this is empty, it will undo the changes from the history stack.
+
+  * The changes are recorded per canvas, not per field, and the order of applying them depends on the order they were done; the history stack is preserved for the current variation (main/non-main variation), and it gets refreshed on navigation.
+
+  * The user can select the header buttons or press the keyboard shortcuts multiple times. All the changes will be applied until this stops, and focus will be navigated to the last field that had the changes applied.
+
+* Undo and redo apply to field changes. They do not reverse actions such as uploading an asset, creating a variation, or publishing a fragment. 
+
+* Navigation that changes the focus, such as switching variations, viewing versions, or opening a referenced fragment, resets the undo and redo history.
 
 ## Variations {#variations}
 
