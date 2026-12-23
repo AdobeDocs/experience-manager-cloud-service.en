@@ -33,6 +33,7 @@ There are two editors available for Content Fragments. The editor described in t
 This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
+* [Undo and redo](#undo-redo-changes) for field changes.
 * [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
@@ -64,6 +65,7 @@ When you first open the Content Fragment Editor, you see four main areas:
   * an option to show all **Parent References** (link icon)
   * an option to show details of the ongoing and completed [workflows](#view-workflows) that have been applied to the fragment
   * the fragment **[Status](/help/sites-cloud/administering/content-fragments/managing.md#statuses-content-fragments)**, and last saved information
+  * **[Undo and Redo](#undo-redo)** buttons next to the save indicator
   * a toggle to switch to the original (/help/sites-cloud/administering/content-fragments/assets-based) editor
 
     >[!WARNING]
@@ -142,6 +144,24 @@ To view, open the **JSON preview** tab:
 <!-- CHECK: cannot be saved, no undo, redo -->
 
 With every update that you make, the Content Fragment is automatically saved. The last time saved is shown in the top toolbar.
+
+## Undo and redo changes {#undo-redo-changes}
+
+Use **Undo** to reverse changes in the Content Fragment Editor. Use **Redo** to reapply changes you have undone. Changes made with these actions are [automatically saved](#saving-autosaving).
+
+Select **Undo** or **Redo** from the top toolbar. The actions are disabled when no change is available for that action. 
+
+You can also use [keyboard shortcuts](/help/sites-cloud/administering/content-fragments/keyboard-shortcuts.md#content-fragment-editor-keyboard-shortcuts).
+
+>[!NOTE]
+>
+>Be aware that:
+>
+>* The editor records changes per field, rather than individual keystrokes. If you undo a change and then make a new field change, the previously undone changes are no longer available to redo.
+>
+>* Undo and redo apply to field changes. They do not reverse actions such as uploading an asset, creating a variation, or publishing a fragment. 
+>
+>* Navigation that changes the focus, such as switching variations, viewing versions, or opening a referenced fragment, resets the undo and redo history.
 
 ## Variations {#variations}
 
