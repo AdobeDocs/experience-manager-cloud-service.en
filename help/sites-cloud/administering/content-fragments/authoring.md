@@ -157,7 +157,7 @@ You can also use [keyboard shortcuts](/help/sites-cloud/administering/content-fr
 
 Be aware that:
 
-* The editor records changes per field, rather than individual keystrokes. If you undo a change and then make a new field change, the previously undone changes are no longer available to redo.
+* The editor records changes per field, rather than individual keystrokes. 
 
   * For on-blurable fields such as text, number, JSON fields (fields that you can de-focus), using the keyboard shortcuts will use the default browser behavior, and only once the field loses focus will the change be recorded in the editor changes history.
   
@@ -165,11 +165,11 @@ Be aware that:
 
   * Both the header buttons and keyboard shortcuts with no canvas field focused, will automatically pick the changes from the editor history stack, not the browser history.
 
-    * For example, if there are changes in the history and the user edits a text field, undoing a few times will undo the current changes using the browser default history (that are not already available in the editor history stack). Once this is empty, it will undo the changes from the history stack.
+  * For example, if there are changes in the history and the user edits a text field, undoing a few times will undo the current changes using the browser default history (that are not already available in the editor history stack). Once this is empty, it will undo the changes from the history stack.
 
   * The changes are recorded per canvas, not per field, and the order of applying them depends on the order they were done; the history stack is preserved for the current variation (main/non-main variation), and it gets refreshed on navigation.
 
-  * The user can click the header buttons or press the keyboard shortcuts multiple times. All the changes until this stops will be applied, and will be navigated to the last field that had the changes applied.
+  * The user can select the header buttons or press the keyboard shortcuts multiple times. All the changes will be applied until this stops, and focus will be navigated to the last field that had the changes applied.
 
 * Undo and redo apply to field changes. They do not reverse actions such as uploading an asset, creating a variation, or publishing a fragment. 
 

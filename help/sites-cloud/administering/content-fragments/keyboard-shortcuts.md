@@ -1,6 +1,6 @@
 ---
 title: Keyboard Shortcuts for Content Fragments
-description: se keyboard shortcuts to manage Content Fragments in the console and undo or redo changes in the Content Fragment Editor.
+description: Use keyboard shortcuts to manage Content Fragments in the console and undo or redo changes in the Content Fragment Editor.
 feature: Content Fragments
 role: User, Developer
 exl-id: 24eefa31-4081-4b4a-af98-c6299b213cea
