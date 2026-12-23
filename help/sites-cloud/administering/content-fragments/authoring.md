@@ -141,8 +141,6 @@ To view, open the **JSON preview** tab:
 
 ## Saving and auto-saving {#saving-autosaving}
 
-<!-- CHECK: cannot be saved, no undo, redo -->
-
 With every update that you make, the Content Fragment is automatically saved. The last time saved is shown in the top toolbar.
 
 ## Undo and redo changes {#undo-redo-changes}
