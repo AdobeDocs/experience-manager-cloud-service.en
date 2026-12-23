@@ -1,6 +1,6 @@
 ---
-title: Keyboard Shortcuts for the Content Fragments Console
-description: Various keyboard shortcuts are available throughout AEM, including a selection for managing Content Fragments.
+title: Keyboard Shortcuts for Content Fragments
+description: Use keyboard shortcuts to manage Content Fragments in the console and undo or redo changes in the Content Fragment Editor.
 feature: Content Fragments
 role: User, Developer
 exl-id: 24eefa31-4081-4b4a-af98-c6299b213cea
@@ -21,21 +21,23 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 ---
-# Keyboard Shortcuts for the Content Fragments Console {#keyboard-shortcuts-content-fragments-console}
+# Keyboard Shortcuts for Content Fragments {#keyboard-shortcuts-content-fragments}
 
-A selection of keyboard shortcuts are available for use in the Content Fragments console.
+Keyboard shortcuts are available for managing Content Fragments in the console and when editing fields in the Content Fragment Editor.
 
-Various keyboard shortcuts are available throughout AEM. Some apply when [editing pages](/help/sites-cloud/authoring/page-editor/keyboard-shortcuts.md), others to the [general use of consoles](/help/sites-cloud/authoring/sites-console/keyboard-shortcuts.md).
+>[!NOTE]
+>
+>Various keyboard shortcuts are available throughout AEM. Some apply when [editing pages](/help/sites-cloud/authoring/page-editor/keyboard-shortcuts.md), others to the [general use of consoles](/help/sites-cloud/authoring/sites-console/keyboard-shortcuts.md).
 
 >[!NOTE]
 >
 >The [modifier keys](#os-specific-modifier-keys) required for AEM keyboard shortcuts vary depending on operating system.
 
-## Content Fragments Console - Keyboard Shortcuts {#content-fragments-console-keyboard-shortcuts}
+## Console keyboard shortcuts {#console-keyboard-shortcuts}
 
 >[!NOTE]
 >
->The shortcuts are case insensitive,
+>The shortcuts are case insensitive.
 
 |Location|Shortcut|Description|
 |---|---|---|
@@ -48,11 +50,16 @@ Various keyboard shortcuts are available throughout AEM. Some apply when [editin
 |Select one, or more, Content Fragments|`u`|Open the unpublish now dialog|
 |Any open dialog|`esc`|Dialog is dismissed|
 
-Various keyboard shortcuts are also available for desktop users. Some apply when [editing pages](/help/sites-cloud/authoring/page-editor/keyboard-shortcuts.md), others to the general [use of consoles](/help/sites-cloud/authoring/sites-console/keyboard-shortcuts.md).
+## Editor keyboard shortcuts {#editor-keyboard-shortcuts}
 
 >[!NOTE]
 >
->Editor keyboard shortcuts are always active regardless if the [console shortcuts have been deactivated](/help/sites-cloud/authoring/sites-console/keyboard-shortcuts.md#deactivating-keyboard-shortcuts).
+>The shortcuts are case insensitive.
+
+|Location|Shortcut|Description|
+|---|---|---|
+| In the editor |`z`| [Undo](/help/sites-cloud/administering/content-fragments/authoring.md#undo-redo-changes) |
+| In the editor |`Shift-z` | [Redo](/help/sites-cloud/administering/content-fragments/authoring.md#undo-redo-changes) |
 
 ## OS-Specific Modifier Keys {#os-specific-modifier-keys}
 

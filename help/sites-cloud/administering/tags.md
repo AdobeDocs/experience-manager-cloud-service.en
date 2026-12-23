@@ -219,7 +219,7 @@ To deactivate tag on your author instance and remove it from your publish instan
 
    ![Selecting tags in the console](assets/select-tags.png)
 
-1. The **Unuublish Tag** dialog asks for a confirmation to publish the selected tags. Select **Publish**.
+1. The **Unpublish Tag** dialog asks for a confirmation to publish the selected tags. Select **Publish**.
 
    ![The Publish Tag confirmation modal](assets/unpublish-tag.png)
 

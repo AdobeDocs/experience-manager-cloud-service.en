@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 ---
 
-# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilites}
+# Content Discovery Agentic Capabilities {#content-discovery-agentic-capabilities}
 
 The Content Discovery Agentic Capability of Adobe Experience Manager (AEM) as a Cloud Service collaborates with [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview) to deliver AEM content on demand through natural, conversational prompts for a streamlined, click-free discovery experience. It intelligently searches across Assets, Content Fragments, and AEM Sites pages to deliver relevant materials such as images, videos, PDF documents, and articles. Using natural language, you can search for content without building complex queries or applying filters in the AEM Assets interface. Based on your prompt, the agentic capability returns curated results along with asset metadata and delivery URLs, ready to be embedded in other applications.
 
@@ -39,11 +39,15 @@ Some of the key benefits of the Content Discovery Agentic Capability include:
 
 * **Consistent Content Utilization**: Ensures reuse of approved assets and fragments, maintaining brand consistency across channels.
 
-   >[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ba8f12d-aa17-4126-b0c7-10dcbcf4f98d/play?playbacktype=hls&isletterboxed=true)
+## Content discovery in action: Find images in the Universal Editor with Adobe Coworker {#find-images-universal-editor-coworker}
 
-   >[!NOTE]
-   >
-   >To participate or learn more on the Coworker capabilities, send an email to `dm-beta-feedback@adobe.com`.
+The Content Discovery Agentic Capability is also available while you author pages in the Universal Editor. From the Coworker side panel, describe the image you need in natural language, and the agentic capability searches your AEM assets and returns relevant matches, so you can locate the right image without leaving the editor or browsing the repository. The following video demonstrates this workflow.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510369/?learn=on&enablevpops)
+
+>[!NOTE]
+>
+>To participate or learn more on the Coworker capabilities, send an email to `dm-beta-feedback@adobe.com`.
 
 >[!IMPORTANT]
 >
@@ -364,7 +368,6 @@ Sample prompts:
 * Find more results — next page.
 * Get the Dynamic Media delivery URL for asset #2.
 
--->
 
 ### AEM Sites pages {#content-discovery-agent-aem-sites-pages}
 
@@ -390,6 +393,8 @@ Sample prompts:
 
 * List all content fragments created in last 2 weeks.
 
+-->
+
 <!--
 
 
@@ -412,8 +417,6 @@ Note: Form discovery currently supports Edge Delivery Services forms only and ta
 
 ## Search Results {#content-discovery-agentic-capability-search-results}
 
-### Assets {#content-discovery-agentic-capability-search-results-assets}
-
 The Content Discovery Agentic Capability returns the top results for each query, sorted by relevance to ensure that the exact matches appear first. The agentic capability combines metadata-driven queries with semantic search to assemble a focused set of likely matches, then uses an LLM to rank them based on user intent. This blended approach delivers accurate, context-aware results without depending entirely on a direct keyword match.
 
 Each result is displayed as an asset card, displaying the asset name and preview. You can view the search results in a card view or a list view. Click **View all** to view the complete list of results, up to a maximum of 10 assets.
@@ -427,18 +430,6 @@ Asset metadata includes asset path, Format, Size, Dimensions, Description, Creat
 >[!NOTE]
 >
 >The [Dynamic Media URL](/help/assets/dynamic-media/dynamic-media.md) field displays in the search results only if the asset is published and you have a valid Dynamic Media license. Similarly, [Dynamic Media with OpenAPI URL](/help/assets/dynamic-media-open-apis-overview.md) field displays only if the asset is approved, you have a valid Dynamic Media license, and Dynamic Media with OpenAPI is enabled for your AEM as a Cloud Service instance.
-
-<!--
-
-### Content Fragments {#discovery-agent-search-results-content-fragments}
-
-The content discovery agent provides full-text search capabilities for Content Fragments, returning the top results that best match the specified prompt. Each result includes Content Fragment name along with key metadata fields such as Content Fragment path, creator, creation date, variations, last modifier, and last modified date fields.
-
-![Search Content Fragments using content discovery agent](/help/ai-in-aem/agents/content-advisor/assets/search-content-fragments-discovery-agent.png)
-
-You can click the Content Fragment path to seamlessly navigate to the Content Fragment location within AEM.
-
--->
 
 ## Content Discovery Agentic Capability for Content Hub assets {#content-discovery-agentic-capability-availability-within-content-hub}
 

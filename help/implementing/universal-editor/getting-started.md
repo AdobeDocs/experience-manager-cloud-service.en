@@ -51,7 +51,7 @@ Connections which are used in the app are stored as `<meta>` tags in the page's 
   * `config` - For [defining optional configuration settings](#configuration-settings)
 * `<referenceName>` - This is a short name which is reused in the document to identify the connection. E.g. `aemconnection`
 * `<protocol>` - This indicates which persistence plugin of the Universal Editor Persistence Service to use. E.g. `aem`
-* `<url>` - Ths is the URL to the system where the changes shall be persisted. E.g. `http://localhost:4502`
+* `<url>` - This is the URL to the system where the changes shall be persisted. E.g. `http://localhost:4502`
 
 The identifier `urn:adobe:aue:system` represents the connection for the Adobe Universal Editor.
 

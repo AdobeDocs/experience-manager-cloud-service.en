@@ -1,6 +1,6 @@
 ---
-title: Universal Editor 2026.11.12 Release Notes
-description: These are the release notes for the 2026.11.12 release of the Universal Editor.
+title: Universal Editor 2026.12.10 Release Notes
+description: These are the release notes for the 2026.12.10 release of the Universal Editor.
 feature: Release Information
 role: Admin
 product_v2:
@@ -17,9 +17,9 @@ role_v2:
     internal-label: Admin
 ---
 
-# Universal Editor 2026.11.12 Release Notes {#release-notes}
+# Universal Editor 2026.12.10 Release Notes {#release-notes}
 
-These are the release notes for the 12 November 2026 release of the Universal Editor.
+These are the release notes for the 10 December 2026 release of the Universal Editor.
 
 >[!TIP]
 >
@@ -31,10 +31,17 @@ These are the release notes for the 12 November 2026 release of the Universal Ed
 
 ## What's New {#what-is-new}
 
-* Rich text editor toolbar tooltips now display the [keyboard shortcuts](/help/implementing/universal-editor/configure-rte.md#keyboard-shortcuts) for their actions.
+* Select fields can now load their options from a remote data source.
+  * They show a loading state while options load and a load error no longer clears the stored value.
+* The new renderers announced behind feature toggles in [the 2026.10.01 release](/help/release-notes/universal-editor/2026/2026-10-01.md) have been activated for all users in this release.
+  * [`reference`](/help/implementing/universal-editor/field-types.md#reference) (FT_SITES-51117)
+  * [`aem-content`](/help/implementing/universal-editor/field-types.md#aem-content) (FT_SITES-51114)
+  * [`aem-content-fragment`](/help/implementing/universal-editor/field-types.md#content-fragment) (FT_SITES-51115)
+  * [`aem-experience-fragment`](/help/implementing/universal-editor/field-types.md#experience-fragment) (FT_SITES-51116)
 
 ## Other Improvements {#other-improvements}
 
-* [The properties panel](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail) now gives its renderers the selected field’s resource, so the asset picker can load Content Advisor data.
-* [When using responsive mode,](/help/sites-cloud/authoring/universal-editor/navigation.md#emulator) typing a custom width now applies the new value on commit instead of re-applying the previous width.
-  * Switching back to the desktop preset now clears the custom width, and the width field is read-only on desktop.
+* Three issues in the properties panel rich text editor are fixed.
+  * Nested spans keep their styles, such as font family and size, instead of being flattened.
+  * Colored links keep their color.
+  * Plain-text paste now turns blank lines into paragraphs and single line breaks into line breaks.

@@ -232,6 +232,22 @@ This deployment initiates two jobs that add (and merge, if necessary)
 the index definitions for author and publish.
 Prior to the switch, the underlying repositories are reindexed using the updated index definitions.
 
+## Current Limitations {#current-limitations}
+
+Index management is only supported for indexes of type `lucene`, with `compatVersion` set to `2`. Internally, other indexes might be configured and used for queries, for example, Elasticsearch indexes. Queries that are written against the `damAssetLucene` index might, on AEM as a Cloud Service, in fact be run against an Elasticsearch version of this index. This difference is invisible to the application user, however certain tools such as the `explain` feature reports a different index. For differences between Lucene and Elasticsearch indexes, see [the Elasticsearch documentation in Apache Jackrabbit Oak](https://jackrabbit.apache.org/oak/docs/query/elastic.html). Customers cannot and do not need to configure Elasticsearch indexes directly.
+
+Only built-in analyzers are supported (that is, those analyzers that are shipped with the product). Custom analyzers are not supported.
+
+Currently, indexing the contents of `/oak:index` is not supported.
+
+For best operational performance, indexes should not be excessively large. The total size of all indexes can be used as a guide. If this size increases by more than 100% after custom indexes have been added, and standard indexes have been adjusted in a development environment, custom index definitions should be adjusted. AEM as a Cloud Service can prevent the deployment of, or remove indexes that would negatively impact system stability and performance.
+
+## Index and Query Optimizations {#index-query-optimizations}
+
+Apache Jackrabbit Oak enables flexible index configurations to efficiently handle search queries. Indexes are especially important for larger repositories. Ensure that all queries are backed by an appropriate index. Queries without a suitable index may read thousands of nodes, which are then logged as a warning.
+
+See [this document](query-and-indexing-best-practices.md) for information on how queries and indexes can be optimized.
+
 ## Legacy Index Configurations
 
 Indexes that cannot be configured using Simplified Index Management
@@ -249,31 +265,31 @@ Some out-of-the-box indexes cover these paths:
   which covers only the required paths.
   See the section Simplified Index Management for details.
 
-## Index Names {#index-names}
+### Index Names {#index-names}
 
 An index definition can fall into one of the following categories:
 
-1. Out-of-the-box (OOTB) index. These are predefined indexes provided by AEM. For instance: `/oak:index/cqPageLucene-2` or `/oak:index/damAssetLucene-8`.
+1. Out-of-the-box (OOTB) index. These are predefined indexes provided by AEM. For instance: `/oak:index/cqPageLucene-2`.
 
-2. Customization of an OOTB index. To customize an OOTB index, append `-custom-` followed by a number. For example, `/oak:index/damAssetLucene-8-custom-1` is the customization of the OOTB index `/oak:index/damAssetLucene-8`. A customization is typically a copy of the OOTB index, plus additional properties that need to be indexed.
+2. Customization of an OOTB index. To customize an OOTB index using legacy index management, append `-custom-` followed by a number. For example, `/oak:index/cqPageLucene-2-custom-1` is the customization of the OOTB index `/oak:index/cqPageLucene-2`. A customization is typically a copy of the OOTB index, plus additional properties that need to be indexed.
 
-3. Fully custom index: you can create an entirely new index from scratch. These indexes also need to end with `-custom-` and a version number. In addition, to avoid naming conflicts, use a prefix in the index name. For instance: `/oak:index/acme.product-1-custom-2`, where `acme.` is the prefix.
-
->[!NOTE]
->
->Introducing new indexes on the `dam:Asset` nodetype (particularly fulltext indexes) is strongly discouraged as these can conflict with OOTB product features, leading to functional and performance issues. Instead, the most appropriate way to index queries on the `dam:Asset` nodetype is to customize the `damAssetLucene-*` index, by adding the additional properties. These changes will automatically be merged into a new product version in subsequent releases. If in doubt, contact Adobe Support for advice.
-
-## Preparing the New Index Definition {#preparing-the-new-index-definition}
+3. Fully custom index: you can create an entirely new index using legacy index management from scratch. These indexes also need to end with `-custom-` and a version number. In addition, to avoid naming conflicts, use a prefix in the index name. For instance: `/oak:index/acme.product-1-custom-2`, where `acme.` is the prefix.
 
 >[!NOTE]
 >
->When customizing an out-of-the-box index, for example, `damAssetLucene-8`, copy the latest out-of-the-box index definition from a *Cloud Service environment* using the CRX DE Package Manager (`/crx/packmgr/`) . Rename it to `damAssetLucene-8-custom-1` (or higher), and add your customizations inside the XML file. If the index in the cloud environment is of type `elasticsearch`, then additional changes are needed: change the `type` property to `lucene`, change the `async` property to `[async,nrt]`, and change the property `similarityTags` to `true`. This ensures that the required configurations are not being removed inadvertently. For example, the `tika` node under `/oak:index/damAssetLucene-8/tika` is required in the customized index deployed to an AEM Cloud Service environment but doesn't exist on the local AEM SDK.
+>Introducing new indexes on the `dam:Asset` nodetype (particularly fulltext indexes) is strongly discouraged as these can conflict with OOTB product features, leading to functional and performance issues. Instead, the most appropriate way to index queries on the `dam:Asset` nodetype is to customize the `damAssetLucene` index using simplified index management. These changes will automatically be merged into a new product version in subsequent releases. If in doubt, contact Adobe Support for advice.
+
+### Preparing the New Index Definition {#preparing-the-new-index-definition}
+
+>[!NOTE]
+>
+>When customizing an out-of-the-box index, for example, `cqPageLucene-2`, copy the latest out-of-the-box index definition from a *Cloud Service environment* using the CRX DE Package Manager (`/crx/packmgr/`) . Rename it to `cqPageLucene-2-custom-1` (or higher), and add your customizations inside the XML file. If the index in the cloud environment is of type `elasticsearch`, then additional changes are needed: change the `type` property to `lucene`, change the `async` property to `[async,nrt]`, and change the property `similarityTags` to `true`. This ensures that the required configurations are not being removed inadvertently. For example, the `tika` node may be required in the customized index deployed to an AEM Cloud Service environment but doesn't exist on the local AEM SDK.
 
 For customizations of an OOTB index, prepare a new package that contains the customized or custom index definition. The index name needs to follow the naming pattern:
 
 `<indexName>-<productVersion>-custom-<customVersion>`
 
-For a fully customized index, prepare a new index definition package that contains the index definition that follows this naming pattern:
+For a fully customized index using legacy index management, prepare a new index definition package that contains the index definition that follows this naming pattern:
 
 `<prefix>.<indexName>-<productVersion>-custom-<customVersion>`
 
@@ -294,43 +310,68 @@ The package from the above sample is built as `com.adobe.granite:new-index-conte
 >
 > * `allowIndexDefinitions=true`
 
-## Deploying Custom Index Definitions {#deploying-custom-index-definitions}
+### Deploying Custom Index Definitions {#deploying-custom-index-definitions}
 
-To illustrate the deployment of a customized version of the out-of-the-box index `damAssetLucene-8`, we will provide a step-by-step guide. In this example, we will rename it to `damAssetLucene-8-custom-1`. Then the process is as follows:
+To illustrate the deployment of a customized version of the out-of-the-box index `cqTagLucene-3`, we will provide a step-by-step guide. In this example, we will rename it to `cqTagLucene-3-custom-1`. Then the process is as follows:
 
 1. Create a new folder with the updated index name in the `ui.apps` directory: 
-    * Example: `ui.apps/src/main/content/jcr_root/_oak_index/damAssetLucene-8-custom-1/`
+    * Example: `ui.apps/src/main/content/jcr_root/_oak_index/cqTagLucene-3-custom-1/`
 
 2. Add a configuration file `.content.xml` with the custom configurations inside the created folder. Below is an example of a customization:
-    Filename: `ui.apps/src/main/content/jcr_root/_oak_index/damAssetLucene-8-custom-1/.content.xml`
+    Filename: `ui.apps/src/main/content/jcr_root/_oak_index/cqTagLucene-3-custom-1/.content.xml`
 
     ```xml
     <?xml version="1.0" encoding="UTF-8"?>
-    <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:oak="http://jackrabbit.apache.org/oak/ns/1.0" xmlns:rep="internal"
+    <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:oak="http://jackrabbit.apache.org/oak/ns/1.0" xmlns:rep="internal" xmlns:cq="http://www.day.com/jcr/cq/1.0"
         jcr:mixinTypes="[rep:AccessControllable]"
         jcr:primaryType="oak:QueryIndexDefinition"
-        async="[async,nrt]"
+        async="[async]"
         compatVersion="{Long}2"
         evaluatePathRestrictions="{Boolean}true"
-        includedPaths="[/content/dam]"
-        maxFieldLength="{Long}100000"
+        excludedPaths="[/var,/etc/replication,/etc/workflow/instances,/jcr:system]"
         type="lucene">
-        <facets
-            jcr:primaryType="nt:unstructured"
-            secure="statistical"
-            topChildren="100"/>
         <indexRules jcr:primaryType="nt:unstructured">
-            <dam:Asset jcr:primaryType="nt:unstructured">
+            <cq:Tag jcr:primaryType="nt:unstructured">
                 <properties jcr:primaryType="nt:unstructured">
-                    <cqTags
+                    <nodeType
                         jcr:primaryType="nt:unstructured"
-                        name="jcr:content/metadata/cq:tags"
+                        name="jcr:primaryType"
+                        propertyIndex="{Boolean}true"
+                        type="String"/>
+                    <jcrTitle
+                        jcr:primaryType="nt:unstructured"
+                        analyzed="{Boolean}true"
+                        name="jcr:title"
                         nodeScopeIndex="{Boolean}true"
                         propertyIndex="{Boolean}true"
-                        useInSpellcheck="{Boolean}true"
-                        useInSuggest="{Boolean}true"/>
+                        type="String"/>
+                    <jcrTitleLocalized
+                        jcr:primaryType="nt:unstructured"
+                        analyzed="{Boolean}true"
+                        isRegexp="{Boolean}true"
+                        name="jcr:title\\..*"
+                        nodeScopeIndex="{Boolean}true"
+                        propertyIndex="{Boolean}true"
+                        type="String"/>
+                    <cqMovedTo
+                        jcr:primaryType="nt:unstructured"
+                        name="cq:movedTo"
+                        propertyIndex="{Boolean}true"
+                        type="String"/>
+                    <jcrDescription
+                        jcr:primaryType="nt:unstructured"
+                        analyzed="{Boolean}true"
+                        name="jcr:description"
+                        nodeScopeIndex="{Boolean}true"
+                        propertyIndex="{Boolean}true"
+                        type="String"/>
+                    <test
+                        jcr:primaryType="nt:unstructured"
+                        name="test"
+                        propertyIndex="{Boolean}true"
+                        type="String"/>
                 </properties>
-            </dam:Asset>
+            </cq:Tag>
         </indexRules>
         <tika jcr:primaryType="nt:folder">
             <config.xml jcr:primaryType="nt:file"/>
@@ -344,11 +385,11 @@ To illustrate the deployment of a customized version of the out-of-the-box index
     <?xml version="1.0" encoding="UTF-8"?>
     <workspaceFilter version="1.0">
         ...
-        <filter root="/oak:index/damAssetLucene-8-custom-1"/> 
+        <filter root="/oak:index/cqTagLucene-3-custom-1"/>
     </workspaceFilter>
     ```
 
-4. Add a configuration file for Apache Tika in: `ui.apps/src/main/content/jcr_root/_oak_index/damAssetLucene-8-custom-1/tika/config.xml`:
+4. Add a configuration file for Apache Tika in: `ui.apps/src/main/content/jcr_root/_oak_index/cqTagLucene-3-custom-1/tika/config.xml`:
 
     ```xml
     <properties>
@@ -366,17 +407,17 @@ To illustrate the deployment of a customized version of the out-of-the-box index
 
 5. Ensure that your configuration conforms to the guidelines provided in the [Project Configuration](#project-configuration) section. Make any necessary adaptations accordingly.
 
-## Index Management using Rolling Deployments {#index-management-using-rolling-deployments}
+### Index Management using Rolling Deployments {#index-management-using-rolling-deployments}
 
-### What is Index Management {#what-is-index-management}
+#### What is Index Management {#what-is-index-management}
 
 Index management is about adding, removing, and changing indexes. Changing the *definition* of an index is fast, but applying the change (often called "building an index", or, for existing indexes, "reindexing") requires time. It is not instantaneous: the repository must be scanned for data to be indexed.
 
-### What are Rolling Deployments {#what-are-rolling-deployments}
+#### What are Rolling Deployments {#what-are-rolling-deployments}
 
 A rolling deployment allows for zero downtime upgrades, and provides fast rollbacks. The old version of the application runs at the same time as the new version of the application.
 
-### Read-Only and Read-Write Areas {#read-only-and-read-write-areas}
+#### Read-Only and Read-Write Areas {#read-only-and-read-write-areas}
 
 Certain areas of the repository (read-only parts of the repository) can be different in the old and in the new version of the application. The read-only areas of the repository are typically `/app` and `/libs`. In the following example, italic is used to mark read-only areas, while bold is used for read-write areas.
 
@@ -392,17 +433,17 @@ Certain areas of the repository (read-only parts of the repository) can be diffe
 
 The read-write areas of the repository are shared between all versions of the application, while for each version of the application, there is a specific set of `/apps` and `/libs`.
 
-### Index Management Without Rolling Deployments {#index-management-without-rolling-deployments}
+#### Index Management Without Rolling Deployments {#index-management-without-rolling-deployments}
 
 During development, or when using on-premise installations, indexes can be added, removed, or changed at runtime. Indexes are used when they are available. If an index is not yet used in the old version of the application, then the index is typically built during a scheduled downtime. The same occurs when removing an index, or changing an existing index. When removing an index, it becomes unavailable when it is removed.
 
-### Index Management With Rolling Deployments {#index-management-with-rolling-deployments}
+#### Index Management With Rolling Deployments {#index-management-with-rolling-deployments}
 
 With rolling deployments, there is no downtime. For some time during an update, both the old version (for example, version 1) of the application, and the new version (version 2), run concurrently against the same repository. If version 1 requires a certain index to be available, then this index must not be removed in version 2. The index should be removed later, for example, in version 3, at which point it is guaranteed that version 1 of the application is no longer running. Also, applications should be written such that version 1 works well, even if version 2 is running, and if indexes of version 2 are available.
 
 After upgrading to the new version is complete, old indexes can be garbage collected by the system. The old indexes typically stay for one week, to speed up rollbacks (if a rollback should be needed).
 
-The following table shows five index definitions: index `cqPageLucene` is used in both versions while index `damAssetLucene-custom-1` is used only in version 2.
+The following table shows five index definitions: index `cqTagLucene-2` is used in both versions while index `cqPageLucene-2-custom-1` is used only in version 2.
 
 >[!NOTE]
 >
@@ -410,47 +451,36 @@ The following table shows five index definitions: index `cqPageLucene` is used i
 
 | Index | Out-of-the-box Index  | Use in Version 1  | Use in Version 2  |
 |---|---|---|---|
-| /oak:index/damAssetLucene-8  | Yes  | Yes  | No  |
-| /oak:index/damAssetLucene-8-custom-1  | Yes (customized)  | No  | Yes  |
+| /oak:index/cqPageLucene-2  | Yes  | Yes  | No  |
+| /oak:index/cqPageLucene-2-custom-1  | Yes (customized)  | No  | Yes  |
 | /oak:index/acme.product-1-custom-1  | No  | Yes  | No  |
 | /oak:index/acme.product-1-custom-2  | No  | No  | Yes  |
-| /oak:index/cqPageLucene-2  | Yes  | Yes  | Yes  |
+| /oak:index/cqTagLucene-2  | Yes  | Yes  | Yes  |
 
 The version number is incremented each time the index is changed. To avoid custom index names colliding with index names of the product itself, custom indexes, and changes to out-of-the-box indexes must end with `-custom-<number>`.
 
-### Changes to Out-of-the-Box Indexes {#changes-to-out-of-the-box-indexes}
+#### Changes to Out-of-the-Box Indexes {#changes-to-out-of-the-box-indexes}
 
-After Adobe changes an out-of-the-box index like `damAssetLucene` or `cqPageLucene`, a new index named `damAssetLucene-2` or `cqPageLucene-2` is created. Or, if the index was already customized, the customized index definition is merged with the changes in the out-of-the-box index, as shown below. Merging of changes happens automatically. That means you do not need to do anything if an out-of-the-box index changes. However, it is possible to customize the index again later. In this case, it is important to use the latest (merged) version as the baseline.
+After Adobe changes an out-of-the-box index like `cqTagLucene-2`, a new index named `cqTagLucene-3` is created. Or, if the index was already customized, the customized index definition is merged with the changes in the out-of-the-box index, as shown below. Merging of changes happens automatically. That means you do not need to do anything if an out-of-the-box index changes. However, it is possible to customize the index again later. In this case, it is important to use the latest (merged) version as the baseline.
 
 | Index  | Out-of-the-box Index  | Use in Version 2  | Use in Version 3  |
 |---|---|---|---|
-| /oak:index/damAssetLucene-1-custom-1  | Yes (customized)  | Yes  | No  |
-| /oak:index/damAssetLucene-2-custom-1  | Yes (automatically merged from damAssetLucene-1-custom-1 and damAssetLucene-2)  | No  | Yes  |
-| /oak:index/cqPageLucene-1  | Yes  | Yes  | No  |
-| /oak:index/cqPageLucene-2  | Yes  | No  | Yes  |
+| /oak:index/cqTagLucene-2-custom-1  | Yes (customized)  | Yes  | No  |
+| /oak:index/cqTagLucene-3-custom-1  | Yes (automatically merged from cqTagLucene-2-custom-1 and cqTagLucene-3)  | No  | Yes  |
+| /oak:index/cqProjectLucene-2  | Yes  | Yes  | No  |
+| /oak:index/cqProjectLucene-3  | Yes  | No  | Yes  |
 
 It is important to note that environments might be on different AEM versions. For example: `dev` environment is on release `X+1` while stage and prod are still on release `X` and are waiting to be upgraded to release `X+1` after required tests on `dev` have been performed. If release `X+1` comes with a newer version of a product index that has been customized and a new customization of that index is required, then the following table will explain what versions need to be set on environments based on the AEM release:
 
 | Environment (AEM Release Version) | Product index version | Existing custom index version | New custom index version   |
 |-----------------------------------|-----------------------|-------------------------------|----------------------------|
-| Dev (X+1)                         | damAssetLucene-11     | damAssetLucene-11-custom-1    | damAssetLucene-11-custom-2 |
-| Stage (X)                         | damAssetLucene-10     | damAssetLucene-10-custom-1    | damAssetLucene-10-custom-2 |
-| Prod (X)                          | damAssetLucene-10     | damAssetLucene-10-custom-1    | damAssetLucene-10-custom-2 |
+| Dev (X+1)                         | cqTagLucene-4     | cqTagLucene-4-custom-1    | cqTagLucene-4-custom-2 |
+| Stage (X)                         | cqTagLucene-3     | cqTagLucene-3-custom-1    | cqTagLucene-3-custom-2 |
+| Prod (X)                          | cqTagLucene-3     | cqTagLucene-3-custom-1    | cqTagLucene-3-custom-2 |
 
+#### Adding an Index {#adding-an-index}
 
-### Current Limitations {#current-limitations}
-
-Index management is only supported for indexes of type `lucene`, with `compatVersion` set to `2`. Internally, other indexes might be configured and used for queries, for example, Elasticsearch indexes. Queries that are written against the `damAssetLucene` index might, on AEM as a Cloud Service, in fact be run against an Elasticsearch version of this index. This difference is invisible to the application user, however certain tools such as the `explain` feature reports a different index. For differences between Lucene and Elasticsearch indexes, see [the Elasticsearch documentation in Apache Jackrabbit Oak](https://jackrabbit.apache.org/oak/docs/query/elastic.html). Customers cannot and do not need to configure Elasticsearch indexes directly.
-
-Only built-in analyzers are supported (that is, those analyzers that are shipped with the product). Custom analyzers are not supported.
-
-Currently, indexing the contents of `/oak:index` is not supported. 
-
-For best operational performance, indexes should not be excessively large. The total size of all indexes can be used as a guide. If this size increases by more than 100% after custom indexes have been added, and standard indexes have been adjusted in a development environment, custom index definitions should be adjusted. AEM as a Cloud Service can prevent the deployment of, or remove indexes that would negatively impact system stability and performance.
-
-### Adding an Index {#adding-an-index}
-
-To add a fully custom index named `/oak:index/acme.product-1-custom-1`, to be used in a new version of the application and later, the index must be configured as follows:
+To add a fully custom index named `/oak:index/acme.product-1-custom-1` using legacy index management, to be used in a new version of the application and later, the index must be configured as follows:
 
 `acme.product-1-custom-1`
 
@@ -458,7 +488,7 @@ This configuration works by prepending a custom identifier to the index name, fo
 
 As above, this configuration ensures that the index is only used by the new version of the application.
 
-### Changing an Index {#changing-an-index}
+#### Changing an Index {#changing-an-index}
 
 When an existing index is changed, a new index must be added with the changed index definition. For example, consider the existing index `/oak:index/acme.product-1-custom-1` is changed. The old index is stored under `/oak:index/acme.product-1-custom-1`, and the new index is stored under `/oak:index/acme.product-1-custom-2`.
 
@@ -474,13 +504,16 @@ The new version of the application uses the following (changed) configuration:
 >
 >Index definitions on AEM as a Cloud Service may not fully match the index definitions on a local development instance. The development instance does not have a Tika configuration, while instances of AEM as a Cloud Service do have one. If you customize an index with a Tika configuration, retain the Tika configuration.
 
-### Undoing a Change {#undoing-a-change}
+#### Undoing a Change {#undoing-a-change}
 
-Sometimes, it is necessary to undo a modification in an index definition, for example due to an error or because the modification is no longer needed. For instance, if the index definition `damAssetLucene-8-custom-3` contains a mistake, you may want to revert to the previous definition, `damAssetLucene-8-custom-2`. To accomplish this, create a new index named `damAssetLucene-8-custom-4` that is a copy of the prior index, `damAssetLucene-8-custom-2`.
+Sometimes, it is necessary to undo a modification in an index definition, for example due to an error or because the modification is no longer needed. For instance, if the index definition `cqPageLucene-2-custom-3` contains a mistake, you may want to revert to the previous definition, `cqPageLucene-2-custom-2`. To accomplish this, create a new index named `cqPageLucene-2-custom-4` that is a copy of the prior index, `cqPageLucene-2-custom-2`.
 
-### Removing an Index {#removing-an-index}
+#### Removing an Index {#removing-an-index}
 
-The following only applies to customizations of out-of-the-box (OOTB) indexes and to fully custom indexes. Note that the original OOTB indexes cannot be removed, as they are used by AEM.
+The following procedure applies only to indexes managed using legacy index management.
+For indexes managed via simplified index management, remove their entries from `diff.json` and redeploy; no dummy index or copying is required.
+
+Note that the original OOTB indexes cannot be removed, as they are used by AEM.
 
 To ensure system integrity and stability, index definitions should be treated as immutable once deployed. If you need to remove a custom index or customization, create a new version of that index with a definition that effectively simulates the removal
 (see the examples below).
@@ -495,13 +528,19 @@ and will either disable or remove the old version of the index from the environm
 
 Below we describe the two possible cases: removing customizations of an OOTB index, and removing a fully custom index.
 
-#### Removing Customizations of an Out-Of-The-Box Index
+##### Removing Customizations of an Out-Of-The-Box Index
 
-Follow the steps described in [Undoing a Change](#undoing-a-change-undoing-a-change) using the definitions of the OOTB index as the new version. For example, if you have already deployed `damAssetLucene-8-custom-3`, but no longer need the customizations and want to switch back to the default `damAssetLucene-8` index, then you need to add an index `damAssetLucene-8-custom-4` that contains the index definition of `damAssetLucene-8`.
+The following applies only for index managed with legacy index management;
+to remove a customization managed by simplified index management, remove its entry from `diff.json` and redeploy; no dummy index is required.
 
-#### Removing a Fully Custom Index
+Follow the steps described in [Undoing a Change](#undoing-a-change) using the definitions of the OOTB index as the new version. For example, if you have already deployed `cqPageLucene-2-custom-3`, but no longer need the customizations and want to switch back to the default `cqPageLucene-2` index, then you need to add an index `cqPageLucene-2-custom-4` that contains the index definition of `cqPageLucene-2`.
 
-Follow the steps described in [Undoing a Change](#undoing-a-change-undoing-a-change) using a dummy index as the new version. A dummy index is never used for queries and does not contain any data, so the effect is the same as if the index did not exist. For this example, you can name it `/oak:index/acme.product-1-custom-3`. This name replaces the index `/oak:index/acme.product-1-custom-2`. An example of such a dummy index is:
+##### Removing a Fully Custom Index
+
+The following applies only for index managed with legacy index management;
+to remove an index managed by simplified index management, remove its entry from `diff.json` and redeploy; no dummy index is required.
+
+Follow the steps described in [Undoing a Change](#undoing-a-change) using a dummy index as the new version. A dummy index is never used for queries and does not contain any data, so the effect is the same as if the index did not exist. For this example, you can name it `/oak:index/acme.product-1-custom-3`. This name replaces the index `/oak:index/acme.product-1-custom-2`. An example of such a dummy index is:
 
 ```xml
 <acme.product-1-custom-3
@@ -524,8 +563,3 @@ Follow the steps described in [Undoing a Change](#undoing-a-change-undoing-a-cha
 </acme.product-1-custom-3>
 ```
 
-## Index and Query Optimizations {#index-query-optimizations}
-
-Apache Jackrabbit Oak enables flexible index configurations to efficiently handle search queries. Indexes are especially important for larger repositories. Ensure that all queries are backed by an appropriate index. Queries without a suitable index may read thousands of nodes, which are then logged as a warning.
-
-See [this document](query-and-indexing-best-practices.md) for information on how queries and indexes can be optimized.

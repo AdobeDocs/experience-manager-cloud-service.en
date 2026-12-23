@@ -649,7 +649,7 @@ To detach a Live Copy:
 
    ![Detach button](../assets/detach-button.png)
 
-1. A confirmation dialo box is shown, select **Detach** to complete the action.
+1. A confirmation dialog box is shown, select **Detach** to complete the action.
 
 ### Detach a Live Copy Page from the Live Copy Overview {#detach-a-live-copy-page-from-the-live-copy-overview}
 
