@@ -320,6 +320,17 @@ Various data types now include the possibility to define validation requirements
 
 A UI schema defines how a model's fields are presented in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md#content-fragment-editor). It provides layout and conditional behavior separately from the model's field data types.
 
+>[!NOTE]
+>
+>There is no supported UI to easily configure the UISchema, so your development team will need to update it via API:
+>
+>* get the UISchema: 
+>  https://developer.adobe.com/experience-cloud/experience-manager-apis/api/stable/sites/#operation/models/retrieveUISchema
+>
+>* update the UISchema:
+>  https://developer.adobe.com/experience-cloud/experience-manager-apis/api/stable/sites/#operation/models/createOrUpdateUISchema
+
+
 Depending on the UI schema configured for the model, the editor can:
 
 * Organize fields into tabs and groups with descriptive headings.
