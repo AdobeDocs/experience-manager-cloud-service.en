@@ -78,6 +78,14 @@ Before you start creating or an Adaptive Form add Adaptive Forms Client Librarie
 
 ### Add Adaptive Forms Client Libraries to your AEM Sites page or Experience 
 
+Configure the client libraries on the template of the containing AEM Sites page or Experience Fragment, not on the Adaptive Form template. For a form created directly in a Sites page, setting the custom-function category on the Adaptive Form Container does not by itself load that library on the Sites page. Include the same category through the Sites page component or its template page policy, as described below.
+
+The custom-function client library category is required in both places: in **[!UICONTROL Adaptive Form Container]** > **[!UICONTROL Client Library Category]** so the Rule Editor can list the functions while authoring, and in the Sites template's page policy (or the Sites page component) so the functions load when the form runs.
+
+>[!IMPORTANT]
+>
+>For non-XFA forms, use `core.forms.components.runtime.all` or a custom runtime client library containing the required components. Do not also include `core.forms.components.runtime.all.xfa`, because the two bundles contain overlapping runtime code. For XFA-based forms, use the [XFA Page component](https://github.com/adobe/aem-core-forms-components#xfa-based-form), which includes the required libraries. Ensure the Forms runtime is loaded only once.
+
 **Case 1: Using Separate Sites Page Components**
 
 To enable complete functionality of the Adaptive Forms Container component, add the Customheaderlibs and Customfooterlibs client libraries to your AEM Sites page using the deployment pipeline. To add the libraries:
@@ -133,15 +141,13 @@ To enable complete functionality of the Adaptive Forms Container component, add 
 
 **Case 2: Using the Same Sites Page Component**
 
-Include the runtime client libraries or custom function libraries in the page policy of the template used for creating pages with forms. 
+Include the runtime and custom-function client libraries in the page policy of the template used by the containing Sites page or Experience Fragment.
 
 1. Open the AEM Sites page or Experience Fragment for editing. To open the page for editing, select the page, and click **[!UICONTROL Edit]**.
 2. Open the template of your Sites or Experience Fragment page. To open the template, go to the **[!UICONTROL Page Information]** ![Page Information](/help/forms/assets/Smock_Properties_18_N.svg) > **[!UICONTROL Edit Template]**. It opens the corresponding template in template editor.
 3. Go to the **[!UICONTROL Page Information]** ![Page Information](/help/forms/assets/Smock_Properties_18_N.svg) section of the template and select the **[!UICONTROL Page Policy]** option. This opens the properties of the AEM Sites template, where you can define custom functions or runtime client libraries.
-4. Click the **[!UICONTROL Add]** button in the **[!UICONTROL Properties]** tab to add new custom function libraries or the runtime libraries. 
+4. In the **[!UICONTROL Properties]** tab, under **[!UICONTROL Client Libraries]**, click **[!UICONTROL Add]** and enter each required client library category as a separate entry. For example, add `core.forms.components.runtime.all` for a non-XFA form and `customfunctionscategory` for its custom functions. If the page component already includes the runtime, add only the custom-function category. Keep any unrelated categories already configured.
 5. Click **[Done]**.
-
->[!VIDEO](https://video.tv.adobe.com/v/3476178?quality=12&learn=on)
 
 ### Enable Adaptive Forms Container for your AEM Sites page or Experience Fragment 
 

@@ -197,6 +197,8 @@ Once you have deployed your client library to your Forms CS environment, use its
 
 1. Click **[!UICONTROL Done]**.
 
+For a form created directly in an AEM Sites page, also include this custom-function client library category in the containing Sites template's page policy. Configuring the form container alone does not load the library on the Sites page. See [Add Adaptive Forms Client Libraries to your AEM Sites page](/help/forms/create-or-add-an-adaptive-form-to-aem-sites-page.md#add-adaptive-forms-client-libraries-to-your-aem-sites-page-or-experience).
+
 You can use the custom function in the [rule editor of an Adaptive Form](/help/forms/rule-editor-core-components.md) using the [JavaScript annotations](##js-annotations).
 
 ## Using a custom function in an Adaptive Form

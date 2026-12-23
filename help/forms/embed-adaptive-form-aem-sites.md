@@ -88,6 +88,8 @@ When the **[!UICONTROL When form covers entire width of a page]** option is sele
 
 ![When form covers entire width of a page option is selected and adaptive form are used](/help/forms/assets/overlaycorecomponent.gif)
 
+When the form is rendered without an iframe, configure client libraries on the containing Sites template, not on the Adaptive Form template. Follow the [Sites page client-library guidance](/help/forms/create-or-add-an-adaptive-form-to-aem-sites-page.md#add-adaptive-forms-client-libraries-to-your-aem-sites-page-or-experience) for runtime selection and custom-function categories, and ensure the runtime is loaded only once.
+
 **Case 1: Using Separate Sites Page Components**
 
 Add the **Customheaderlibs** and **Customfooterlibs** client libraries to your AEM Sites page using the deployment pipeline. To add the client libraries:
@@ -145,8 +147,6 @@ Include the runtime client libraries or custom function libraries in the page po
 3. Go to the **[!UICONTROL Page Information]** ![Page Information](/help/forms/assets/Smock_Properties_18_N.svg) section of the template and select the **[!UICONTROL Page Policy]** option. This opens the properties of the AEM Sites template, where you can define custom functions or runtime client libraries.
 4. Click the **[!UICONTROL Add]** button in the **[!UICONTROL Properties]** tab to add new custom function libraries or the runtime libraries. 
 5. Click **[Done]**.
-
->[!VIDEO](https://video.tv.adobe.com/v/3476178?quality=12&learn=on)
 
 ### Enable Adaptive Forms – Embed(v2) for your AEM Sites page or Experience Fragment 
 
