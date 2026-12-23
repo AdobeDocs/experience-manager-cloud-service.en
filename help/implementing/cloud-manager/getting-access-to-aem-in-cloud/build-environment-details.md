@@ -148,6 +148,10 @@ The `maven-scr-plugin` is not directly compatible with Java version 17 or newer.
 
 Adobe recommends Java 25 for building AEM Cloud Service projects. You can also validate an existing application on the Java 25 runtime without changing its build JDK. Follow the [deployment strategy](#prereq-for-building) above for either option.
 
+>[!NOTE]
+>
+>Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21 or lower. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
+
 ##### Runtime upgrade timeline {#java-25-runtime-upgrade-timeline}
 
 Adobe is providing the following target dates to help you plan testing and validation ahead of the Java 25 runtime upgrade. Any changes to this timeline will be communicated through the [AEM as a Cloud Service release notes](/help/release-notes/release-notes-cloud/release-notes-current.md#java25-announcement).

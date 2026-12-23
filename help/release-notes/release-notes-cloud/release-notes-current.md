@@ -34,7 +34,7 @@ The following section outlines the feature release notes for the current (latest
 
 ## Release Date {#release-date}
 
-The release date of [!DNL Adobe Experience Manager] as a [!DNL Cloud Service] current feature release (2026.10.0) is October 29, 2026. The next feature release (2026.11.0) is planned for November 19, 2026.
+The release date of [!DNL Adobe Experience Manager] as a [!DNL Cloud Service] current feature release (2026.12.0) is December 10, 2026. The next feature release (2027.1.0) is planned for January 28, 2027.
 
 ## Maintenance Release Notes {#maintenance}
 
@@ -52,16 +52,17 @@ Have a look at the May 2026 Release Overview video for a summary of the features
 
 ## Release Overview {#overview}
 
-The 2026.10.0 release of [!DNL Experience Manager] as a [!DNL Cloud Service] highlights new and recently available capabilities across Sites, Assets, Forms, and Foundation, alongside updates to developer tools and platform guidance.
+The 2026.12.0 release of [!DNL Experience Manager] as a [!DNL Cloud Service] brings new capabilities across Sites, Assets, Forms, and Foundation, with a focus on conversational experiences, asset governance, and developer readiness.
 
 **Highlights of this release**
 
-* **More flexible content and media experiences:** Sites prerelease adds a Composite data type for Content Fragments. Assets highlights include multilingual video captions and audio tracks, branded video playback, and a GIF-based countdown timer for Dynamic Media email templates.
-* **AI-assisted governance and troubleshooting:** The AEM Governance Agent can help prioritize vulnerability findings, while new capabilities in CX Enterprise Coworker let developers inspect workflows and investigate Dispatcher behavior using natural-language prompts.
-* **Expanded developer and migration tooling:** The Cloud Migration Agent skill adds migration patterns and beta validation, and the unified AEM MCP Server now supports Cloud Migration capabilities.
-* **Platform changes to prepare for:** The AEM Cloud Service SDK supports Java 25 for local development. Review the notices on CDN egress IP allowlists, the transition from built-in New Relic APM to OpenTelemetry, and deprecated Java APIs.
+* **Content Advisor wherever you work:** The Content Advisor browser extension is now generally available, bringing asset recommendations and channel-ready Dynamic Media renditions into supported web applications.
+* **AI-assisted replication troubleshooting:** CX Enterprise Coworker can investigate publishing and replication failures, explain their impact, and recommend corrective actions using natural-language prompts.
+* **Assets governance and automation:** AI-powered Digital Rights Management is available to selected customers in North America through Limited Availability, while a beta content automation skill supports background removal through Coworker Chat.
+* **Content and communication authoring:** Sites prerelease includes the Composite data type for Content Fragments. Forms capabilities include natural-language Interactive Communications authoring and reusable XDP templates and fragments.
+* **Platform changes to prepare for:** Review the upcoming Java 25 environment upgrades, new Adobe-managed CDN egress IP addresses, changes to CDN log forwarding, and the 2027 deprecated Java API timeline.
 
-A range of beta, early adopter, and Limited Availability programs are also available this release. See the sections below for details.
+Beta, Limited Availability, and prerelease capabilities are identified in the sections below.
 
 ## AEM Beta Programs {#aem-beta-programs}
 
@@ -79,24 +80,9 @@ Getting early access to features that Adobe is developing lets customers and par
 
 The following sections list active beta programs.
 
-### Agents in AEM {#agents-in-aem}
+### Agentic Capabilities in AEM {#agentic-capabilities-in-aem}
 
-If you would like to explore the powerful, new AEM agentic capabilities across production, governance, optimization, discovery, and development, [please learn about how you can access them here.](/help/ai-in-aem/agents/overview.md)
-
-<!--
-### Agents in AEM (Explorer program) {#agents-in-aem-beta-program}
-
-Gain early access to powerful, new AEM agentic capabilities across production, governance, optimization, discovery, and development. Your feedback directly shapes Adobe's roadmap and final features. See [Overview of Agents in AEM](/help/ai-in-aem/agents/overview.md) to learn more.
-
-This program typically lasts 4-6 weeks, but can be tailored to be flexible around your ability to actively participate. 
-
-To opt in to participate in this program, email [aemagentsteam@adobe.com](mailto:aemagentsteam@adobe.com) and include the following details to the extent possible:
-
-* Names and Adobe ID's of team members who will actively use agents.
-* List Specific agents that you or your team will want to use. Or simply say "All Agents."
-
-Customers selected for participation will be notified directly by Adobe. Participation is subject to eligibility considerations, including customer licensing and limited program capacity. While not all requests can be accommodated initially, additional customers may be considered in future beta waves.
--->
+If you would like to explore the powerful, new AEM agentic capabilities, and agents, across production, governance, optimization, discovery, and development, [please learn about how you can access them here.](/help/ai-in-aem/agentic-capabilities/overview.md)
 
 ### AEM Foundation (Beta programs) {#aem-foundation-beta-programs}
 
@@ -124,44 +110,34 @@ This section highlights new and recently available capabilities for [!DNL Experi
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets General Availability Features {#assets-general-availability-features}
 
-#### Dynamic Media with OpenAPI capabilities: Multi-caption and multi-audio track support for videos {#multi-caption-multi-audio}
+#### Content Advisor browser extension {#content-advisor-browser-extension}
 
-Dynamic Media with OpenAPI capabilities now support [multiple captions and multiple audio tracks for video assets](/help/assets/multi-audio-multi-caption.md). It enables organizations to deliver localized and accessible video experiences to global audiences by associating multiple language-specific caption and audio tracks with a single primary video. Authors can efficiently manage these tracks from a unified interface, simplifying multilingual content delivery and supporting regional accessibility requirements.
+The [AEM Content Advisor browser extension](https://chromewebstore.google.com/detail/aem-content-advisor/hgagfaikdinmneghfgjjocmfidmnadga) brings the power of AEM Content Advisor for AEM Assets to the application of your choice.
 
-#### Dynamic Media with OpenAPI capabilities: AI-generated video captions {#ai-generated-video-captions} 
+Some of the key benefits include:
 
-AI-generated video captions in Dynamic Media with OpenAPI capabilities [use artificial intelligence to generate captions automatically for video content](/help/assets/generate-translate-captions.md). This feature is designed to improve accessibility and enhance the user experience by providing accurate, real-time captions. The AI analyzes the video's audio track to transcribe speech and create captions, which can be edited for accuracy or customization. These captions help meet accessibility requirements and improve video engagement for audiences who rely on or prefer text-based video support.
+* **Zero setup, zero code**: Install it, sign in, and start working. No integration, no custom connectors, no developer tickets.
+* **Smarter suggestions, on your terms**: Recommendations come from the whole page, or narrow them by selecting a region, highlighting text, or choosing an image. The more precisely you point, the sharper the results.
+* **Pick exactly what you need**: Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
+* **Works where you author**: AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe products such as Adobe Acrobat on the web (except Adobe Express), and third-party tools such as Google Docs/WordPress/Microsoft PowerPoint, and any other web application.
 
-#### Dynamic Media: GIF-based countdown timer {#gif-based-countdown-timer}
+   ![Content Advisor Browser Extension](/help/release-notes/assets/content-advisor-browser-extension-ga.png)
 
-AEM Dynamic Media now brings a [GIF-based countdown timer to email templates, creating urgency at the moment of open and driving click-through on time-sensitive offers](https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-templates). Administrators can configure a Days/Hours/Mins/Secs display, a custom suffix, post-expiry fallback text, and a clickable destination URL.
+For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
 
-#### Dynamic Media: Branded video viewer and customizable presets {#new-video-viewer-presets}
-
-Dynamic Media [Branded video viewer delivers a performant, accessible, and fully customizable playback experience](/help/assets/dynamic-media/new-video-viewer.md). Configurable playback modifiers, including autoplay, loop, and muted, give you complete control over viewer behavior. Custom CSS support and reusable [branded video viewer presets](/help/assets/dynamic-media/branded-video-viewer-presets.md) let you customize player colors, controls, button styles, playback speeds, and video presentation settings for a consistent, on-brand experience across desktop, tablet, and phone layouts. Apply presets to videos in asset details, AEM Sites components, or playback URLs. Actionable analytics track views, watch time, completion rate, and engagement score, providing meaningful insights into video performance.
-
-#### Content Hub: AI Search {#ai-search-content-hub}
-
-AEM Assets Content Hub now includes [AI Search, an advanced search capability that understands the meaning and intent behind user queries instead of relying only on exact keyword matches](/help/assets/search-assets-content-hub.md#ai-search-aem-assets-content-hub). AI Search delivers more accurate and context relevant results by recognizing relationships between words, concepts, and user intent. It supports multilingual queries, handles misspellings and typos, understands synonyms, and surfaces relevant assets even when users do not use exact metadata terms. 
-
-For example, a search for `Woman drinking coffee` can also return assets tagged with related terms such as `Lady`, `Girl`, `Latte`, or `Cappuccino`. 
-
-Administrators can enable or disable AI Search in Content Hub using the Configurations menu by selecting either AI Search or traditional keyword search.
-
-#### Content Hub: Custom Sorting options {#custom-sorting-options-content-hub}
-
-Content Hub now allows administrators to [enable custom metadata fields as sorting options on the Content Hub home page](/help/assets/search-assets-content-hub.md#configure-sorting-aem-assets-content-hub). In addition to the default sorting options, Size, Modified, Name, and Relevance, administrators can configure business-specific metadata fields such as Channel, Region, SKU, or Campaign to help users organize search results more effectively.
-
-#### Content Hub: Smart Collections {#smart-collections}
-
-Smart Collections enable you to [automatically organize assets based on defined search criteria](/help/assets/smart-collection-content-hub.md).
-When you create a Smart Collection, the collection stores the search query and filter criteria instead of storing individual assets. Assets that match the configured criteria are automatically displayed in the collection.
-
-Smart Collections automatically remain up to date. When newly approved assets satisfy the configured search criteria, they are automatically added to the collection.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503809)
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets Limited Availability Features {#assets-limited-availability-features}
+
+#### AI-powered Digital Rights Management (DRM) service {#ai-powered-digital-rights-management}
+
+AI automatically [processes license documents, extracts usage rights and stores them as metadata](/help/assets/drm-assets-view.md). This drives significant efficiencies and remove manual effort involved.
+
+Additionally, confidence scores for every extraction allows for human in the loop workflows. This enables customers to maintain a centralized, reusable library of license records and associate licenses with multiple assets. Updates to license details automatically apply to all associated assets, simplifying rights management and reducing manual effort. This capability helps organizations maintain consistent usage-rights information, improve governance, and ensure compliance with licensing terms and restrictions.
+
+>[!IMPORTANT]
+>
+>DRM service is available as a Limited Availability feature for selected customers in North America. During this phase, Adobe is validating the experience with participating customers. There will be a phased rollout with broader General Availability planned for January 2027. Availability and timing may be updated as the rollout progresses.
+
 
 #### Native Dynamic Media Template component in Adobe Journey Optimizer {#dynamic-media-component-ajo}
 
@@ -177,30 +153,15 @@ Dynamic Media with OpenAPI capabilities can now generate barcode and QR code ima
 
 To request enablement, open an Adobe Customer Support ticket.
 
-#### Content Hub: Enhanced public link sharing and governance {#enhanced-public-link-sharing}
-
-Content Hub lets you [share multiple assets and collections through public links and update existing links by adding or removing assets and collections at any time](/help/assets/share-assets-content-hub.md). Administrators can manage shared links with controls for password protection, expiration, and link revocation to help govern external access. Branded recipient experiences help maintain brand consistency when sharing assets with external stakeholders.
-
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Assets Beta Features {#assets-beta-program-features}
 
-#### Content Advisor browser extension {#content-advisor-browser-extension}
+#### Content Automation agentic skills: Background removal {#agentic-content-automation-bg-removal}
 
-Use the power of AEM Content Advisor for AEM Assets, in the application of your choice with the browser extension available [here](https://chromewebstore.google.com/detail/aem-content-advisor/hgagfaikdinmneghfgjjocmfidmnadga).
+Get access to content automation skills interactively, using natural language prompts in [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview), powered by [Adobe Firefly Services APIs](https://developer.adobe.com/firefly-services/docs/guides/). This gives users additional ways to adapt and create content based on approved assets in AEM and increases users' efficiency and productivity. 
 
-**Why you will love it?**
+The first content operation available as an agentic skill is background removal (in other words, cutout). Customers interested in accessing the beta would have to have CX Coworker enabled and have access to the Firefly Services [Photoshop API](https://developer.adobe.com/firefly-services/docs/photoshop/), for example, via Assets [Content Automation](/help/assets/cc-api-integration.md) add-on. 
 
-* **Zero setup, zero code.** Install it, sign in, and start working. No integration, no custom connectors, no developer tickets.
-
-* **Smarter suggestions, on your terms.** Recommendations come from the whole page, or narrow them by selecting a region, highlighting text, or choosing an image. The more precisely you point, the sharper the results.
-
-* **Pick exactly what you need.** Choose any asset or any Dynamic Media rendition (the right size, format, or crop) and send it straight to your editor. Insert, drag and drop, or copy URL to the clipboard.
-
-* **Works where you author.** AEM (Cloud Service, Adobe Managed Services, or On-premise), other Adobe CX Enterprise products (where AEM Assets native integration does not exist), and third-party tools such as Google Docs/WordPress/Microsoft Powerpoint, and any other web application.
-
-For more information, see [Use AEM Content Advisor with the browser extension](/help/assets/content-advisor-browser-extension.md).
-
-
-To send feedback, participate or learn more, send an email to `aem-content-advisor-feedback@adobe.com`.
+To participate or learn more, send an email to `aem-agent-content-optimization-feedback@adobe.com`.
 
 #### Dynamic Media with OpenAPI capabilities: Video Interactivity {#video-interactivity}
 
@@ -249,13 +210,6 @@ Customers can leverage existing stable extension points by following Adobe's dev
 Additionally, Adobe has developed a **GenAI-powered extension generation tool** currently available in an internal early adoption phase. This tool can significantly accelerate extension development time. Customers participating in this beta program will receive access to the tool and are encouraged to share feedback to help shape its evolution.
 To participate or learn more, send an email to `ASSETSVIEWUIEXTENSIBILITY@adobe.com`.
 
-#### Brand Aware Metadata (BAM) {#brand-aware-metadata-beta}
-
-AEM Assets now supports Brand Aware Metadata, an AI-powered capability that automatically generates custom metadata for assets when uploaded or re-processed. This reduces the need for manual entry by orders of magnitude, helping teams find assets and deliver new experiences much faster. Customers maintain a library of prompts that define how AI should populate any given metadata field, tailored to their own brand vocabulary and taxonomy. This prompt library includes a playground to preview results and a prompt optimizer that automatically drafts suggested improvements.
-
-Adobe is actively expanding BAM's capabilities through direct co-innovation with customers. Where a specific use case is not yet supported, Adobe works with participating customers to understand their needs and may deliver expanded capabilities as the beta progresses. Customers in this program gain early access to new features as they ship and are encouraged to share feedback that directly shapes the roadmap.
-
-To participate or learn more, send an email to `AEM-ASSETS-BRANDAWAREMETADATA@adobe.com`.
 
 <!--
 
@@ -291,13 +245,10 @@ To participate or learn more, send an email to `AEM-Assets-Sourcing-Portal@adobe
 
 Adobe Express integration with Assets helps all users create and edit on-brand content and increase content reuse. We have worked on supporting a growing list of asset / file types to be supported by the integration, and some of them are available early to customers  interested in using them:
 
-**Asset view UI - "Open in Express"** to import an asset into a new Express document in the embedded Express editor:
-
-* **.mp4** video assets
-
 **Assets plugin in Adobe Express** to import an asset into the current Express document:
 
-* **.ai** Adobe Illustrator assets
+* **video assets** increased file size support to up to 4.5 GB (new in 2026.11 beta)
+* **.m4a** audio assets (new in 2026.11 beta)
 * **.indd** Adobe InDesign assets
 * **.mov** video assets
 * **.mp3** audio assets
@@ -309,178 +260,74 @@ To participate or learn more, send an email to `aem-assets-express@adobe.com`.
 
 ### New features in AEM Forms {#forms-new-features}
 
-#### Adaptive Form authoring in CX Coworker {#adaptive-form-authoring-improvements}
+#### Interactive Communications authoring in CX Coworker {#ic-authoring-coworker}
 
-Authors can reuse existing designs, connect services, and refine form logic through chat in Adobe CX Enterprise Coworker. These capabilities bring Adaptive Form authoring actions into Coworker:
+Create and refine customer communications such as account statements, renewal notices, and service records through **natural-language requests** in Adobe CX Enterprise Coworker. Communication authors and template authors can describe the changes they need instead of configuring each document component manually.
 
-* **Import PDF or XDP into an Adaptive Form:** Ask Coworker to import Portable Document Format (PDF) or XML Data Package (XDP) documents from AEM Assets to use existing designs as a starting point for an Adaptive Form.
-* **Call services from form rules:** Create rules in CX Coworker using natural language to invoke external services, receive data, and take action based on the response. For example, a form can call an external service to generate and send a one-time password (OTP), then call a service to validate the OTP entered by the user.
-* **Create and edit REST API integrations:** Create rules in CX Coworker using natural language to connect to a Representational State Transfer (REST) application programming interface (API) and take action based on the response. For example, when a user enters a product code, a form can call a product catalog API to retrieve the product name and price, then populate the corresponding form fields.
-* **Edit existing rules:** Describe changes in natural language to Coworker to refine existing form rules as requirements change.
-* **Code mode for rule authoring:** Author form rules in code mode when you need to work directly with rule code.
-* **Authoring latency optimizations:** Latency optimizations support a more responsive form authoring experience.
+* **Create communications:** Start from a brief, an enabled template, an image, or a PDF.
+* **Edit document content:** Add sections and tables, rename or remove fields, and update layout and appearance in the open communication.
+* **Connect existing data:** Bind supported nonrepeating fields to an attached data model.
 
-Example prompts in CX Coworker (replace the example asset path and field names with your own):
+For details, see [Interactive Communications agentic capabilities](/help/ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/interactive-communication-use-cases.md).
 
-| Capability | Example prompt |
-| --- | --- |
-| Import a PDF | "Convert the PDF at `/content/dam/formsanddocuments/application.pdf` into a Core Components Adaptive Form named Application." |
-| Call a service from a rule | "When Product Code changes, use the configured product REST API integration to look up that code and populate Product Name and Unit Price from the response." |
-| Create a REST API integration | "Create an integration using this cURL command and sample JSON response." |
-| Edit an existing rule | "Change the rule on Company so it is shown when Employee Type is Contractor or Partner." |
+![SecurBank Credit Card Statement in the IC Editor, with Review your transactions text added through Coworker](../../ai-in-aem/agentic-capabilities/brand-experience/experience-production/forms/assets/coworker-ic-content-editing.png)
 
-#### CAPTCHA v3 support {#captcha-v3-support}
+#### Exclude file attachments from the Submission PDF {#exclude-attachments-submission-pdf}
 
-Use Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA) v3 support to help protect forms from automated submissions.
+Authors can exclude uploaded file attachments from the Submission PDF (Document of Record) for Adaptive Forms based on Core Components. This option can reduce the size of the Submission PDF when files are delivered separately through the configured submit action. For details, see [Exclude file attachments from the Submission PDF](/help/forms/generate-document-of-record-core-components.md#exclude-file-attachments).
 
-#### Forms Manager improvements {#forms-manager-improvements}
+#### XDP templates and fragments in the Interactive Communication Editor {#xdp-templates-fragments-ic-editor}
 
-Manage mixed form collections and move reusable forms between environments with improvements to folder deletion, downloads, and theme management:
+Authors can now create XML Data Package (XDP) templates and fragments in Forms Manager and edit them directly in the Interactive Communication (IC) Editor, without first authoring them in Designer. Teams can build shared layouts and reusable content in one place:
 
-* **Delete folders containing different form types:** Delete folders containing both Core Components based Adaptive Forms and Edge Delivery Services forms while preserving shared Edge Delivery Services configurations, so other forms that use those configurations continue to work.
-* **Download forms with their fragments:** Download an Edge Delivery Services form together with its referenced fragments in the same package, reducing the need to collect dependencies separately when transferring forms.
-* **Keep theme references current:** Frontend theme redeployment automatically updates the form's saved theme reference, so Forms Manager continues to show the correct theme rather than reverting to Canvas in the theme picker.
+* **Create reusable base layouts:** Create XDP templates with headers, footers, master pages, and bound fields that multiple Interactive Communications can share.
+* **Reuse common content:** Create XDP fragments for content such as signature blocks or standard disclosures, and reference them across templates instead of recreating the content.
+* **Bind data during creation:** Optionally bind a template or fragment to a Form Data Model or an XML Schema Definition (XSD) file, or add the data connection later in the editor.
+* **Preview PDF output:** Preview generated PDF output with no data, local XML data, or Form Data Model sample data.
 
-#### Table component for Core Components based Adaptive Forms {#table-core-components}
+For details, see [Create an XDP template](/help/forms/interactive-communication/create-xdp-template.md) and [Create an XDP fragment](/help/forms/interactive-communication/create-xdp-fragment.md).
 
-The [Table component](/help/forms/adaptive-forms-tables-core-components.md) is now generally available for Adaptive Forms based on Core Components. Authors can configure rows and columns, merge and split cells, enable column sorting, and let users add or remove rows at runtime. Tables also support calculations and rendering in the Submission PDF (Document of Record).
-
-#### Visual Rule Editor enhancements {#visual-rule-editor-enhancements}
-
-The following capabilities are now generally available in the Visual Rule Editor for Core Components based Adaptive Forms:
-
-* **Navigate To with event payload support:** Use `EVENT_PAYLOAD` in the Invoke Service handlers to configure navigation based on event responses. See [Use Event Payload in Navigate To Action](/help/forms/invoke-service-enhancements-rule-editor.md#use-case-5-use-event-payload-in-navigate-to-action-in-invoke-service).
-* **Functions and mathematical expressions in input parameters:** Pass dynamically computed values directly as input parameters. See [Function and Mathematical Expression Support in Input Parameters](/help/forms/rule-editor-core-components-user-interface.md#function-and-mathematical-expression-support-in-input-parameters).
-* **Retrieve values from a JSON array:** Use a custom function to extract values from an API response and bind them to form fields. See [Retrieve Property Values from a JSON array](/help/forms/invoke-service-enhancements-rule-editor.md#retrieve-property-values-from-a-json-array).
-
-Direct API integration without a Form Data Model remains available through the Early Adopter program. See [Integrating API in Rule Editor](/help/forms/api-integration-in-rule-editor.md).
-
-#### Accessibility improvements for Adaptive Forms Core Components {#adaptive-forms-accessibility}
-
-Checkbox groups, radio button groups, and panels now use `<fieldset>` and `<legend>` elements to associate group labels with their controls. These generally available improvements help screen readers interpret grouped form controls. See [Creating accessible Adaptive Forms](/help/forms/creating-accessible-adaptive-forms.md).
-
-#### Locale support in Interactive Communication Editor {#ic-locale-support}
-
-[Locale configuration](/help/forms/interactive-communication/support-localization.md) is now generally available in Interactive Communication Editor. Authors can select a locale to apply language and regional formatting conventions for dates, numbers, currencies, and other locale-sensitive content.
-
-#### Forms Service APIs {#forms-service-apis}
-
-Forms Service APIs are now generally available for rendering interactive PDF forms from XDP templates, importing and exporting form data, and validating submitted data. See the [AEM Forms API reference](https://developer.adobe.com/experience-manager-forms-cloud-service-developer-reference/).
-
-#### Document Conversion APIs {#document-conversion-apis}
-
-The following [Document Conversion APIs](/help/forms/aem-forms-communication-api-overview.md#document-conversion-apis) are now generally available:
-
-* **HTML to PDF:** Convert HTML documents to PDF while preserving layout and styling.
-* **PostScript to PDF:** Convert PostScript documents to PDF.
-* **PDF to Image:** Convert PDF documents into one or more image files.
-* **PDF to PostScript:** Convert PDF documents to PostScript format.
-* **Flatten Transparency:** Flatten transparent objects in PDF documents for printing and downstream processing.
-
-#### Direct upload of generated PDFs to Azure Blob Storage {#direct-pdf-upload-azure-blob-storage}
-
-Direct upload of generated PDFs to Azure Blob Storage through the Document Generation API is now generally available. Applications can upload PDFs as part of document generation without a separate file-transfer step. See [Document Generation](/help/forms/aem-forms-cloud-service-communications-introduction.md#document-generation).
+<!--
 
 ### Early Adopter Features in AEM Forms
 
 The following capabilities are available through the AEM Forms Early Adopter program. To request access, email [aem-forms-ea@adobe.com](mailto:aem-forms-ea@adobe.com) from your official address and include your organization ID, program details, and the capabilities you want to use.
 
-#### Interactive Communication Editor enhancements {#ic-editor-enhancements}
-
-Authors can create reusable document designs, add digital signature fields, and configure accessibility properties in the Interactive Communication (IC) Editor:
-
-* **Add a Sign component:** Place a digital signature field in a document and configure which fields are locked after signing, including fields in a named collection. Recipients can sign the generated PDF in Adobe Acrobat, helping teams protect completed document content.
-* **Configure accessibility while authoring:** Set accessibility roles, screen reader text and precedence, and navigation order, then generate tagged PDF output. These controls help authors prepare communications for readers who use assistive technologies.
-* **Create XDP templates:** Create and update existing XDP templates  directly in the Interactive Communication editor, configure data bindings, and reuse fragments across document designs. Preview generated PDF output while refining the design.
-
 #### Theme Editor for Core Components based Adaptive Forms {#theme-editor-core-components}
 
-Style Core Components based Adaptive Forms visually in the Theme Editor and preview changes as you work. Customize colors, typography, borders, and spacing, then reuse themes across forms to maintain a consistent appearance.
+Style Core Components based Adaptive Forms visually in the Theme Editor and preview changes as you work. Customize colors, typography, borders, and spacing, then reuse themes across forms to maintain a consistent appearance. For details, see [Customizing Adaptive Form themes using the Theme Editor](/help/forms/customizing-themes-using-theme-editor.md).
 
-#### Dynamic Media images in Adaptive Forms {#dynamic-media-images-adaptive-forms}
+![Theme Editor showing the background color selector with RGB sliders, color swatches, and the styled Adaptive Form preview](../../forms/assets/custom-theme-form-level-styling.png)
 
-Authors can select Dynamic Media assets for the Image component in an Adaptive Form. The component resolves the selected asset reference to its Dynamic Media delivery URL, enabling teams to reuse centrally managed images in forms rather than uploading separate copies.
-
-#### Custom submit actions in Universal Editor {#custom-submit-actions-universal-editor}
-
-Authors can select and configure custom submit actions for Edge Delivery Services Adaptive Forms in the Universal Editor's Form Properties interface. Supported action-specific configuration fields appear when the action is selected, enabling teams to connect forms to custom submission processes without switching authoring experiences.
+-->
 
 ## [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation {#foundation}
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation New Features {#foundation-new}
 
-#### Vulnerability assessment with AEM Governance Agent {#vulnerability}
+#### Replication troubleshooting in CX Enterprise Coworker {#coworker-replication-troubleshooting}
 
-The AEM Governance Agent can list known vulnerabilities across one or more AEM instances, including their severity and affected components. You can filter findings by CVE, severity, environment, or component to prioritize remediation. See [AEM Governance Agent use cases](/help/ai-in-aem/agentic-capabilities/brand-governance/use-cases.md).
+You can use natural-language prompts in CX Enterprise Coworker to investigate publishing and replication failures in AEM as a Cloud Service. The skill explains root causes and impact, and recommends corrective actions and prevention steps.
 
-#### Java 25 for Local Development {#java25-sdk}
+The skill is read-only: it provides findings and recommendations without making changes to your environment.
 
-The AEM Cloud Service SDK now supports building and running projects with Java 25 for local development and validation. Your AEM license entitles you to download Oracle Java 25 from the [Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8).
+A sample prompt: *I published a page, but it hasn't appeared. Can you check whether the replication request failed or is still queued?*
 
-This is the first step toward Java 25 support in AEM as a Cloud Service. In the November release, Cloud Manager environments will let you opt in to Java 25 for the runtime, the project build, or both, so you can take advantage of performance improvements and modern Java features. Use the SDK now to validate your code and prepare for that release.
+[Learn more about replication troubleshooting.](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-replication-troubleshooting)
 
-#### OpenTelemetry for Application Performance Monitoring (APM) (Limited Availability) {#otel}
+#### Java 25 {#java25-sdk}
 
-Now in Limited Availability (see note below for access), AEM as a Cloud Service supports [OpenTelemetry](/help/implementing/developing/introduction/opentelemetry-apm-integration.md). OTel is an open, industry-standard way to get traces, metrics, and logs together, sent to the APM provider of your choice. Also see advanced [custom instrumentation](/help/implementing/developing/introduction/opentelemetry-custom-instrumentation.md) documentation and [tutorials](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem).
+Starting early-January, lower environments will be gradually upgraded to the Java 25 runtime. No issues are expected, but report anything out of the ordinary. 
 
-To get on the list for access, email [aemcs-otel-access@adobe.com](mailto:aemcs-otel-access@adobe.com), describing where you intend to ingest the data.
+>[!NOTE]
+>
+>Rapid Development Environments (RDEs) run on Java 25, but customer code deployed to an RDE must target Java 21 or lower. Custom functional tests in Cloud Manager do not yet support Java 25. Adobe expects to remove both limitations in an upcoming release.
 
-#### Server-to-Server OAuth Credentials in AEM Developer Console (JWT Credentials are deprecated) {#devconsole-oauth}
-
-Service Account (JWT) credentials in the AEM Developer Console are deprecated in favor of OAuth Server-to-Server credentials. 
-
-You can create OAuth Server-to-Server technical accounts in the AEM Developer Console. Your server-side application exchanges its client ID and client secret for an access token, so there is no JWT to sign and no private key or certificate to renew each year. Although they are deprecated, the JWT-style credentials will be supported for the foreseeable future. For details, see [Generating Access Tokens for Server-Side APIs](/help/implementing/developing/introduction/generating-access-tokens-for-server-side-apis.md).
-
-#### Dispatcher Insights and Workflow Inspection Agentic Capabilities in CX Enterprise Coworker {#capabilities-cx}
-
-Two new developer-related agentic capabilities are now generally available in [Coworker Chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/overview). Developers and administrators can use them to investigate workflow activity and dispatcher behavior in AEM as a Cloud Service in plain language, without opening the user interface or searching log files by hand.
-
-[**AEM Workflow Inspection**](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-workflow-inspection) lets you check on workflow activity directly from Coworker. Ask which workflows are running or suspended, get a status summary, see what's waiting in your workflow inbox, or find out why a workflow failed. You can look up a specific workflow, browse available workflow models, and ask follow-up questions as you troubleshoot.
-
-Example prompts:
-
-- *What workflows are running?*
-- *Are any running or suspended workflows showing recorded errors?*
-- *What's in my workflow inbox?*
-
-[**AEM Dispatcher Insights**](/help/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases.md#aem-dispatcher-insights) helps you understand how your Dispatcher and Apache web tier handle requests. Coworker can analyze cache performance, investigate traffic and delivery issues, and review your security configuration. It covers three areas:
-
-- **Caching and performance:** includes Dispatcher cache hit ratio insights, query-parameter caching, cache headers and expiration, stale content and invalidation, and slow responses.
-- **Traffic and request handling:** includes traffic patterns and bots, 4xx and 5xx errors, filter and endpoint routing, multi-site and hostname routing, redirects and vanity URLs, and header forwarding.
-- **Security:** includes sensitive-path exposure, security headers, permission-sensitive caching, and an overall review of your Dispatcher configuration.
-
-Example prompts:
-
-- *Summarize Dispatcher cache performance for production today and compare it with yesterday.*
-- *Why is this page still showing old content after publication?*
-- *Investigate the intermittent 502 and 503 responses in production between 10:00 and 11:00 UTC today.*
-
-#### New Capabilities in Cloud Migration Agent Skill {#cloud-migration-skill}
-
-The [AI-Assisted Code Migration](/help/journey-migration/cloud-migration-skill/overview-cloud-migration-skill.md) skill migrates AEM 6.5 (or earlier) Java-stack projects to AEM as a Cloud Service in the IDE.
-
-The skill now includes these patterns:
-
-* InputStream usage: `java.io.InputStream` findings are triaged by risk. Unclosed streams are fixed automatically, while memory, filesystem, and binary-streaming issues are proposed for your review.
-* Oak index conversion (beta): legacy `_oak_index` definitions convert to Cloud Service-compatible Oak index definitions using Adobe's Index Converter, are renamed to the Cloud Service versioned index naming (`<name>-custom-<n>`), and are checked for datatype compatibility.
-
-The skill also adds migration validation (beta), which builds and deploys migrated code to a local AEM as a Cloud Service SDK and checks the migration contract and bundle and component state. It never edits your source code.
-
-Existing supported patterns include Legacy UI (Classic UI, ExtJS, and Coral 2 dialogs to Coral 3), template modernization, Guava cache to Caffeine, Dispatcher configuration conversion, unsupported run mode (URC) detection, Vault package dependency detection, Sling Scheduler, ResourceChangeListener, Replication API, OSGi EventListener and EventHandler, Assets API, HTL lint fixes, and OSGi configuration conversion.
-
-For more information, see [AI-Assisted Code Migration to AEM as a Cloud Service](/help/journey-migration/cloud-migration-skill/overview-cloud-migration-skill.md).
-
-#### AEM MCP Server support for Cloud Migration Capabilities {#aem-mcp-cloud-migration}
-
-[The AEM MCP Server](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md) allows you to configure a single URL in your chat application or coding agent to access a growing set of capabilities. It is also used by the [AEM Claude Connector](/help/ai-in-aem/mcp-support/setup-claude.md#install-adobe-experience-manager-connector) and [AEM ChatGPT Plugin](/help/ai-in-aem/mcp-support/setup-chatgpt.md#install-adobe-experience-manager-plugin).
-
-The AEM MCP Server now supports the Cloud Migration capabilities, used by the Cloud Migration Agent skill described earlier, which migrates AEM 6.5 (or earlier) Java-stack projects to AEM as a Cloud Service in the IDE.
-
-With this addition, the AEM MCP Server has reached parity with the domain-specific MCP servers, which are now considered deprecated. Configure your MCP clients to use the unified AEM MCP Server going forward.
+The Java 25 **runtime** will be applied to all environments by May 2027, but **building** with Java 25 remains optional. See the timeline [further below](#java25-announcement) and learn more about [Java 25 support](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-support).
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Important Notices {#foundation-notices}
 
-#### Update your Allowlists with Additional Adobe-managed CDN IP Addresses {#cdn-ips}
+#### Update your allowlists with additional Adobe-managed CDN IP addresses {#cdn-ips}
 
 If you restrict inbound connections to your systems by IP address, you may have allowlisted the IP addresses of the Adobe-managed CDN. This is common for destinations that receive CDN data directly, such as log ingestion endpoints.
 
@@ -493,25 +340,29 @@ New egress IP addresses are being added on January 11, 2027, at 00:00 UTC. If yo
 
 If you don't allowlist the CDN's IP addresses, no action is required.
 
-#### Mandatory migration from Adobe's built-in APM integration (New Relic) to OpenTelemetry {#otel-migration}
+#### Adobe's built-in APM integration (New Relic) disabled in favor of OpenTelemetry {#otel-migration}
 
-OpenTelemetry (OTel) is replacing Adobe's built-in APM integration (New Relic), which will be disabled at the end of **November 2026**. If your organization is using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) for more information.
+The built-in New Relic APM integration was disabled as of **December 8, 2026**. Use OpenTelemetry (OTel) instead. If your organization was using the built-in New Relic APM integration, see the [FAQ](/help/implementing/developing/introduction/opentelemetry-apm-integration.md#faq) or [tutorial](https://experienceleague.adobe.com/en/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem) for more information.
 
-#### Deprecation of Domain-specific AEM MCP Server {#domain-mcp-deprecation}
+#### CDN logs forwarded by default to Amazon S3, Dynatrace, and New Relic starting January 28 {#cdn-logs-appearing}
 
-The [AEM MCP Server](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#aem-mcp-server) has reached parity with the [domain-specific MCP servers](/help/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service.md#mcp-servers-provided-by-aem), which are now deprecated. Switch your MCP clients to the AEM MCP Server, which provides the same capabilities in a single endpoint.
+If you forward AEM logs to Amazon S3, Dynatrace, or New Relic, CDN logs will be forwarded to those destinations by default starting **January 28** (when the feature will be Generally Available), unless you have explicitly disabled it. To learn how, see [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md#cdn-opt-in).
 
-#### IMS Authentication Rich Errors {#ims-auth-rich-errors}
+If you want to control logging vendor ingestion costs, disable CDN log forwarding before that date.
 
-To help troubleshoot IMS integrations, `imsauth` has added support for *rich errors*.
+#### 2027 removal of Deprecated Java APIs {#java-api-deprecation}
 
-Instead of returning only an HTTP status code, these errors provide additional context to help diagnose and resolve issues that can block authentication and access.
+Adobe periodically upgrades or replaces the Java libraries that ship with AEM. To stay security compliant, customers must update their code when those libraries change.
 
-#### Winter 2027 Removal of Deprecated Java APIs {#java-api-deprecation}
+On **March 30, 2027**, Adobe will remove a set of deprecated Java APIs from the **AEM as a Cloud Service SDK**. Cloud environments are not affected on this date. To build and test locally with newer SDK versions, remove references to these APIs from your code.
 
-On **March 31, 2027**, a set of deprecated Java APIs will be removed, and it is critical to take action in order to achieve security compliance. Applications that have not removed APIs will not receive new features or bug fixes, and application stability and uptime may be negatively affected, and security risk exposure may increase.
+Beginning in April 2027, Cloud Manager will progressively block deployments of code that references deprecated APIs:
 
-See the [deprecation article](/help/release-notes/deprecated-removed-features.md#aem-apis) for full details, but for convenience, these APIs are listed below:
+- **April 27, 2027:** Cloud Manager pauses deployments that include references to deprecated APIs. You can resume the deployment without removing the references, but Adobe encourages you to remove them now.
+- **June 15, 2027:** Cloud Manager fails deployments that include references to deprecated APIs. You cannot release new code to production, including fixes for production issues or business-critical features, until the references are removed. **Plan to complete this work before this date.**
+- **October 18, 2027:** Adobe removes deprecated APIs from new AEM releases. Environments running code that references them may be excluded from AEM updates AEM updates, including new features and bug fixes, and may face stability, uptime, and security risks.
+
+For full details, see the [deprecation article](/help/release-notes/deprecated-removed-features.md#aem-apis). The affected APIs are listed below:
 
 +++ Expand to see the Java API deprecations
 
@@ -527,24 +378,24 @@ See the [deprecation article](/help/release-notes/deprecated-removed-features.md
 
 +++
 
-#### Preparing for Java 25: AEM Cloud Service Runtime Upgrade Timeline {#java25-announcement}
+#### Java 25 Runtime: Environment upgrade timeline {#java25-announcement}
 
-Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
+AEM Cloud Service now supports Java 25, both for build and runtime. Java 25 is the next long-term support (LTS) release after Java 21, delivering improvements across performance, developer productivity, and security:
 
 - **Performance** — Reduced memory footprint, more efficient garbage collection, and faster JVM warm-up benefit cloud-native deployments.
 - **Developer productivity** — Cleaner object initialization, more expressive pattern matching, and simplified concurrent task management reduce boilerplate and improve code clarity.
 - **Security** — Modernized cryptographic key derivation API to simplify common security workflows.
 
-To help organizations plan testing and validation ahead of the necessary Java 25 runtime upgrade, Adobe is providing the following target dates. Any updates to this timeline will be communicated via release notes.
+To help organizations plan testing and validation ahead of the necessary Java 25 runtime upgrade, Adobe is providing the following target dates:
 
 | Timeframe | Milestone |
 |---|---|
-| **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime. The Java 25 JDK is available for download from the Adobe Software Distribution portal. |
-| **November 20, 2026** | Customers are encouraged to optionally enable the Java 25 runtime in their Cloud environments to validate behavior. Early adoption maximizes time to surface and resolve issues. |
+| **October 29, 2026** | AEM Cloud Service SDK supports Java 25 runtime and can be used to validate your code. Oracle Java 25 is available for download from the [Adobe Software Distribution portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/general.html?fulltext=java*+25*&orderby=%40jcr%3Acontent%2Fjcr%3AlastModified&orderby.sort=desc&layout=list&p.offset=0&p.limit=8). |
+| **November 20, 2026** | Java 25 runtime can be optionally enabled in Cloud environments. Adobe recommends validating proactively and as early as possible by configuring the opt-in Cloud Manager [environment variable](/help/implementing/cloud-manager/getting-access-to-aem-in-cloud/build-environment-details.md#java-25-runtime-opt-in). Early adoption maximizes time to surface and resolve issues. |
 | **January – April 2027** | Adobe will gradually migrate sandboxes and lower environments (RDE, Dev) to the Java 25 runtime. Customers should validate behavior and report unexpected issues, and are encouraged to enable staging and production environments as well. A temporary rollback to Java 21 is available while resolving any problems. |
 | **May 2027** | All environment runtimes (including staging and production) migrate to Java 25. Java 21 runtime is decommissioned. The AEM Cloud Service SDK will no longer support Java 21. |
 
-AEM Cloud Service continues to support compiling customer code with Java 11, Java 17, and Java 21. However, Adobe recommends building with Java 25 (once available in AEM) to take full advantage of the latest language features and performance improvements.
+AEM Cloud Service continues to support compiling customer code with Java 11, Java 17, and Java 21. However, Adobe recommends building with Java 25 to take full advantage of the latest language features and performance improvements.
 
 ### [!DNL Experience Manager] as a [!DNL Cloud Service] Foundation Early Adopter Features {#foundation-early-adopter}
 
@@ -552,7 +403,7 @@ AEM Cloud Service continues to support compiling customer code with Java 11, Jav
 
 While logs can be downloaded from Cloud Manager, many organizations prefer to stream them to a logging destination of their choice. AEM supports forwarding AEM logs (including Apache/Dispatcher) and CDN logs to various destinations. 
 
-You can now forward CDN logs to **Amazon S3, Dynatrace, and New Relic**. Log forwarding is configured in a self-serve manner and deployed using the Cloud Manager config pipeline. Please email [aemcs-logforwarding-beta@adobe.com](mailto:aemcs-logforwarding-beta@adobe.com) to join the beta program, and learn more in the [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md).
+You can now forward CDN logs to **Amazon S3, Dynatrace, and New Relic**. Log forwarding is configured in a self-serve manner and deployed using the Cloud Manager config pipeline. Email [aemcs-logforwarding-beta@adobe.com](mailto:aemcs-logforwarding-beta@adobe.com) to join the beta program, and learn more in the [Log Forwarding documentation](/help/implementing/developing/introduction/log-forwarding.md).
 
 #### mTLS Authentication for Log Forwarding (Beta Program) {#mtls-log-forwarding-beta}
 
@@ -566,18 +417,11 @@ Customers licensing Extended Security can configure traffic filter rules with CA
 
 To participate in the beta, email [aemcs-waf-adopter@adobe.com](mailto:aemcs-waf-adopter@adobe.com).
 
-#### Edge Authentication for Edge Delivery Services (Beta Program) {#edge-authentication}
-
-Edge Authentication lets you restrict access to Edge Delivery Services pages to only those who have authenticated with your identity provider (IdP). This is achieved by deploying an OpenID Connect (OIDC) configuration YAML file.
-
-If interested, please email [aemcs-edgecompute-feedback@adobe.com](mailto:aemcs-edgecompute-feedback@adobe.com) with a brief description of your use case and any questions you may have.
-
-#### CX Enterprise Coworker: Developer-Focused Capabilities (Beta Program) {#coworker-ai-troubleshooting-beta}
+#### CX Enterprise Coworker: Developer-focused capabilities (Beta Program) {#coworker-ai-troubleshooting-beta}
 
 Today for developers, Coworker supports AI prompts to drive Cloud Manager. We're further expanding agentic AI support for developer use cases — troubleshooting, insights, and productivity — in areas including:
 
 * **CDN** (e.g., *Did my site experience any traffic spikes?*, *What's my cache hit ratio?*)
-* **Replication** (e.g., *Why is my replication queue blocked?*)
 * **Code modernization** (e.g., *Propose a patch to replace deprecated APIs*)
 
 To join the Beta Program, email [aem-devagent@adobe.com](mailto:aem-devagent@adobe.com) describing your interest.

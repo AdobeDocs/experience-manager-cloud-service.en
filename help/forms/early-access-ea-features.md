@@ -36,8 +36,8 @@ If you're interested in joining our Early Access program for any Early Access in
 
 Authors can create reusable document designs, add digital signature fields, and configure accessibility properties in the Interactive Communication (IC) Editor:
 
-* **Add a Sign component:** Place a digital signature field in a document and configure which fields are locked after signing, including fields in a named collection. Recipients can sign the generated Portable Document Format (PDF) document in Adobe Acrobat, helping teams protect completed document content.
-* **Configure accessibility while authoring:** Set accessibility roles, screen reader text and precedence, and navigation order, then generate tagged PDF output. These controls help authors prepare communications for readers who use assistive technologies.
+* **Add a Sign component:** Place a digital signature field in a document and configure which fields are locked after signing, including fields in a named collection. Recipients can sign the generated Portable Document Format (PDF) document in Adobe Acrobat, helping teams protect completed document content. See [Signature Field component](/help/forms/interactive-communication/signature-field.md).
+* **Configure accessibility while authoring:** Set accessibility roles, screen reader text and precedence, and navigation order, then generate tagged PDF output. These controls help authors prepare communications for readers who use assistive technologies. See [Configure accessibility in Interactive Communication Editor](/help/forms/interactive-communication/accessibility-ic-editor.md).
 * **Create XDP templates:** Create and update existing XML Data Package (XDP) templates directly in the Interactive Communication editor, configure data bindings, and reuse fragments across document designs. Preview generated PDF output while refining the design.
 
 ### Theme Editor for Core Components based Adaptive Forms {#theme-editor-core-components}
@@ -209,9 +209,9 @@ Adaptive Forms can now pass every uploaded file attachment to a virus scanner or
 
 Ready to start? [Scan file attachments in Adaptive Forms with a custom validator](/help/forms/scan-file-attachments-custom-validator.md) covers the concepts and the interface reference, and [Tutorial: Scan file attachments with ClamAV](/help/forms/scan-file-attachments-clamav.md) walks through a complete, working example end to end.
 
-### Agentic Form Filling
+### Intent-based Form Filling {#agentic-form-filling}
 
-Agentic Form Filling lets customers complete published Adaptive Forms through AI assistants, website chatbots, or WhatsApp. Unlike the Conversational Forms component embedded in an AEM Sites page, this service supports form filling across these channels.
+Intent-based Form Filling lets customers complete published Adaptive Forms through AI assistants, website chatbots, or WhatsApp. Unlike the Conversational Forms component embedded in an AEM Sites page, this service supports form filling across these channels.
 
 **Key capabilities:**
 

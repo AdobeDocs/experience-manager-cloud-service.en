@@ -144,7 +144,7 @@ A CDN is usually configured for:
 
 * Publish: production
 
-### Configure and create Content Fragments {#cconfigure-create-content-fragments}
+### Configure and create Content Fragments {#configure-create-content-fragments}
 
 AEM GraphQL is used to retrieve information from your Content Fragments. These need to be configured, then a structure and location defined, before you can create the content. 
 
@@ -155,7 +155,7 @@ AEM GraphQL is used to retrieve information from your Content Fragments. These n
 * [Create an Assets Folder](/help/headless/setup/create-assets-folder.md)
 * [Create, and edit, your Content Fragments](/help/headless/setup/create-content-fragment.md)
 
-#### Environments {#eenvironments-content-fragments}
+#### Environments {#environments-content-fragments}
 
 Content Fragments are defined, authored, tested, published, and accessed on:
 

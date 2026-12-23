@@ -22,7 +22,7 @@ level_v2:
 ---
 # Rule Editor Enhancements and Use Cases
 
-<span class="preview"> These are pre-release features available through our <a href="https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/release-notes/prerelease.html#new-features">pre-release channel</a>. These enhancements are also applicable for Edge Delivery Services Forms.
+The Rule Editor enhancements and related capabilities in the comparison below are generally available in AEM Forms as a Cloud Service. Check the form-type and configuration requirements before using a capability. Cloud GA does not establish availability in the local AEM SDK or AEM 6.5.
 
 This article introduces the latest enhancements to the rule editor in Adaptive Forms. These updates are designed to help you define form behavior more easily, without writing custom code, and to create more dynamic, responsive, and personalized form experiences.
 
@@ -31,16 +31,37 @@ The table below lists recent enhancements to the rule editor in Adaptive Forms, 
 | Enhancement    | Description     | Advantages|
 |---|----|---|
 | [Validation using the validate() method](#validate-method-in-function-list)     | Available in the function list to validate individual fields, panels, or the entire form.            | - Granular validation at panel, field, or form level  <br> - Better user experience with targeted error messaging <br> - Prevents progression with incomplete data <br> - Reduces form submission errors |
-| [Download Dcocument of Record](#download-document-of-record)                                 | Out-of-the-box function available in the rule editor to download the Document of Record (DoR).        | - No custom development required for downloading DoR <br> - Consistent download experience across forms |
+| [Download Document of Record](#download-document-of-record)                                 | Out-of-the-box function available in the rule editor to download the Document of Record (DoR).        | - No custom development required for downloading DoR <br> - Consistent download experience across forms |
 | [Dynamic variables](#support-for-dynamic-variables-in-rules)                            | Create rules using variables that change based on user input or other conditions.                     | - Enables flexible rule conditions <br> - Reduces need for duplicate logic <br> - Eliminates requirement to create hidden fields  |
 | [Custom event-based rules](#custom-event-based-rules-support)                     | Define rules that respond to custom events beyond the standard triggers.                              | - Supports advanced use cases <br> - Greater control over when and how rules are executed <br> - Enhances interactivity |
 | [Context-aware repeatable panel execution](#context-based-rule-execution-for-repeatable-panels)     | Rules now execute in the correct context for each repeated panel, instead of only the last instance.  | - Accurate rule application for each repeat instance <br> - Reduces errors in dynamic sections <br> - Improves user experience with repeated content |
 | [Combined When conditions with the File Attachment component](#combined-when-conditions-with-the-file-attachment-component) | Create a When rule for the File Attachment component using Add Condition and AND or OR logic, so the attachment is evaluated together with other validations. | - Actions run only when attachment state and other checks evaluate as intended <br> - Fewer chained rules for upload scenarios <br> - Clearer authoring for forms that require files and validated inputs together |
 | [Support for query string, UTM, and browser parameters](#url-and-browser-parameter-based-rules-in-adaptive-forms) | Create rules that adapt form behavior based on URL parameters or browser-specific values.        | - Enables personalization based on source or environment <br> - Useful for marketing or tracking-specific flows <br> - No need for extra scripting or customization |
 
+The following comparison distinguishes the enhancements covered in this article from related Rule Editor capabilities. **GA on cloud** means generally available in AEM Forms as a Cloud Service without prerelease enrollment, an Early Access request, or manual feature-toggle configuration. Use supported AEM Forms and Core Components versions for the capability and form type. **Core Components** in the **Applies to** column refers to Core Components-based Adaptive Forms (AFv2); **EDS** refers to Edge Delivery Services Forms authored in Universal Editor.
+
+The three Invoke Service enhancements below were announced GA in the [2026.10.0 cloud release](/help/release-notes/release-notes-cloud/2026/2026-10-0.md). This release reference identifies the cloud GA announcement, not a minimum local SDK or AEM 6.5 version.
+
+| Enhancement | Availability | Applies to | Access method |
+|---|---|---|---|
+| Validate fields, panels, and forms using `validate()` | GA on cloud | Core Components | Use the [Validate function](#validate-method-in-function-list) to validate a field, panel, or form. |
+| Download Document of Record from the Rule Editor | GA on cloud | Core Components | Use the [Download DoR function](#download-document-of-record). The form must also be configured to generate a Document of Record. |
+| Dynamic variables: Set Variable Value and Get Variable Value | GA on cloud | Core Components | Use [Set Variable Value and Get Variable Value](#support-for-dynamic-variables-in-rules) to store and retrieve temporary values. |
+| Custom event-based rules | GA on cloud | Core Components | Use [Dispatch Event and On Trigger Event](#custom-event-based-rules-support) to send and respond to custom events. Simplified grammar also supports default events. |
+| Context-aware rule execution for repeatable panels | GA on cloud | Core Components | [Create rules in the context of the repeatable panel instance](#context-based-rule-execution-for-repeatable-panels). Use compatible authoring and runtime versions. |
+| Combined When conditions for the File Attachment component | GA on cloud | Core Components | [Combine attachment conditions with other checks](#combined-when-conditions-with-the-file-attachment-component) using **AND** or **OR**. |
+| Rules using query string, UTM, and browser parameters | GA on cloud | Core Components | [Select the supported query, UTM, browser, or URL parameter](#url-and-browser-parameter-based-rules-in-adaptive-forms) in the Rule Editor. |
+| Navigate To with `EVENT_PAYLOAD` in Invoke Service handlers | GA on cloud; announced in 2026.10.0 | Core Components | [Use the event payload in a Navigate To action](/help/forms/invoke-service-enhancements-rule-editor.md#use-case-5-use-event-payload-in-navigate-to-action-in-invoke-service) to configure navigation based on the service response. |
+| Functions and mathematical expressions in Invoke Service input parameters | GA on cloud; announced in 2026.10.0 | Core Components | [Use functions and mathematical expressions as input parameters](/help/forms/rule-editor-core-components-user-interface.md#function-and-mathematical-expression-support-in-input-parameters). |
+| Retrieve values from a JSON array and bind them to fields | GA on cloud; announced in 2026.10.0 | Core Components | [Extract property values from a JSON array](/help/forms/invoke-service-enhancements-rule-editor.md#retrieve-property-values-from-a-json-array) and bind them to form fields. |
+| Direct API integration without a Form Data Model | GA on cloud | Core Components; EDS | Follow the [API Integration Tool instructions](/help/forms/api-integration-in-rule-editor.md). |
+| Client-side custom-function parsing for ES10+ features, including newer syntax such as optional chaining | GA on cloud | Core Components; EDS | Use compatible backend and authoring versions. This is separate from the older ECMAScript 2019 support and does not establish support for foundation-component forms. |
+| Static imports for custom functions in Universal Editor | GA on cloud | EDS | Follow the [Universal Editor static-import instructions](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md#static-imports-for-custom-functions). Keep the configured entry script and import reusable modules from it. |
+| Form-specific custom-function scripts in Edge Delivery Services Forms | GA on cloud | EDS | Set **Custom Function Path** in the [form configuration](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md#organizing-custom-functions-across-different-forms) to the desired script. Leave it blank to use `/blocks/form/functions.js`. |
+
 >[!NOTE]
 >
-> The enhancements are also applicable to the [Rule Editor of Edge Delivery Sevices Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md).
+> Follow the **Applies to** column rather than assuming that every capability applies to both form types. For EDS capabilities, see the [Rule Editor for Edge Delivery Services Forms](/help/edge/docs/forms/universal-editor/rule-editor-universal-editor.md).
 
 Let's now explore each method in detail with specific use cases to help you understand how these features can be used to deliver a personalized experience for users
  
@@ -107,6 +128,12 @@ These variables:
 * Are not submitted with the form data.
 * Can hold intermediate or calculated values.
 * Can be used in conditional logic and actions.
+
+>[!NOTE]
+>
+> Dynamic variables are generally available in AEM Forms as a Cloud Service. Cloud development, sandbox, staging, and production environments do not require prerelease enrollment, an Early Access request, or manual feature-toggle configuration for this capability.
+>
+> Cloud GA does not establish availability in the local AEM SDK or AEM 6.5. For a local SDK, check that your AEM build and Forms add-on support the capability. Use the [local SDK feature-toggle instructions](/help/forms/enable-feature-toggle.md) only if the feature's documentation or Adobe Support confirms that a toggle is required for your SDK setup.
 
 **Scenario**: An online shopping form allows users to select a product, enter quantity, and choose a country for shipping. The product price is a fixed value captured through a form field, while the shipping charge varies dynamically depending on the country selected.
 
@@ -237,6 +264,19 @@ If the **utm_source** parameter value equals "google", a custom message as "Hell
 This allows marketers to deliver relevant content to users based on the campaign that brought them to the form without requiring manual field input or custom scripting.
 
 These enhancements significantly expand the capabilities of the Adaptive Forms Rule Editor, providing developers with powerful tools to create more dynamic, interactive, and intelligent forms. Each enhancement addresses specific business needs while maintaining the ease-of-use that makes the Rule Editor accessible to both technical and non-technical users.
+
+## Troubleshoot unsupported property changes {#troubleshoot-unsupported-property-changes}
+
+The error pattern `changes to properties.* are not supported` indicates that the runtime rejected a property write. Here, `*` represents the property name; an equivalent template is `changes to properties.<propertyName> are not supported`. The example `changes to properties.dodClick are not supported` concerns a Download DoR click, not a dynamic variable.
+
+To investigate the error:
+
+1. Identify the rule action and property named in the console error. Check that the action and form type match the **Applies to** column above.
+1. Check that the deployed AEM Forms runtime and Core Components versions support the action and property. For **Download DoR**, also verify that the form is configured to generate a [Document of Record](/help/forms/generate-document-of-record-core-components.md).
+1. Reproduce the error with a minimal rule and record the triggering action, expected result, actual result, and complete console error.
+1. If the error persists, contact Adobe Support with those reproduction details, the environment ID and type, and the AEM build, Forms add-on, and Core Components versions.
+
+The error alone does not establish the cause or rule out a product defect. Prerelease enrollment or feature-toggle activation is not the default remedy for these cloud GA capabilities.
 
 ## Additional resources
 

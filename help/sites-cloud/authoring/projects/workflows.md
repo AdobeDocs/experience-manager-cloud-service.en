@@ -30,7 +30,7 @@ Depending on which Project template you select, you have certain workflows avail
 
 |   |**Simple Project**|**Translation Project**|
 |---|:-:|:-:|
-|Project Approval Workfow|x |  |
+|Project Approval Workflow|x |  |
 |Request Launch |x |  |
 |Request Landing Page |x |  |
 |Request Email |x | |

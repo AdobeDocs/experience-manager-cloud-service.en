@@ -85,10 +85,19 @@ Fulfil the following requirements before building UI extensions for [!DNL Conten
 
 ## Add the UI extensibility component to [!DNL Content Hub] {#add-ui-extensibility-content-hub}
 
-You can get started with UI extensibility in [!DNL Content Hub] in either of the following ways:
+1. See [AEM Assets Content Hub Extensibility](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/) for an overview of UI extensibility and the Adobe App Builder framework. Learn how developers can use JavaScript, Node.js, and React to extend and customize AEM Assets Content Hub using the unified `aem/assets/contenthub/1` extension point.
 
-* **Through Adobe Support:** Contact [Adobe Support](https://helpx.adobe.com/business/enterprise.html) for assistance with UI extensibility in [!DNL Content Hub].
-* **Using App Builder skills:** Use an AI coding assistant to guide you through building, testing, and deploying UI extensions. For details, see [Build the extension with App Builder skills](#build-with-app-builder-skills).
+2. See [Extension Points](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/) to understand how the unified `aem/assets/contenthub/1` extension point supports customization across Asset Details, Asset Cards, Collection Cards, and the Selection Bar. Learn how to add custom panels to Asset Details and actions to Asset Cards, Collection Cards, and the Selection Bar.
+
+3. See [Common Concepts in Creating Extensions](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/api/commons/) to understand extension configuration, registration, and communication between UI extensions and Content Hub. Explore the `register()` and `attach()` methods and the common host APIs available for authentication, repository discovery, toast messages, localization, and modal dialogs.
+
+4. Use the [AEM Assets Content Hub sample application](https://github.com/adobe/aem-uix-examples/tree/main/aem-assets-contenthub-sample) as a starting point for developing Content Hub UI extensions. Explore the sample project to understand how to implement extensions using the unified Content Hub extension point.
+
+5. Follow the [Step-by-Step Extension Development](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/extension-development/) guide to create your first Content Hub UI extension. Learn how to create an App Builder project in Adobe Developer Console, configure the local development environment, initialize the extension using the AIO CLI, implement extension components, test the extension locally and on the Stage workspace, and submit it for production approval.
+
+6. See [Code Generation](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/code-generation/) to learn how to generate the starter project using the AEM Assets Content Hub sample application and AIO CLI. Follow the instructions to select your organization, project, and workspace, initialize the project, configure the extension, and build and test it.
+
+7. For guidance on resolving development and testing issues, see [Troubleshooting](https://developer.adobe.com/uix/docs/services/aem-assets-content-hub/debug/). Learn how to run extensions locally using `aio app dev` or `aio app run`, configure the local extension endpoint, accept the development certificate, and load the extension in Content Hub using the `devMode`, `ext`, and `repo` URL parameters. The guide also covers common issues related to extension registration, deployment, and authentication.
 
 ### Build the extension with App Builder skills {#build-with-app-builder-skills}
 

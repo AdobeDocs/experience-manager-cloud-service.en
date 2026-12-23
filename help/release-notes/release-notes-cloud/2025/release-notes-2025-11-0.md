@@ -51,7 +51,7 @@ Have a look at the July 2025 Release Overview video for a summary of the feature
 
 ## Agents in AEM {#agents-in-aem}
 
-AEM provides a range of agents enabling you to accelerate your content creation and automatically orchestrate changes. For more information, see [Agents Overview](/help/ai-in-aem/agents/overview.md).
+AEM provides a range of agents enabling you to accelerate your content creation and automatically orchestrate changes.
 
 ## [!DNL Experience Manager Forms] as a [!DNL Cloud Service] {#forms}
 

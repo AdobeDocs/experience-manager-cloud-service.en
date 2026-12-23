@@ -20,7 +20,7 @@ role_v2:
 
 # Universal Editor Preview Release Notes {#preview}
 
-These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 19 November 2026.
+These are the release notes for the **preview version** of the Universal Editor. These features are currently available in your Universal Editor's **preview environment**. These features are scheduled to be released to general availability on 14 January 2027.
 
 These **preview** release notes are provided as a convenience so you know what changes to the Universal Editor are upcoming and you can test them by [switching to your preview version.](/help/sites-cloud/authoring/universal-editor/navigation.md#user-properties)
 
@@ -34,4 +34,10 @@ These **preview** release notes are provided as a convenience so you know what c
 
 ## Upcoming Features {#upcoming-features}
 
-* Native WebMCP support was added so the editor’s tools (including new undo and redo tools) are registered through `document.modelContext` when the browser provides it, alongside the existing integration.
+* The rich text editor now supports an optional **Horizontal Rule** button in the **Insert** section.
+  * It is off by default and enabled by adding `horizontal_rule` to the [RTE insert configuration.](/help/implementing/universal-editor/configure-rte.md)
+  * Existing `<hr>` content is no longer stripped.
+
+## Upcoming Changes {#upcoming-improvements}
+
+* Flickering of the properties panel when switching between tabs and the dropdown was fixed by reserving space for the scrollbar.
