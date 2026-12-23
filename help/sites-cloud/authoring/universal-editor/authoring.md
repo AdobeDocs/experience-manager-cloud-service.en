@@ -169,6 +169,10 @@ You can view its details in the [properties panel.](/help/sites-cloud/authoring/
 
 Changes are saved to your content automatically.
 
+>[!TIP]
+>
+>If configured, you can [use Coworker to help you find and replace an image in a selected component.](/help/sites-cloud/authoring/universal-editor/coworker-image.md)
+
 ### Editing Content Fragments {#edit-content-fragment}
 
 If you select a [Content Fragment](/help/sites-cloud/administering/content-fragments/overview.md), you can edit its details in the [properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
@@ -306,20 +310,6 @@ The component is moved in both the editor and the content tree.
 
 The components are reordered in both the content tree and in the editor.
 
-### Undo and Redo {#undo-redo}
-
-Select the Undo or Redo buttons to undo or redo the last edit in the editor.
-
-![Undo icon](assets/undo.png)
-![Redo icon](assets/redo.png)
-
-* Undoing and redoing can be performed for edits done in context, edits done via the Properties panel, as well as adding, duplicating, moving, and deleting blocks.
-* Undo and redo is limited to the current browser session.
-
->[!TIP]
->
->Use the hot key `Command-Z` or `Shift-Command-Z` to undo or redo, respectively.
-
 ### Copy and Paste {#copy-paste}
 
 You can copy and paste components that are within [containers.](/help/implementing/universal-editor/field-types.md#container) This is possible only if the target container has no [filters configured](/help/implementing/universal-editor/filtering.md) or has filters that allow the component to be pasted.
@@ -354,60 +344,23 @@ When you are finished editing content, you often want to navigate it to see how 
 
 In preview mode, tapping or clicking on content reacts as it would to a reader of the content. If you want to select the content for editing, toggle out of [preview mode.](/help/sites-cloud/authoring/universal-editor/navigation.md#preview-mode)
 
-## Optional Toolbar Features {#toolbar-options}
+## Toolbar Editing Options {#toolbar-features}
 
-Additional features are available as extensions to the Universal Editor to help you further manage your pages and content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor toolbar.](/help/sites-cloud/authoring/universal-editor/navigation.md#universal-editor-toolbar)
+The toolbar gives you quick access to commonly used edit actions for the selected component or at the page level.
 
-### Inheritance {#inheritance-extension}
+### Undo and Redo {#undo-redo}
 
-Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
+Select the **Undo** or **Redo** buttons to undo or redo the last edit in the editor.
 
-Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
+![Undo icon](assets/undo.png)
+![Redo icon](assets/redo.png)
 
-For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
+* Undoing and redoing can be performed for edits done in context, edits done via the Properties panel, as well as adding, duplicating, moving, and deleting blocks.
+* Undo and redo is limited to the current browser session.
 
-The **Inheritance Installed** icon in the Universal Editor toolbar shows that inheritance is still active for the selected component.
-
-![Inheritance installed icon](assets/inheritance-installed-icon.png)
-
-Tap or click the icon to break inheritance for the selected component. Inheritance is automatically broken if you edit the component.
-
-The **Inheritance Broken** icon shows that inheritance has been broken for the selected component.
-
-![Inheritance broken icon](assets/inheritance-broken-icon.png)
-
-Tap or click the icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
-
->[!NOTE]
+>[!TIP]
 >
->The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
-
->[!NOTE]
->
->Inheritance only works for pages, not Content Fragments.
-
-### Accessing Page Properties {#page-properties}
-
-The **Page Properties** button allows quick access to the [AEM Page Properties window](/help/sites-cloud/authoring/sites-console/page-properties.md) for the page currently being edited.
-
-![Page properties icon](assets/page-properties-icon.png)
-
-Tap or click the **Page Properties** icon in the Universal Editor toolbar to open the page properties for the page in a new browser tab.
-
->[!NOTE]
->
->* The **AEM Page Properties** button only works for pages, not Content Fragments.
->* The button is shown only when the remote page has a [connection with protocol](/help/implementing/universal-editor/component-definition.md#plugins) `aem` or `xwalk` and a unique page path can be resolved from the current editable.
-
-### Open in Site Admin {#sites-console}
-
-The **Open in Site Admin** button allows quick access to the [Sites Console of AEM](/help/sites-cloud/authoring/sites-console/introduction.md) (or the [Experience Fragments console](/help/sites-cloud/authoring/fragments/experience-fragments.md) for `/content/experience-fragments` paths) to show you where the page you are currently editing exists in your content structure. This allows you to navigate the site tree or perform page-level actions in the console.
-
-![Open in site admin icon](assets/open-in-site-admin-icon.png)
-
-Tap or click the icon to open the Sites Console in a new browser tab, navigated to the page currently in the editor.
-
-The button is hidden for DAM paths (`/content/dam`) and when no unique AEM page can be determined from the current editables.
+>Use the hot key `Command-Z` or `Shift-Command-Z` to undo or redo, respectively.
 
 ### Locking and Unlocking Pages {#locking-pages}
 
@@ -444,29 +397,60 @@ Tap or click the **Workflows** icon in the Universal Editor toolbar to open the 
 1. In the **Content to include in workflow** list, use the checkboxes to define which content to include in the workflow.
 1. Tap or click **Start Workflow** to start the workflow or **Close** to abort.
 
-### Local Developer Login {#developer-login}
+## Optional Toolbar Options {#toolbar-options}
 
-The **Local Developer Login** icon is useful for developers who are developing locally, enabling a convenient way to authenticate to a local AEM SDK for testing purposes.
+Additional features are shown in the toolbar depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
 
-![Developer login icon](assets/developer-login-icon.png)
+### Inheritance {#inheritance}
 
-Tap or click the **Local Developer Logon** icon in the Universal Editor toolbar to provide your local login credentials to sign into your local AEM SDK.
+Inheritance is the mechanism where content can be linked such that changing one automatically changes the other.
 
-![Developer login modal](assets/developer-login.png)
+Using the Universal Editor, you can cancel inheritance for content by simply updating the content. The editor automatically disables inheritance for all changes made by authors on that page, ensuring that modified content is retained when updates are synchronized from the blueprint.
+
+For more details on how inheritance works using the Universal Editor, see [Content Inheritance in the Universal Editor.](/help/sites-cloud/authoring/universal-editor/inheritance.md)
+
+The **Inheritance installed** icon in the Universal Editor toolbar shows that inheritance is still active for the selected component.
+
+![Inheritance installed icon](assets/inheritance-installed-icon.png)
+
+Tap or click the icon to explicitly break inheritance for the selected component. Inheritance is automatically broken if you edit the component directly, without clicking the **Inheritance installed** icon.
+
+The **Inheritance broken** icon reflects if the inheritance was broken for the component itself or the component and all of its subcomponents.
+
+![Inheritance broken shallow](assets/inheritance-broken-shallow.png)
+![Inheritance broken deep](assets/inheritance-broken-deep.png)
+
+Tap or click the **Inheritance broken** icon to reinstate inheritance for the selected component. You will need to reload the page to refresh the content in order to show the inherited content.
+
+>[!NOTE]
+>
+>The **Inheritance Installed** and **Inheritance Broken** icons only display when a component has been selected and the page is based on a blueprint.
+
+>[!TIP]
+>
+>[Use the Multi Site Management Overview in the properties panel](#msm-overview) for an overview of the inheritance status of components on the entire page.
 
 ## Optional Properties Panel Features {#properties-panel-options}
 
-Additional features are available as extensions to the Universal Editor to help you further manage your page content. [These extensions must be enabled in your program by an administrator](/help/implementing/universal-editor/extending.md) before they are visible to you as a content author in [the Universal Editor properties panel.](/help/sites-cloud/authoring/universal-editor/navigation.md#properties-rail)
+Additional features are shown in the properties panel depending on the type of content you are editing or on the [extensions added to the Universal Editor enabled in your program by an administrator.](/help/implementing/universal-editor/extending.md)
 
-### Generate Variations {#generate-variations}
+### Multi Site Management Overview {#msm-overview}
 
-The **Generate Variations** extension allows you to use generative artificial intelligence (AI) to create variations for your content directly in the properties panel.
+If the page you are editing is based on a blueprint, the **Multi Site Management** mode is available.
 
-![Generate variations icon](assets/generate-variations-icon.png)
+![Multi Site Management Overview icon](assets/multi-site-management-overview.png)
 
-Tap or click the **Generate Variations** icon in the Universal Editor properties panel to receive recommendations and create variations. Please see the document [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) for more details on how generating variations works.
+**Multi Site Management Mode** provides and overview of the state of inheritance on the page including how many components have had their inheritance broken or deleted with an option to restore inheritance for those. You will need to reload the page to refresh the content in order to show the restored inherited content.
 
-For information on how to enable this extension, [please see the Extension Manager documentation.](https://developer.adobe.com/uix/docs/extension-manager/feature-highlights/#enablingdisabling-extensions)
+![Multi Site Management Overview example](assets/multi-site-management-overview-detail.png)
+
+>[!NOTE]
+>
+>The **Multi Site Management Overview** option only display when the page is based on a blueprint.
+
+>[!TIP]
+>
+>See the document [Content Inheritance in the Universal Editor](/help/sites-cloud/authoring/universal-editor/inheritance.md) for details about inheritance, MSM, and language copies.
 
 ## Additional Resources {#additional-resources}
 

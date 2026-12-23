@@ -22,6 +22,10 @@ After editing an image, you can save the new image as a new version. Versioning 
 >
 >You can edit images of PNG and JPEG file types using [!DNL Adobe Express].
 
+>[!NOTE]
+>
+>Image Quick Actions and Open in Adobe Express also support assets with read-only access. The **Save as New Version** option is disabled if you do not have write access to the asset or permission to update its history. In this case, you can save the edited result only as a new asset.
+
 <!--The editing actions that are available are Spot healing, Crop and straighten, Resize image, and Adjust image.-->
 
 ## Edit image {#edit-image}

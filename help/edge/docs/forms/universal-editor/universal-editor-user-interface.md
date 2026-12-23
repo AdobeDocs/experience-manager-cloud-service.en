@@ -358,15 +358,6 @@ The **Properties Panel** (right side) is your control center for building and co
 
 +++AI-Powered Tools
 
-#### **Generate Variations**
-
-**Purpose:** Use AI to create different versions of form content  
-**When to use:** Experimenting with different text, layouts, or approaches
-
-    ![Generate Variations](/help/edge/docs/forms/universal-editor/assets/ue-variations.png)
- 
-**Learn More:** [Generate Variations Guide](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/generative-ai/generate-variations)
-
 #### **Content Drafts**
 
 **Purpose:** Create and save preliminary text versions  

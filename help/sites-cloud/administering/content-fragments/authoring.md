@@ -33,8 +33,8 @@ There are two editors available for Content Fragments. The editor described in t
 This editor provides:
 
 * [Auto-saving](#saving-autosaving), to prevent accidental loss of edits.
+* [Undo and redo](#undo-redo-changes) for field changes.
 * [Use of the Content Advisor to upload assets as content references](#reference-images), without having to upload them to the Asset DAM first.
-* [Generate Variations](#generate-variations-ai) to use the Generative AI to accelerate content creation based on prompts.
 * [Preview](#preview-content-fragment) of the rendered experience delivered by the Content Fragment.
 * Ability to [Publish](#publish-content-fragment) and [Unpublish](#unpublish-content-fragment) from the editor.
 * Ability to [view, and open, associated language copies](#view-language-copies) in the editor.
@@ -65,6 +65,7 @@ When you first open the Content Fragment Editor, you see four main areas:
   * an option to show all **Parent References** (link icon)
   * an option to show details of the ongoing and completed [workflows](#view-workflows) that have been applied to the fragment
   * the fragment **[Status](/help/sites-cloud/administering/content-fragments/managing.md#statuses-content-fragments)**, and last saved information
+  * **[Undo and Redo](#undo-redo-changes)** buttons next to the save indicator
   * a toggle to switch to the original (/help/sites-cloud/administering/content-fragments/assets-based) editor
 
     >[!WARNING]
@@ -113,7 +114,6 @@ In the left panel you can see:
 
 * the list of **[Variations](#variations)** that have been created for this fragment:
   * **Main** is the Variation that is present when the Content Fragment is first created, you can add others later
-  * you can use [Generate Variations](#generate-variations-ai) to use a prompt based template that Adobe has created for a specific use case.
   * you can also [create a Variation](#create-variation)
 * the **Fields** within the fragment, and its variations:
   * the icon indicates the [Data Type](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)
@@ -148,9 +148,37 @@ To view, open the **JSON preview** tab:
 
 ## Saving and auto-saving {#saving-autosaving}
 
-<!-- CHECK: cannot be saved, no undo, redo -->
-
 With every update that you make, the Content Fragment is automatically saved. The last time saved is shown in the top toolbar.
+
+## Undo and redo changes {#undo-redo-changes}
+
+Use **Undo** to reverse changes in the Content Fragment Editor. Use **Redo** to reapply changes you have undone. Changes made with these actions are [automatically saved](#saving-autosaving).
+
+Select **Undo** or **Redo** from the top toolbar. The actions are disabled when no change is available for that action. 
+
+![Content Fragment Editor - Undo and Redo](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-undo-redo.png)
+
+You can also use [keyboard shortcuts](/help/sites-cloud/administering/content-fragments/keyboard-shortcuts.md#content-fragment-editor-keyboard-shortcuts).
+
+Be aware that:
+
+* The editor records changes per field, rather than individual keystrokes. 
+
+  * For on-blurable fields such as text, number, JSON fields (fields that you can de-focus), using the keyboard shortcuts will use the default browser behavior, and only once the field loses focus will the change be recorded in the editor changes history.
+  
+  * For the non-on-blurable fields such as references, tags, enumeration, boolean fields, the changes are recorded automatically in the editor changes history.
+
+  * Both the header buttons and keyboard shortcuts with no canvas field focused, will automatically pick the changes from the editor history stack, not the browser history.
+
+  * For example, if there are changes in the history and the user edits a text field, undoing a few times will undo the current changes using the browser default history (that are not already available in the editor history stack). Once this is empty, it will undo the changes from the history stack.
+
+  * The changes are recorded per canvas, not per field, and the order of applying them depends on the order they were done; the history stack is preserved for the current variation (main/non-main variation), and it gets refreshed on navigation.
+
+  * The user can select the header buttons or press the keyboard shortcuts multiple times. All the changes will be applied until this stops, and focus will be navigated to the last field that had the changes applied.
+
+* Undo and redo apply to field changes. They do not reverse actions such as uploading an asset, creating a variation, or publishing a fragment. 
+
+* Navigation that changes the focus, such as switching variations, viewing versions, or opening a referenced fragment, resets the undo and redo history.
 
 ## Variations {#variations}
 
@@ -159,8 +187,6 @@ With every update that you make, the Content Fragment is automatically saved. Th
 From the editor you can:
 
 * [Create variations](#create-variation) of the **Main** content
-
-* [Use Generate Variations AI](#generate-variations-ai) to use Generative AI to use a prompt based template that Adobe has created for a specific use case.
 
 * Select the required variation for editing the content
 
@@ -201,14 +227,6 @@ To rename a **Variation**:
 1. Update the variation **Title**.
 
 1. Either press **Return** or move to another field to auto-save the change. The title is updated in the **Variations** panel on the left.
-
-### Create variations using GenAI with Generate Variations {#generate-variations-ai}
-
-Use Generative Variations to leverage Generative AI to accelerate content creation.
-
-Open the Content Fragment Editor to find the entry point to Generate Variations.
-
-See [Generate Variations - Integrated in AEM Editors](/help/generative-ai/generate-variations-integrated-editor.md) to learn more.
 
 ### Delete a variation {#delete-variation}
 
@@ -306,24 +324,32 @@ For example, a scenario where the variation content had been completely rewritte
 
 [Fragment References](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#fragment-reference) can be used to:
 
-* [create a reference to an existing Content Fragment](#create-reference-existing-content-fragment)
-* [create a Content Fragment, and then reference it](#create-reference-content-fragment)
+* create a reference to an existing Content Fragment
+* create a Content Fragment, and then reference it
 
-#### Create a reference to an existing Content Fragment {#create-reference-existing-content-fragment}
+#### Add a Fragment Reference {#add-a-fragment-reference}
 
-To create a reference to an existing Content Fragment:
+Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
 
-1. Select the field.
-1. Select **Add existing fragment**. 
-1. Select your required fragment from the fragment selector.
+![Content Fragment Editor - Add Fragment Reference options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-references.png)
 
-   >[!NOTE]
-   >
-   >You are allowed to select only one fragment at a time.
+* when the minimum requirements are not fulfilled a message is shown
+* add additional entries with both the **Add entry** and **Select existing** actions
 
-#### Create a Content Fragment, and reference {#create-reference-content-fragment}
+  * **Select existing** opens the Fragment Advisor directly
+  * **Add entry** allows you to directly enter a path to the fragment, to open the Fragment Advisor via **Browse content**, or to **[Create Content Fragment](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment)** and reference the new fragment
 
-Alternatively you can [select **Create new fragment** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+  The Fragment Advisor allows you to browse and select a Content Fragment:
+
+  ![Content Fragment Editor - Fragment Advisor](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-fragment-reference-advisor.png)
+
+  >[!NOTE]
+  >
+  >You are allowed to select only one fragment at a time.
+
+* [select **Create new** to open the **Create** dialog](/help/sites-cloud/administering/content-fragments/managing.md#creating-a-content-fragment). Once created, this fragment will be referenced.
+
+* once the maximum number of references for a field is reached, the options are disabled
 
 ### Content References {#content-references}
 
@@ -363,8 +389,9 @@ In **Content Reference** fields you can:
 
 Depending on the field definition in the Content Fragment Model you can add a single, or multiple (a predefined number) references:
 
-![Content Fragment Editor - Add asset options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-references.png)
+![Content Fragment Editor - Add Content Fragment options](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-content-references.png)
 
+* when the minimum requirements are not fulfilled a message is shown
 * add additional entries with both the **Add entry** and **Select existing** actions
 
   * **Select existing** opens the Content Advisor directly
