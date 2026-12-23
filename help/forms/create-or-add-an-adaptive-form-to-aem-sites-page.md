@@ -80,6 +80,8 @@ Before you start creating or an Adaptive Form add Adaptive Forms Client Librarie
 
 Configure the client libraries on the template of the containing AEM Sites page or Experience Fragment, not on the Adaptive Form template. For a form created directly in a Sites page, setting the custom-function category on the Adaptive Form Container does not by itself load that library on the Sites page. Include the same category through the Sites page component or its template page policy, as described below.
 
+The custom-function client library category is required in both places: in **[!UICONTROL Adaptive Form Container]** > **[!UICONTROL Client Library Category]** so the Rule Editor can list the functions while authoring, and in the Sites template's page policy (or the Sites page component) so the functions load when the form runs.
+
 >[!IMPORTANT]
 >
 >For non-XFA forms, use `core.forms.components.runtime.all` or a custom runtime client library containing the required components. Do not also include `core.forms.components.runtime.all.xfa`, because the two bundles contain overlapping runtime code. For XFA-based forms, use the [XFA Page component](https://github.com/adobe/aem-core-forms-components#xfa-based-form), which includes the required libraries. Ensure the Forms runtime is loaded only once.
