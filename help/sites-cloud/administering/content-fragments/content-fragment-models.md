@@ -316,6 +316,183 @@ Various data types now include the possibility to define validation requirements
 
   These are validated in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md).
 
+## UI Schema {#ui-schema}
+
+A UI schema defines how a model's fields are presented in the [Content Fragment Editor](/help/sites-cloud/administering/content-fragments/authoring.md#content-fragment-editor). It provides layout and conditional behavior separately from the model's field data types.
+
+>[!NOTE]
+>
+>There is no supported UI to easily configure the UISchema, so your development team will need to update it via API:
+>
+>* get the UISchema: 
+>  https://developer.adobe.com/experience-cloud/experience-manager-apis/api/stable/sites/#operation/models/retrieveUISchema
+>
+>* update the UISchema:
+>  https://developer.adobe.com/experience-cloud/experience-manager-apis/api/stable/sites/#operation/models/createOrUpdateUISchema
+
+
+Depending on the UI schema configured for the model, the editor can:
+
+* Organize fields into tabs and groups with descriptive headings.
+* Make groups collapsible and define whether they are initially expanded or collapsed.
+* Show or hide fields based on the values of other fields.
+* Enable or disable editing of fields based on a condition.
+* Apply conditional validation, such as requiring a field only when another field has a particular value.
+
+Conditional rules also support fields configured to accept multiple values.
+
+Visibility and editability rules use the effects `SHOW`, `HIDE`, `ENABLE`, and `DISABLE`. Conditional requirements are validation constraints, not additional rule effects.
+
+The UI schema complements the field-level [validation](#validation) defined in the model. The resulting layout and conditional behavior are used when authors edit Content Fragments based on that model.
+
+The following JSON examples illustrate UI schema structures, not API requests. They assume that the model already defines these single-value fields:
+
+| Property name | Data type | Configuration |
+|---|---|---|
+| `mediaType` | Enumeration | Required, with the values `image` and `video` |
+| `imageReference` | Content Reference | Reference to an image |
+| `videoReference` | Content Reference | Reference to a video |
+| `caption` | Single line text | Caption for the media |
+
+Use the model's property names, not field labels, in `scope` paths and validation constraints.
+
+**Example: Tabs and a collapsible group**
+
+This example organizes fields into **Media** and **Description** tabs. Within **Media**, the **References** group is initially collapsed because `collapsible` is `true` and `expanded` is `false`.
+
+```json
+{
+  "uiSchema": {
+    "type": "Categorization",
+    "elements": [
+      {
+        "type": "Category",
+        "label": "Media",
+        "elements": [
+          {
+            "type": "Control",
+            "scope": "#/properties/mediaType"
+          },
+          {
+            "type": "Group",
+            "label": "References",
+            "options": {
+              "collapsible": true,
+              "expanded": false
+            },
+            "elements": [
+              {
+                "type": "Control",
+                "scope": "#/properties/imageReference"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/videoReference"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Category",
+        "label": "Description",
+        "elements": [
+          {
+            "type": "Control",
+            "scope": "#/properties/caption"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+**Example: Conditional visibility and editability**
+
+When `mediaType` is `image`, this example shows `imageReference`, hides `videoReference`, and enables editing of `caption`. When the value is `video`, `imageReference` is hidden, `videoReference` is shown, and `caption` is disabled.
+
+```json
+{
+  "uiSchema": {
+    "type": "VerticalLayout",
+    "elements": [
+      {
+        "type": "Control",
+        "scope": "#/properties/mediaType"
+      },
+      {
+        "type": "Control",
+        "scope": "#/properties/imageReference",
+        "rule": {
+          "effect": "SHOW",
+          "condition": {
+            "scope": "#/properties/mediaType",
+            "schema": {
+              "const": "image"
+            }
+          }
+        }
+      },
+      {
+        "type": "Control",
+        "scope": "#/properties/videoReference",
+        "rule": {
+          "effect": "HIDE",
+          "condition": {
+            "scope": "#/properties/mediaType",
+            "schema": {
+              "const": "image"
+            }
+          }
+        }
+      },
+      {
+        "type": "Control",
+        "scope": "#/properties/caption",
+        "rule": {
+          "effect": "ENABLE",
+          "condition": {
+            "scope": "#/properties/mediaType",
+            "schema": {
+              "const": "image"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
+```
+
+Use `DISABLE` instead of `ENABLE` when a matching condition should prevent editing rather than allow it.
+
+**Example: Conditional required fields**
+
+Conditional validation uses a `constraints` array alongside `uiSchema`, not inside a field's `rule`. This example requires `imageReference` when `mediaType` is `image`, or `videoReference` otherwise. It does not change field visibility or editability.
+
+```json
+{
+  "constraints": [
+    {
+      "if": {
+        "properties": {
+          "mediaType": {
+            "const": "image"
+          }
+        }
+      },
+      "then": {
+        "required": ["imageReference"]
+      },
+      "else": {
+        "required": ["videoReference"]
+      }
+    }
+  ]
+}
+```
+
 ## Nested Content {#nested-content}
 
 Content Fragments can form nested content, using any of the following data types:

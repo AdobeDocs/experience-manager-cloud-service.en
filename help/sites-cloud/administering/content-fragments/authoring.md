@@ -85,10 +85,15 @@ When you first open the Content Fragment Editor, you see four main areas:
   * if **Tab Placeholder** fields are defined within the model they are shown here and:
     * can be used for navigating
     * will either be shown horizontally, or as a drop-down list
+  * if a [UI schema](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#ui-schema) is configured for the model, it defines the layout of the fields, including tabs, group headings, and collapsible groups
+    * select a collapsible group's heading to expand or collapse its fields
+    * fields can be shown, hidden, enabled, or disabled according to conditions based on field values
 
   >[!NOTE]
   >
   >Depending on definitions in the underlying model, fields can be subject to certain types of [Validation](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#validation).
+  >
+  >A configured UI schema can also apply conditional validation. For example, changing a media type can change which reference field is required.
 
 ![Content Fragment Editor - Overview](/help/sites-cloud/administering/content-fragments/assets/cf-authoring-overview.png)
 
@@ -114,6 +119,8 @@ In the left panel you can see:
   * the icon indicates the [Data Type](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#data-types)
   * the text is the field name
   * together these provide a direct link to the field content in the central panel (for the current Variation)
+
+When a [UI schema](/help/sites-cloud/administering/content-fragments/content-fragment-models.md#ui-schema) is configured, use its tabs and group headings to navigate the fields in the central panel. Collapsible groups can initially be expanded or collapsed, depending on the configuration.
 
 ### Follow Links {#follow-links}
 
