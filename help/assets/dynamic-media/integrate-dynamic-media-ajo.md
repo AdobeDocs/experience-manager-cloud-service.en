@@ -45,6 +45,8 @@ In AJO, Content Advisor supports the following [capabilities](/help/assets/integ
 * [**Campaign briefs to discover relevant assets**](/help/assets/integrate-adobe-non-adobe-applications.md#campaign-briefs-content-advisor): Marketers upload a campaign brief, and Content Advisor analyzes its intent to recommend relevant assets from [!DNL AEM Assets], without manually entering search keywords.
 * [**[!DNL Dynamic Media] renditions**](/help/assets/integrate-adobe-non-adobe-applications.md#dynamic-media-renditions-content-advisor): Marketers select ready-to-use, channel-optimized renditions, such as image presets and Smart Crops, and apply [!DNL Dynamic Media] modifiers to preview adjustments in real time. The selected rendition is added to the message without editing or duplicating the original asset.
 
+  ![Content Advisor with the option to search using a campaign brief and smart suggestions of approved assets](assets/dm-ajo-content-advisor-briefs.png)
+
 Marketers also use [AI Search](/help/assets/integrate-adobe-non-adobe-applications.md#content-advisor-ai-search) to describe what they need in natural language, such as "coffee in the mountains," and review [asset metadata](/help/assets/integrate-adobe-non-adobe-applications.md#asset-metadata-content-advisor) consistent with the Assets view, so they choose the correct and approved asset for their content.
 
 Governance continues after a campaign is sent. Every message references an asset through its single [!DNL Dynamic Media] URL instead of storing its own copy. If an image must be withdrawn, for example, because of an error, a rights issue, or an unforeseen event, the team unpublishes or replaces that one asset in [!DNL AEM Assets]. Teams do not need to locate and remove thousands of individual copies across campaigns.
@@ -65,7 +67,7 @@ In the AJO Email Designer, marketers add the [!UICONTROL Dynamic Media Template]
 
 Before sending, marketers simulate the email for different customer profiles to confirm that each recipient sees the right language, offer, and recommendations, without building separate versions of the email. The same template can also be used beyond email, for example in a mobile push notification.
 
-The following use cases show what a single template can deliver.
+A single template can deliver the following use cases.
 
 ### Promotional offer {#promotional-offer}
 
@@ -73,11 +75,15 @@ Instead of showing the same offer to everyone, brands tailor promotions to each 
 
 To run the same campaign across regions, marketers enable conditional content on a template block in AJO. Each variant of the block is shown to the audience that meets its condition. For example, customers whose profile country is the United States receive one coupon code, and customers in Canada receive another, all from a single template.
 
+![Simulated emails in AJO where each customer receives a different offer, coupon code, and language from the same template](assets/dm-ajo-promotional-offer.jpg)
+
 ### Product recommendations {#product-recommendations}
 
 Brands showcase the products that are most relevant to each customer, based on preferences and behavior. The product image, name, and price layers of the template are parameterized, so every recipient can see a different set of products in the same design.
 
 When recommendations come from a platform outside the Adobe ecosystem, AJO connects to it through integrations. A technical user configures the integration once with the API endpoint, headers, and query parameters. Marketers then select the integration in the personalization editor and map fields from its response, such as the product name, price, and image, to the template parameters. Simulating content variations calls the API at preview time, so marketers review the actual recommendations for each profile before sending. A default image set on the template keeps the email intact if the API does not return an image.
+
+![AJO Edit HTML dialog listing integration fields, such as destination, currency, and price, that are mapped to the customizable URL parameters of a Dynamic Media template](assets/dm-ajo-product-recommendations.jpg)
 
 ### Cart abandonment {#cart-abandonment}
 
@@ -87,7 +93,7 @@ When a customer leaves the purchase funnel, brands send personalized reminders t
 
 A countdown timer layer creates a sense of scarcity, such as the hours left in a Black Friday sale. The design team styles the timer to match the design and sets its end time in the template editor.
 
-Most parameters are applied when the message is sent. The countdown timer is different: [!DNL Dynamic Media] renders it each time the customer opens the message, so it always shows the actual time remaining. Refreshing live data such as prices, availability, and recommendations at open time is coming soon. With it, a customer who opens the email days later sees the latest values without the campaign being resent.
+Most parameters are applied when the message is sent. The countdown timer is different: [!DNL Dynamic Media] renders it each time the customer opens the message, so it always shows the actual time remaining. Refreshing live data such as prices, availability, and recommendations at open time is coming soon. When open-time personalization becomes available, a customer who opens the email days later sees the latest values without the campaign being resent.
 
 ## Scale content production from brief to send with [!DNL Adobe Coworker] {#productivity}
 
@@ -105,11 +111,15 @@ With the templates in place, a simple campaign brief in [!DNL Adobe Coworker] st
 
 ### Deliver open-time personalization {#deliver-open-time}
 
-Each customer receives an email with a personalized greeting, relevant product imagery, and an exclusive offer. With open-time personalization of live data, which is coming soon, the same email reflects the latest values whenever it is opened. For example, the promotional price can change between opens while the brand experience stays consistent.
+Each customer receives an email with a personalized greeting, relevant product imagery, and an exclusive offer. With open-time personalization of live data (coming soon), the same email reflects the latest values whenever it is opened. For example, the promotional price can change between opens while the brand experience stays consistent.
+
+![The same personalized email shown when sent and when opened later, where the product image, offer, and offer expiry update in real time at open](assets/dm-ajo-open-time-sent-vs-opened.jpg)
 
 ### Learn from content-level insights {#content-insights}
 
 After delivery, [!DNL Adobe Coworker] goes beyond traditional email analytics to surface insights at the level of individual content, showing what actually drives engagement. These insights feed into future personalization rules, so each campaign improves on the last.
+
+![Content insights chart comparing clicks for two personalized offers, where new customers clicked the 30% off offer twice as often as the 20% off offer](assets/dm-ajo-content-insights.png)
 
 >[!NOTE]
 >
